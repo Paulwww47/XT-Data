@@ -352,14 +352,14 @@
       "success": false,
       "error_type": "api_error",
       "message": "urllib3 HTTPError ('Connection aborted.', TimeoutError('The write operation timed out'))",
-      "timestamp": "2026-12-01T02:03:43",
+      "timestamp": "2026-12-01T03:02:18",
       "notification_sent": false
     },
     "is_downloaded": false,
     "download_info": {
       "success": true,
       "size_mb": 4.85,
-      "timestamp": "2026-12-01T02:03:23",
+      "timestamp": "2026-12-01T03:01:57",
       "download_attempts": 0
     },
     "full_text": "充血了 https://t.co/ihDOj6ediZ",
@@ -598,5 +598,33 @@
     },
     "full_text": "要是昨晚没有磕到音乐枕头就好了 https://t.co/Fct8Z4PIkq",
     "publish_time": "2026-12-01T01:57:43"
+  },
+  {
+    "tweet_id": "2127463746021068821",
+    "file_name": "6Ndl5gyjG4XLlA87.mp4",
+    "user": {
+      "screen_name": "BritaBecker",
+      "name": "女记者77（采访直男版)"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2127463603674759168/vid/avc1/720x734/6Ndl5gyjG4XLlA87.mp4?tag=29",
+    "read_time": "2026-12-01T03:01:57",
+    "is_uploaded": false,
+    "upload_info": {
+      "success": false,
+      "error_type": "api_error",
+      "message": "urllib3 HTTPError ('Connection aborted.', TimeoutError('The write operation timed out'))",
+      "timestamp": "2026-12-01T03:02:39",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
+    "download_info": {
+      "success": true,
+      "size_mb": 10.2,
+      "timestamp": "2026-12-01T03:02:19",
+      "download_attempts": 0
+    },
+    "full_text": "013\n采访腹肌直男人夫，方言粗口，黑🧦，大脚。喷射 https://t.co/3V3WSp7uE8",
+    "publish_time": "2026-12-01T02:04:18"
   }
 ]
