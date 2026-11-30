@@ -1017,6 +1017,33 @@
     }
   },
   {
+    "restId": "2067253387624656896",
+    "legacy": {
+      "name": "Bangjaming",
+      "screenName": "Bangjaming",
+      "createdAt": "Wed Jun 17 14:30:51 +0000 2026",
+      "description": "Hi～Follow me on instagram\n小红书/抖音：本杰咪",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "instagram.com/bangjaming",
+              "expanded_url": "https://www.instagram.com/bangjaming",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/AG2wXWn1L7"
+            }
+          ]
+        }
+      },
+      "profileBannerUrl": "https://pbs.twimg.com/profile_banners/2067253387624656896/1781707254",
+      "profileImageUrlHttps": ""
+    }
+  },
+  {
     "restId": "1275215950380326912",
     "legacy": {
       "name": "豹豹",
@@ -4827,35 +4854,28 @@
     }
   },
   {
+    "restId": "1650617583622668289",
+    "legacy": {
+      "name": "小小智🌈",
+      "screenName": "KaelBaird41054",
+      "createdAt": "Mon Apr 24 21:48:09 +0000 2023",
+      "description": "土直肌肉top🔞，偏s\n🚪188，可约（有偿）\n北京\n\n 之前的账号登不上了",
+      "entities": {
+        "description": {}
+      },
+      "profileBannerUrl": "",
+      "profileImageUrlHttps": ""
+    }
+  },
+  {
     "restId": "920718593754464256",
     "legacy": {
       "name": "kaka",
       "screenName": "kaka_lac",
       "createdAt": "Wed Oct 18 18:29:53 +0000 2017",
-      "description": "情趣用品店：kaka carnal成人玩具店，会员群：https://t.co/cOe28r99l0，内衣店：他氏内衣集合店，会员群：https://t.co/1Y5bvGsvxL，咨询v:a12340984\n防走丢：@kakalac_",
+      "description": "",
       "entities": {
-        "description": {
-          "urls": [
-            {
-              "display_url": "t.me/Kakacarnal",
-              "expanded_url": "https://t.me/Kakacarnal",
-              "indices": [
-                27,
-                50
-              ],
-              "url": "https://t.co/cOe28r99l0"
-            },
-            {
-              "display_url": "t.me/toxic_taobao",
-              "expanded_url": "https://t.me/toxic_taobao",
-              "indices": [
-                67,
-                90
-              ],
-              "url": "https://t.co/1Y5bvGsvxL"
-            }
-          ]
-        },
+        "description": {},
         "url": {
           "urls": [
             {
@@ -4865,7 +4885,7 @@
                 0,
                 23
               ],
-              "url": "https://t.co/fisLrH4m0z"
+              "url": "https://t.co/fisLrH3Ob1"
             }
           ]
         }
@@ -6191,7 +6211,7 @@
       "name": "小小列兵",
       "screenName": "MarioRobles57",
       "createdAt": "Mon Jan 11 19:13:01 +0000 2016",
-      "description": "，主营偷拍.偷摸.mi玩🧊哥哥偷拍偷摸有喜欢的加✈️ https://t.co/nez300zqr1\n不闲聊私、加了不说话的勿扰视频不单出加电报会员群，✈️安卓下载链接https://t.co/934d0INDpv",
+      "description": "，主营偷拍.偷摸.mi玩🧊哥哥偷拍偷摸有喜欢的加✈️ https://t.co/nez300zqr1\n不闲聊私、加了不说话的勿扰，加电报会员群享受上百部电影，✈️安卓下载链接https://t.co/934d0INDpv",
       "entities": {
         "description": {
           "urls": [
@@ -6208,8 +6228,8 @@
               "display_url": "yaoqingzhuce.com/download/zh/BQ…",
               "expanded_url": "https://yaoqingzhuce.com/download/zh/BQ678WSJOP",
               "indices": [
-                84,
-                107
+                87,
+                110
               ],
               "url": "https://t.co/934d0INDpv"
             }
@@ -10745,6 +10765,20 @@
     }
   },
   {
+    "restId": "2025391478550528004",
+    "legacy": {
+      "name": "小一丞",
+      "screenName": "yi_cheng116688",
+      "createdAt": "Sun Feb 22 02:05:43 +0000 2026",
+      "description": "个人品牌淘宝👔:Chill boy 个人VX:Yi_cheng116688",
+      "entities": {
+        "description": {}
+      },
+      "profileBannerUrl": "https://pbs.twimg.com/profile_banners/2025391478550528004/1777367193",
+      "profileImageUrlHttps": ""
+    }
+  },
+  {
     "restId": "1537888272248016899",
     "legacy": {
       "name": "摇裤儿",
@@ -11241,7 +11275,7 @@
       "name": "FF",
       "screenName": "zhy02797897",
       "createdAt": "Sun Dec 09 05:57:08 +0000 2018",
-      "description": "SPA💆🏻‍♂️空降✈️可私信\n\n11.17-11.29 深圳",
+      "description": "SPA💆🏻‍♂️空降✈️可私信",
       "entities": {
         "description": {}
       },
