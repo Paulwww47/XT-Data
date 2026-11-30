@@ -347,19 +347,17 @@
     "media_type": "videos",
     "url": "https://video.twimg.com/amplify_video/2127448045952634880/vid/avc1/1080x1920/rkZ-MA1DPZ6PA908.mp4?tag=29",
     "read_time": "2026-12-01T02:03:22",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "urllib3 HTTPError ('Connection aborted.', TimeoutError('The write operation timed out'))",
-      "timestamp": "2026-12-01T03:02:18",
-      "notification_sent": false
+      "success": true,
+      "message_id": 49065,
+      "timestamp": "2026-12-01T04:02:20"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 4.85,
-      "timestamp": "2026-12-01T03:01:57",
+      "timestamp": "2026-12-01T04:02:16",
       "download_attempts": 0
     },
     "full_text": "充血了 https://t.co/ihDOj6ediZ",
@@ -609,22 +607,46 @@
     "media_type": "videos",
     "url": "https://video.twimg.com/amplify_video/2127463603674759168/vid/avc1/720x734/6Ndl5gyjG4XLlA87.mp4?tag=29",
     "read_time": "2026-12-01T03:01:57",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "urllib3 HTTPError ('Connection aborted.', TimeoutError('The write operation timed out'))",
-      "timestamp": "2026-12-01T03:02:39",
-      "notification_sent": false
+      "success": true,
+      "message_id": 49066,
+      "timestamp": "2026-12-01T04:02:23"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 10.2,
-      "timestamp": "2026-12-01T03:02:19",
+      "timestamp": "2026-12-01T04:02:21",
       "download_attempts": 0
     },
     "full_text": "013\n采访腹肌直男人夫，方言粗口，黑🧦，大脚。喷射 https://t.co/3V3WSp7uE8",
     "publish_time": "2026-12-01T02:04:18"
+  },
+  {
+    "tweet_id": "2127484801804546403",
+    "file_name": "tUxqJ6hnqFFuIypB.mp4",
+    "user": {
+      "screen_name": "thisisforoasis",
+      "name": "Kepler-1b"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2127484762281705472/vid/avc1/720x910/tUxqJ6hnqFFuIypB.mp4?tag=29",
+    "read_time": "2026-12-01T04:02:16",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49067,
+      "timestamp": "2026-12-01T04:02:25"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 2.01,
+      "timestamp": "2026-12-01T04:02:24",
+      "download_attempts": 0
+    },
+    "full_text": "oldclip https://t.co/RDKVKLCetK",
+    "publish_time": "2026-12-01T03:27:58"
   }
 ]
