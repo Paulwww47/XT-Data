@@ -743,7 +743,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (115.74MB > 50.00MB)",
       "timestamp": "2026-11-30T09:02:02",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -936,5 +936,317 @@
     },
     "full_text": "今晚炒个什么菜呢😏 https://t.co/ka6vtp22fU",
     "publish_time": "2026-11-30T08:59:50"
+  },
+  {
+    "tweet_id": "2127207024413016362",
+    "file_name": "unjkZ3BEWSdmP9WW.mp4",
+    "user": {
+      "screen_name": "cdlrte",
+      "name": "沈阳空少"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2127206545335447552/vid/avc1/720x1280/unjkZ3BEWSdmP9WW.mp4?tag=14",
+    "read_time": "2026-11-30T10:01:54",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 48912,
+      "timestamp": "2026-11-30T10:01:59"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 2.35,
+      "timestamp": "2026-11-30T10:01:55",
+      "download_attempts": 0
+    },
+    "full_text": "已婚高精力大叔，颜喷超绝角度体验 https://t.co/jzMf7J3hHn",
+    "publish_time": "2026-11-30T09:04:10"
+  },
+  {
+    "tweet_id": "2127209851772399701",
+    "file_name": "HYVeEpKbAAAIRC_.jpg",
+    "user": {
+      "screen_name": "HausofWord",
+      "name": "WordWang"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYVeEpKbAAAIRC_.jpg",
+    "read_time": "2026-11-30T10:01:54",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 48913,
+      "timestamp": "2026-11-30T10:02:01"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.21,
+      "timestamp": "2026-11-30T10:01:59",
+      "download_attempts": 0
+    },
+    "full_text": "Chuanzerland 2.0 https://t.co/zNbcKZiXAv",
+    "publish_time": "2026-11-30T09:15:24"
+  },
+  {
+    "tweet_id": "2127209851772399701",
+    "file_name": "HYVeEpNb0AACGaN.jpg",
+    "user": {
+      "screen_name": "HausofWord",
+      "name": "WordWang"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYVeEpNb0AACGaN.jpg",
+    "read_time": "2026-11-30T10:01:54",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 48914,
+      "timestamp": "2026-11-30T10:02:01"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.19,
+      "timestamp": "2026-11-30T10:01:59",
+      "download_attempts": 0
+    },
+    "full_text": "Chuanzerland 2.0 https://t.co/zNbcKZiXAv",
+    "publish_time": "2026-11-30T09:15:24"
+  },
+  {
+    "tweet_id": "2127209851772399701",
+    "file_name": "HYVeEpGaoAAtFay.jpg",
+    "user": {
+      "screen_name": "HausofWord",
+      "name": "WordWang"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYVeEpGaoAAtFay.jpg",
+    "read_time": "2026-11-30T10:01:54",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 48915,
+      "timestamp": "2026-11-30T10:02:01"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.24,
+      "timestamp": "2026-11-30T10:01:59",
+      "download_attempts": 0
+    },
+    "full_text": "Chuanzerland 2.0 https://t.co/zNbcKZiXAv",
+    "publish_time": "2026-11-30T09:15:24"
+  },
+  {
+    "tweet_id": "2127209851772399701",
+    "file_name": "HYVeEpHaQAAbU3p.jpg",
+    "user": {
+      "screen_name": "HausofWord",
+      "name": "WordWang"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYVeEpHaQAAbU3p.jpg",
+    "read_time": "2026-11-30T10:01:54",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 48916,
+      "timestamp": "2026-11-30T10:02:01"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.15,
+      "timestamp": "2026-11-30T10:02:00",
+      "download_attempts": 0
+    },
+    "full_text": "Chuanzerland 2.0 https://t.co/zNbcKZiXAv",
+    "publish_time": "2026-11-30T09:15:24"
+  },
+  {
+    "tweet_id": "2127211172747497544",
+    "file_name": "HYVfPpwbgAAskSe.jpg",
+    "user": {
+      "screen_name": "Big_straight_H",
+      "name": "荒"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYVfPpwbgAAskSe.jpg",
+    "read_time": "2026-11-30T10:01:54",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 48917,
+      "timestamp": "2026-11-30T10:02:02"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-11-30T10:02:01",
+      "download_attempts": 0
+    },
+    "full_text": "如果自己被懷疑是直男\n要如何自證 有人有好方法嗎？ https://t.co/hQkFsXmLcv",
+    "publish_time": "2026-11-30T09:20:39"
+  },
+  {
+    "tweet_id": "2127213844862996600",
+    "file_name": "HYVhttHaYAAHwlT.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYVhttHaYAAHwlT.jpg",
+    "read_time": "2026-11-30T10:01:54",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 48918,
+      "timestamp": "2026-11-30T10:02:03"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.24,
+      "timestamp": "2026-11-30T10:02:02",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/6T7NvCBTkR",
+    "publish_time": "2026-11-30T09:31:16"
+  },
+  {
+    "tweet_id": "2127213975045853214",
+    "file_name": "HYVh1DEaAAA3vBF.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYVh1DEaAAA3vBF.jpg",
+    "read_time": "2026-11-30T10:01:54",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 48919,
+      "timestamp": "2026-11-30T10:02:04"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.17,
+      "timestamp": "2026-11-30T10:02:03",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/ZVD5oqynXW",
+    "publish_time": "2026-11-30T09:31:48"
+  },
+  {
+    "tweet_id": "2127214164372504884",
+    "file_name": "HYVh_s8a4AAJF3n.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYVh_s8a4AAJF3n.jpg",
+    "read_time": "2026-11-30T10:01:54",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 48920,
+      "timestamp": "2026-11-30T10:02:05"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-11-30T10:02:04",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/cD5KYXTi9N",
+    "publish_time": "2026-11-30T09:32:33"
+  },
+  {
+    "tweet_id": "2127215852760248391",
+    "file_name": "HYVjiVxboAAoEVH.jpg",
+    "user": {
+      "screen_name": "Leon_pan999",
+      "name": "Leon"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYVjiVxboAAoEVH.jpg",
+    "read_time": "2026-11-30T10:01:54",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 48921,
+      "timestamp": "2026-11-30T10:02:06"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2026-11-30T10:02:05",
+      "download_attempts": 0
+    },
+    "full_text": "什么意思到底 体脂率从13%到18%了\n增脂中🙂 https://t.co/27BbUHLjE6",
+    "publish_time": "2026-11-30T09:39:15"
+  },
+  {
+    "tweet_id": "2127215852760248391",
+    "file_name": "HYVjiVubIAAFkmv.jpg",
+    "user": {
+      "screen_name": "Leon_pan999",
+      "name": "Leon"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYVjiVubIAAFkmv.jpg",
+    "read_time": "2026-11-30T10:01:54",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 48922,
+      "timestamp": "2026-11-30T10:02:06"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-11-30T10:02:05",
+      "download_attempts": 0
+    },
+    "full_text": "什么意思到底 体脂率从13%到18%了\n增脂中🙂 https://t.co/27BbUHLjE6",
+    "publish_time": "2026-11-30T09:39:15"
+  },
+  {
+    "tweet_id": "2127217598802846059",
+    "file_name": "43YPVBeP1-8jAJaO.mp4",
+    "user": {
+      "screen_name": "BBoy1069",
+      "name": "我是臭直男"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2127217550455189504/vid/avc1/720x1336/43YPVBeP1-8jAJaO.mp4?tag=14",
+    "read_time": "2026-11-30T10:01:54",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 48923,
+      "timestamp": "2026-11-30T10:02:08"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.51,
+      "timestamp": "2026-11-30T10:02:07",
+      "download_attempts": 0
+    },
+    "full_text": "【2026年11月30日】今日資源已經更新！以下視頻與更新資源無關！ https://t.co/33Fe8ZXDJz",
+    "publish_time": "2026-11-30T09:46:12"
   }
 ]
