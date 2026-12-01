@@ -1549,7 +1549,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (53.22MB > 50.00MB)",
       "timestamp": "2026-12-01T12:02:12",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -1820,5 +1820,239 @@
     },
     "full_text": "序 赠~ https://t.co/J9e8xevU5H",
     "publish_time": "2026-12-01T11:51:32"
+  },
+  {
+    "tweet_id": "2127616365507068391",
+    "file_name": "HYbPzfraEAAdZXk.jpg",
+    "user": {
+      "screen_name": "EA7777766666",
+      "name": "EA.7"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYbPzfraEAAdZXk.jpg",
+    "read_time": "2026-12-01T13:01:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49112,
+      "timestamp": "2026-12-01T13:01:44"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-01T13:01:42",
+      "download_attempts": 0
+    },
+    "full_text": "晚上睡不着，约个肌肉男玩玩，ns https://t.co/3vyHP4Bu6u",
+    "publish_time": "2026-12-01T12:10:45"
+  },
+  {
+    "tweet_id": "2127616365507068391",
+    "file_name": "HYbPzfqbIAA0nAU.jpg",
+    "user": {
+      "screen_name": "EA7777766666",
+      "name": "EA.7"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYbPzfqbIAA0nAU.jpg",
+    "read_time": "2026-12-01T13:01:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49113,
+      "timestamp": "2026-12-01T13:01:44"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-01T13:01:42",
+      "download_attempts": 0
+    },
+    "full_text": "晚上睡不着，约个肌肉男玩玩，ns https://t.co/3vyHP4Bu6u",
+    "publish_time": "2026-12-01T12:10:45"
+  },
+  {
+    "tweet_id": "2127616365507068391",
+    "file_name": "HYbPzfwa4AAwZtx.jpg",
+    "user": {
+      "screen_name": "EA7777766666",
+      "name": "EA.7"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYbPzfwa4AAwZtx.jpg",
+    "read_time": "2026-12-01T13:01:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49114,
+      "timestamp": "2026-12-01T13:01:44"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-01T13:01:42",
+      "download_attempts": 0
+    },
+    "full_text": "晚上睡不着，约个肌肉男玩玩，ns https://t.co/3vyHP4Bu6u",
+    "publish_time": "2026-12-01T12:10:45"
+  },
+  {
+    "tweet_id": "2127617783810924685",
+    "file_name": "HYbRFx_a0AACpko.jpg",
+    "user": {
+      "screen_name": "liangguai1",
+      "name": "亮拐"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYbRFx_a0AACpko.jpg",
+    "read_time": "2026-12-01T13:01:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49115,
+      "timestamp": "2026-12-01T13:01:46"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.23,
+      "timestamp": "2026-12-01T13:01:44",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/r6NevWiWUR",
+    "publish_time": "2026-12-01T12:16:23"
+  },
+  {
+    "tweet_id": "2127623608755425640",
+    "file_name": "HYbWERabcAApvUd.jpg",
+    "user": {
+      "screen_name": "uncledoggie",
+      "name": "小狼叔"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYbWERabcAApvUd.jpg",
+    "read_time": "2026-12-01T13:01:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49116,
+      "timestamp": "2026-12-01T13:01:47"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-01T13:01:46",
+      "download_attempts": 0
+    },
+    "full_text": "试试新赛道🤔 https://t.co/qVnlLTy6dQ",
+    "publish_time": "2026-12-01T12:39:32"
+  },
+  {
+    "tweet_id": "2127624875523371391",
+    "file_name": "HYbXi5caQAAyjVq.jpg",
+    "user": {
+      "screen_name": "yichimo0720",
+      "name": "摇裤儿"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYbXi5caQAAyjVq.jpg",
+    "read_time": "2026-12-01T13:01:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49117,
+      "timestamp": "2026-12-01T13:01:49"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-01T13:01:47",
+      "download_attempts": 0
+    },
+    "full_text": "心血来潮找豆包形容了下类型，我很满意哈哈哈哈。很难定义，算要求很高？还是不算高呢？但有种去商k喜悦感哈哈哈🤣 https://t.co/tUWkUTHvuS",
+    "publish_time": "2026-12-01T12:44:34"
+  },
+  {
+    "tweet_id": "2127624875523371391",
+    "file_name": "HYbXi5caAAAoIZG.jpg",
+    "user": {
+      "screen_name": "yichimo0720",
+      "name": "摇裤儿"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYbXi5caAAAoIZG.jpg",
+    "read_time": "2026-12-01T13:01:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49118,
+      "timestamp": "2026-12-01T13:01:49"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-01T13:01:47",
+      "download_attempts": 0
+    },
+    "full_text": "心血来潮找豆包形容了下类型，我很满意哈哈哈哈。很难定义，算要求很高？还是不算高呢？但有种去商k喜悦感哈哈哈🤣 https://t.co/tUWkUTHvuS",
+    "publish_time": "2026-12-01T12:44:34"
+  },
+  {
+    "tweet_id": "2127624875523371391",
+    "file_name": "HYbXi5caUAAEZ3x.jpg",
+    "user": {
+      "screen_name": "yichimo0720",
+      "name": "摇裤儿"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYbXi5caUAAEZ3x.jpg",
+    "read_time": "2026-12-01T13:01:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49119,
+      "timestamp": "2026-12-01T13:01:49"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-01T13:01:47",
+      "download_attempts": 0
+    },
+    "full_text": "心血来潮找豆包形容了下类型，我很满意哈哈哈哈。很难定义，算要求很高？还是不算高呢？但有种去商k喜悦感哈哈哈🤣 https://t.co/tUWkUTHvuS",
+    "publish_time": "2026-12-01T12:44:34"
+  },
+  {
+    "tweet_id": "2127624875523371391",
+    "file_name": "HYbXi5tbUAAC8W9.jpg",
+    "user": {
+      "screen_name": "yichimo0720",
+      "name": "摇裤儿"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYbXi5tbUAAC8W9.jpg",
+    "read_time": "2026-12-01T13:01:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49120,
+      "timestamp": "2026-12-01T13:01:49"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-01T13:01:47",
+      "download_attempts": 0
+    },
+    "full_text": "心血来潮找豆包形容了下类型，我很满意哈哈哈哈。很难定义，算要求很高？还是不算高呢？但有种去商k喜悦感哈哈哈🤣 https://t.co/tUWkUTHvuS",
+    "publish_time": "2026-12-01T12:44:34"
   }
 ]
