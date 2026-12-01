@@ -808,6 +808,20 @@
     }
   },
   {
+    "restId": "2058237097262379008",
+    "legacy": {
+      "name": "Arthur",
+      "screenName": "Arthur_bff",
+      "createdAt": "Sat May 23 17:25:22 +0000 2026",
+      "description": "性瘾 1️⃣ 坐标深圳 0755 南山",
+      "entities": {
+        "description": {}
+      },
+      "profileBannerUrl": "https://pbs.twimg.com/profile_banners/2058237097262379008/1780302281",
+      "profileImageUrlHttps": ""
+    }
+  },
+  {
     "restId": "1785178171609956352",
     "legacy": {
       "name": "阿斯巴龙",
@@ -5115,20 +5129,6 @@
     }
   },
   {
-    "restId": "1108394863488172032",
-    "legacy": {
-      "name": "kean～互推私",
-      "screenName": "kkkean2",
-      "createdAt": "Wed Mar 20 15:48:23 +0000 2019",
-      "description": "",
-      "entities": {
-        "description": {}
-      },
-      "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1108394863488172032/1580087632",
-      "profileImageUrlHttps": ""
-    }
-  },
-  {
     "restId": "1746051660122861568",
     "legacy": {
       "name": "KK -西安",
@@ -5813,7 +5813,7 @@
       "name": "维克",
       "screenName": "liuweikeee",
       "createdAt": "Wed Nov 04 13:22:53 +0000 2026",
-      "description": "May we live in interesting times.\nMay the odds be ever in your favor.\n别总是大惊小怪的 /🚪1️⃣8️⃣8️⃣",
+      "description": "May we live in interesting times.\nMay the odds be ever in your favor.\n拜托别总是大惊小怪的 /🚪1️⃣8️⃣8️⃣",
       "entities": {
         "description": {}
       },
@@ -6250,16 +6250,25 @@
       "name": "战地女记者1号",
       "screenName": "MarioRobles57",
       "createdAt": "Mon Jan 11 19:13:01 +0000 2016",
-      "description": "所有视频可以单出，喜欢的带视频编号私\n✈️ https://t.co/nez300zYgz",
+      "description": "所有视频可以单出，还有进群喜欢的带视频编号私  ✈️预览群https://t.co/PgKIRxJdeu\n\n✈️ https://t.co/nez300zYgz",
       "entities": {
         "description": {
           "urls": [
             {
+              "display_url": "t.me/+1o-mNYr0Kv9iO…",
+              "expanded_url": "https://t.me/+1o-mNYr0Kv9iOWQ9",
+              "indices": [
+                29,
+                52
+              ],
+              "url": "https://t.co/PgKIRxJdeu"
+            },
+            {
               "display_url": "t.me/aaa9998bbb",
               "expanded_url": "https://t.me/aaa9998bbb",
               "indices": [
-                22,
-                45
+                57,
+                80
               ],
               "url": "https://t.co/nez300zYgz"
             }
@@ -8332,10 +8341,10 @@
   {
     "restId": "91329046",
     "legacy": {
-      "name": "青霧流星",
+      "name": "白河 遥",
       "screenName": "SGamble5909",
       "createdAt": "Fri Nov 20 12:24:02 +0000 2009",
-      "description": "あおきりゅうせいと読みます。静かな夜の見聞を綴ります。 それ以外については、今はまだ影の薄き人です。",
+      "description": "気分次第でイラストを描く人。愛犬とゲームが趣味。食いしん坊。 悠真兄貴でPCゲーム中心に動画投稿中！ 無断転載禁止・AI学習禁止 Don't reupload my art. Don't use my art for AI training.",
       "entities": {
         "description": {},
         "url": {
@@ -8352,7 +8361,7 @@
           ]
         }
       },
-      "profileBannerUrl": "https://pbs.twimg.com/profile_banners/91329046/1796058347",
+      "profileBannerUrl": "https://pbs.twimg.com/profile_banners/91329046/1796095077",
       "profileImageUrlHttps": ""
     }
   },
