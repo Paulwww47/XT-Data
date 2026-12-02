@@ -297,5 +297,33 @@
     "tweetUrl": "https://x.com/eric_kk97/status/2128239754047377426",
     "fullText": "austin223892 https://t.co/gNsANceJEX",
     "publishTime": "2026-12-03T05:27:52"
+  },
+  {
+    "user": {
+      "screenName": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYkaAF8awAAw6tV.jpg"
+    ],
+    "videos": [],
+    "expandUrls": [],
+    "tweetUrl": "https://x.com/eric_kk97/status/2128260893603733718",
+    "fullText": "https://t.co/TFZlQOL6wj",
+    "publishTime": "2026-12-03T06:51:52"
+  },
+  {
+    "user": {
+      "screenName": "EdwinBigEnergy",
+      "name": "青蛙不会游泳"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYkanBCacAANhN8.jpg"
+    ],
+    "videos": [],
+    "expandUrls": [],
+    "tweetUrl": "https://x.com/EdwinBigEnergy/status/2128261563757056253",
+    "fullText": "S https://t.co/P0KxBxa6iG",
+    "publishTime": "2026-12-03T06:54:32"
   }
 ]
