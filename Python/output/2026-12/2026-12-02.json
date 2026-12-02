@@ -3396,8 +3396,8 @@
       "success": false,
       "error_type": "download_error",
       "message": "404 Client Error: Not Found for url: https://video.twimg.com/amplify_video/2128075882409627648/vid/avc1/1280x720/8AmDrMTnH7rsWXVH.mp4?tag=29",
-      "timestamp": "2026-12-02T20:03:31",
-      "download_attempts": 2
+      "timestamp": "2026-12-02T21:01:49",
+      "download_attempts": 3
     },
     "full_text": "我的倒膜开箱，做工细节各方面都很不错，还原度很高，后面的还没有收到，到时候再出一个后面的开箱分享，还没下单的粉丝们可以先冲了！@HOSHII_mti \n\n阿宁倒模链接：https://t.co/buD1jVwT4B https://t.co/grQLhbXUIE",
     "publish_time": "2026-12-02T18:38:01"
@@ -3739,5 +3739,213 @@
     },
     "full_text": "冬天可以很多天不射 一射射超浓✈️ https://t.co/AIl1qQ39ZY",
     "publish_time": "2026-12-02T19:59:21"
+  },
+  {
+    "tweet_id": "2128100361026318524",
+    "file_name": "uj5fofJtbeIaqxYK.mp4",
+    "user": {
+      "screen_name": "hymanjuan4",
+      "name": "HL"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2128100348669935616/vid/avc1/360x640/uj5fofJtbeIaqxYK.mp4?tag=29",
+    "read_time": "2026-12-02T21:01:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49346,
+      "timestamp": "2026-12-02T21:01:52"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.76,
+      "timestamp": "2026-12-02T21:01:50",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/cPDoQVK8x6",
+    "publish_time": "2026-12-02T20:13:58"
+  },
+  {
+    "tweet_id": "2128106785412432033",
+    "file_name": "HYiN1v5bcAAUQub.jpg",
+    "user": {
+      "screen_name": "deng2395",
+      "name": "哈柴"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYiN1v5bcAAUQub.jpg",
+    "read_time": "2026-12-02T21:01:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49347,
+      "timestamp": "2026-12-02T21:01:53"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.18,
+      "timestamp": "2026-12-02T21:01:52",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/KhKM2bOlyT",
+    "publish_time": "2026-12-02T20:39:30"
+  },
+  {
+    "tweet_id": "2128108591353909543",
+    "file_name": "HYiPem3bEAAkvtu.jpg",
+    "user": {
+      "screen_name": "runlielie",
+      "name": "迷路员"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYiPem3bEAAkvtu.jpg",
+    "read_time": "2026-12-02T21:01:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49348,
+      "timestamp": "2026-12-02T21:01:54"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-02T21:01:53",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/XiILVDxY92",
+    "publish_time": "2026-12-02T20:46:41"
+  },
+  {
+    "tweet_id": "2128108591353909543",
+    "file_name": "HYiPem5bcAAfBqm.jpg",
+    "user": {
+      "screen_name": "runlielie",
+      "name": "迷路员"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYiPem5bcAAfBqm.jpg",
+    "read_time": "2026-12-02T21:01:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49349,
+      "timestamp": "2026-12-02T21:01:54"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-02T21:01:53",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/XiILVDxY92",
+    "publish_time": "2026-12-02T20:46:41"
+  },
+  {
+    "tweet_id": "2128109500754473262",
+    "file_name": "HYiQTpzbwAAjryP.jpg",
+    "user": {
+      "screen_name": "runlielie",
+      "name": "迷路员"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYiQTpzbwAAjryP.jpg",
+    "read_time": "2026-12-02T21:01:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49350,
+      "timestamp": "2026-12-02T21:01:55"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-02T21:01:54",
+      "download_attempts": 0
+    },
+    "full_text": "支持环大陆歌手 https://t.co/OMfsfm918w",
+    "publish_time": "2026-12-02T20:50:17"
+  },
+  {
+    "tweet_id": "2128109500754473262",
+    "file_name": "HYiQTp3bkAAABSt.jpg",
+    "user": {
+      "screen_name": "runlielie",
+      "name": "迷路员"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYiQTp3bkAAABSt.jpg",
+    "read_time": "2026-12-02T21:01:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49351,
+      "timestamp": "2026-12-02T21:01:55"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-02T21:01:54",
+      "download_attempts": 0
+    },
+    "full_text": "支持环大陆歌手 https://t.co/OMfsfm918w",
+    "publish_time": "2026-12-02T20:50:17"
+  },
+  {
+    "tweet_id": "2128110223647007108",
+    "file_name": "oMvmuyWN_4SndrrP.mp4",
+    "user": {
+      "screen_name": "Sesedeao",
+      "name": "春夏冬中"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2128110175542460416/vid/avc1/542x726/oMvmuyWN_4SndrrP.mp4?tag=29",
+    "read_time": "2026-12-02T21:01:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49352,
+      "timestamp": "2026-12-02T21:01:57"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.73,
+      "timestamp": "2026-12-02T21:01:55",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/ZT0kvIHY1F",
+    "publish_time": "2026-12-02T20:53:10"
+  },
+  {
+    "tweet_id": "2128110916063682687",
+    "file_name": "uJPTjU_cMKczfpd4.mp4",
+    "user": {
+      "screen_name": "Sesedeao",
+      "name": "春夏冬中"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2128110904474804225/vid/avc1/960x544/uJPTjU_cMKczfpd4.mp4?tag=29",
+    "read_time": "2026-12-02T21:01:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49353,
+      "timestamp": "2026-12-02T21:01:58"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.94,
+      "timestamp": "2026-12-02T21:01:57",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/Tsk7eW2Z8N",
+    "publish_time": "2026-12-02T20:55:55"
   }
 ]
