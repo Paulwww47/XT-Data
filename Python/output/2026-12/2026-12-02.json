@@ -1751,19 +1751,17 @@
     "media_type": "images",
     "url": "https://pbs.twimg.com/media/HYgXdluagAAj4Vc.jpg",
     "read_time": "2026-12-02T13:02:59",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "[Errno 2] No such file or directory: '../downloads/HYgXdluagAAj4Vc.jpg'",
-      "timestamp": "2026-12-02T14:01:45",
-      "notification_sent": false
+      "success": true,
+      "message_id": 49289,
+      "timestamp": "2026-12-02T15:01:40"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.09,
-      "timestamp": "2026-12-02T13:02:59",
+      "timestamp": "2026-12-02T15:01:35",
       "download_attempts": 0
     },
     "full_text": "26 年总结一下 https://t.co/fbwW0ibbqD",
@@ -1779,19 +1777,17 @@
     "media_type": "images",
     "url": "https://pbs.twimg.com/media/HYgXdlyaMAAAoPn.jpg",
     "read_time": "2026-12-02T13:02:59",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "[Errno 2] No such file or directory: '../downloads/HYgXdlyaMAAAoPn.jpg'",
-      "timestamp": "2026-12-02T14:01:45",
-      "notification_sent": false
+      "success": true,
+      "message_id": 49290,
+      "timestamp": "2026-12-02T15:01:40"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.07,
-      "timestamp": "2026-12-02T13:02:59",
+      "timestamp": "2026-12-02T15:01:35",
       "download_attempts": 0
     },
     "full_text": "26 年总结一下 https://t.co/fbwW0ibbqD",
@@ -1807,19 +1803,17 @@
     "media_type": "videos",
     "url": "https://video.twimg.com/amplify_video/2127976620959178752/vid/avc1/720x1278/R0xTYffnbzV74njR.mp4?tag=29",
     "read_time": "2026-12-02T13:02:59",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "[Errno 2] No such file or directory: '../downloads/R0xTYffnbzV74njR.mp4'",
-      "timestamp": "2026-12-02T14:01:45",
-      "notification_sent": false
+      "success": true,
+      "message_id": 49291,
+      "timestamp": "2026-12-02T15:01:40"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.55,
-      "timestamp": "2026-12-02T13:03:00",
+      "timestamp": "2026-12-02T15:01:35",
       "download_attempts": 0
     },
     "full_text": "26 年总结一下 https://t.co/fbwW0ibbqD",
@@ -1835,19 +1829,17 @@
     "media_type": "videos",
     "url": "https://video.twimg.com/amplify_video/2127976620959096832/vid/avc1/720x1278/mq8SZYm9igozkiL2.mp4?tag=29",
     "read_time": "2026-12-02T13:02:59",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "[Errno 2] No such file or directory: '../downloads/mq8SZYm9igozkiL2.mp4'",
-      "timestamp": "2026-12-02T14:01:45",
-      "notification_sent": false
+      "success": true,
+      "message_id": 49292,
+      "timestamp": "2026-12-02T15:01:40"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.61,
-      "timestamp": "2026-12-02T13:03:00",
+      "timestamp": "2026-12-02T15:01:35",
       "download_attempts": 0
     },
     "full_text": "26 年总结一下 https://t.co/fbwW0ibbqD",
@@ -1863,19 +1855,17 @@
     "media_type": "videos",
     "url": "https://video.twimg.com/amplify_video/2127976620980105217/vid/avc1/720x1278/jIPZQTef1V1YZ-sl.mp4?tag=29",
     "read_time": "2026-12-02T13:02:59",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "[Errno 2] No such file or directory: '../downloads/jIPZQTef1V1YZ-sl.mp4'",
-      "timestamp": "2026-12-02T14:01:45",
-      "notification_sent": false
+      "success": true,
+      "message_id": 49293,
+      "timestamp": "2026-12-02T15:01:40"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.63,
-      "timestamp": "2026-12-02T13:03:00",
+      "timestamp": "2026-12-02T15:01:35",
       "download_attempts": 0
     },
     "full_text": "26 年总结一下 https://t.co/fbwW0ibbqD",
@@ -1891,19 +1881,17 @@
     "media_type": "videos",
     "url": "https://video.twimg.com/amplify_video/2127976620980072448/vid/avc1/720x1278/Iven7W5Q2E5iPdp2.mp4?tag=29",
     "read_time": "2026-12-02T13:02:59",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "[Errno 2] No such file or directory: '../downloads/Iven7W5Q2E5iPdp2.mp4'",
-      "timestamp": "2026-12-02T14:01:45",
-      "notification_sent": false
+      "success": true,
+      "message_id": 49294,
+      "timestamp": "2026-12-02T15:01:40"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.68,
-      "timestamp": "2026-12-02T13:03:00",
+      "timestamp": "2026-12-02T15:01:35",
       "download_attempts": 0
     },
     "full_text": "26 年总结一下 https://t.co/fbwW0ibbqD",
@@ -1919,19 +1907,17 @@
     "media_type": "videos",
     "url": "https://video.twimg.com/amplify_video/2127976620971671552/vid/avc1/720x1278/sNMfdSQki-9znTds.mp4?tag=29",
     "read_time": "2026-12-02T13:02:59",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "[Errno 2] No such file or directory: '../downloads/sNMfdSQki-9znTds.mp4'",
-      "timestamp": "2026-12-02T14:01:45",
-      "notification_sent": false
+      "success": true,
+      "message_id": 49295,
+      "timestamp": "2026-12-02T15:01:40"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.66,
-      "timestamp": "2026-12-02T13:03:00",
+      "timestamp": "2026-12-02T15:01:36",
       "download_attempts": 0
     },
     "full_text": "26 年总结一下 https://t.co/fbwW0ibbqD",
@@ -1947,19 +1933,17 @@
     "media_type": "videos",
     "url": "https://video.twimg.com/amplify_video/2127976620980142080/vid/avc1/720x1278/KBsuyOtIqgu-EvA3.mp4?tag=29",
     "read_time": "2026-12-02T13:02:59",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "[Errno 2] No such file or directory: '../downloads/KBsuyOtIqgu-EvA3.mp4'",
-      "timestamp": "2026-12-02T14:01:45",
-      "notification_sent": false
+      "success": true,
+      "message_id": 49296,
+      "timestamp": "2026-12-02T15:01:40"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.71,
-      "timestamp": "2026-12-02T13:03:00",
+      "timestamp": "2026-12-02T15:01:36",
       "download_attempts": 0
     },
     "full_text": "26 年总结一下 https://t.co/fbwW0ibbqD",
@@ -2458,5 +2442,239 @@
     },
     "full_text": "握住吃 https://t.co/TGFvQiNkO1",
     "publish_time": "2026-12-02T13:59:35"
+  },
+  {
+    "tweet_id": "2128006775039561793",
+    "file_name": "HYgy4PybQAEMDJ0.jpg",
+    "user": {
+      "screen_name": "huiyoudafuji",
+      "name": "会有大腹肌（武汉"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYgy4PybQAEMDJ0.jpg",
+    "read_time": "2026-12-02T15:01:35",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49297,
+      "timestamp": "2026-12-02T15:01:40"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-02T15:01:40",
+      "download_attempts": 0
+    },
+    "full_text": "关注一下我的FansOne https://t.co/aJblPDleBJ",
+    "publish_time": "2026-12-02T14:02:06"
+  },
+  {
+    "tweet_id": "2128008220094628117",
+    "file_name": "HYgs0PNbAAAP8gN.jpg",
+    "user": {
+      "screen_name": "youdi",
+      "name": "HARUEHUN AIRRY 王子部落"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYgs0PNbAAAP8gN.jpg",
+    "read_time": "2026-12-02T15:01:35",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49298,
+      "timestamp": "2026-12-02T15:01:41"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-02T15:01:40",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/hL1h7f6WN3",
+    "publish_time": "2026-12-02T14:07:50"
+  },
+  {
+    "tweet_id": "2128010589717069950",
+    "file_name": "ZAkW813hKC4IbNTy.mp4",
+    "user": {
+      "screen_name": "youdi",
+      "name": "HARUEHUN AIRRY 王子部落"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2128010460624769024/vid/avc1/720x1280/ZAkW813hKC4IbNTy.mp4?tag=29",
+    "read_time": "2026-12-02T15:01:35",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49299,
+      "timestamp": "2026-12-02T15:01:42"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.93,
+      "timestamp": "2026-12-02T15:01:41",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/LKFEwwLxSy",
+    "publish_time": "2026-12-02T14:17:15"
+  },
+  {
+    "tweet_id": "2128011524749086814",
+    "file_name": "I2KWhEa9-gN-rNZj.mp4",
+    "user": {
+      "screen_name": "youdi",
+      "name": "HARUEHUN AIRRY 王子部落"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2128010688824274944/vid/avc1/1280x720/I2KWhEa9-gN-rNZj.mp4?tag=29",
+    "read_time": "2026-12-02T15:01:35",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49300,
+      "timestamp": "2026-12-02T15:01:44"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.05,
+      "timestamp": "2026-12-02T15:01:43",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/EGzHeK773O",
+    "publish_time": "2026-12-02T14:20:58"
+  },
+  {
+    "tweet_id": "2128011822645338435",
+    "file_name": "5eP4PNIAwNxOVHEF.mp4",
+    "user": {
+      "screen_name": "youdi",
+      "name": "HARUEHUN AIRRY 王子部落"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2128011540397981696/vid/avc1/720x928/5eP4PNIAwNxOVHEF.mp4?tag=29",
+    "read_time": "2026-12-02T15:01:35",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49301,
+      "timestamp": "2026-12-02T15:01:46"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.61,
+      "timestamp": "2026-12-02T15:01:44",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/2BFsC8TW4m",
+    "publish_time": "2026-12-02T14:22:09"
+  },
+  {
+    "tweet_id": "2128014376917774578",
+    "file_name": "HYg5y4ObYAA4jJ0.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYg5y4ObYAA4jJ0.jpg",
+    "read_time": "2026-12-02T15:01:35",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49302,
+      "timestamp": "2026-12-02T15:01:47"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2026-12-02T15:01:46",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/YZDuHTJ3IH",
+    "publish_time": "2026-12-02T14:32:18"
+  },
+  {
+    "tweet_id": "2128015576098619571",
+    "file_name": "mafEkbV0Ho1B7qe5.mp4",
+    "user": {
+      "screen_name": "hhh752093296",
+      "name": "大力宝宝"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2128015516627611648/vid/avc1/1274x720/mafEkbV0Ho1B7qe5.mp4?tag=29",
+    "read_time": "2026-12-02T15:01:35",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49303,
+      "timestamp": "2026-12-02T15:01:48"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.22,
+      "timestamp": "2026-12-02T15:01:47",
+      "download_attempts": 0
+    },
+    "full_text": "11万粉了给家人们发波福利电报群限时七天内免费进、暂时不收了。想进的电报找我，拉你进群不要在私信推特、我不回   电报：https://t.co/JNOfAS5xM3\n 暗号：大力～（注意素质）～ https://t.co/79Tc9fyFrt",
+    "publish_time": "2026-12-02T14:37:04"
+  },
+  {
+    "tweet_id": "2128017279841632764",
+    "file_name": "TyYGQsu-EQDDyWaj.mp4",
+    "user": {
+      "screen_name": "sx84604818",
+      "name": "Rexsonic Man+ suits & socks"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2128017242034167808/vid/avc1/720x1280/TyYGQsu-EQDDyWaj.mp4?tag=29",
+    "read_time": "2026-12-02T15:01:35",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49304,
+      "timestamp": "2026-12-02T15:01:50"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 2.82,
+      "timestamp": "2026-12-02T15:01:49",
+      "download_attempts": 0
+    },
+    "full_text": "👔西裝愛好者👔 https://t.co/2Bor76Rtd9",
+    "publish_time": "2026-12-02T14:43:50"
+  },
+  {
+    "tweet_id": "2128017335630053810",
+    "file_name": "oT47p9RHMcIZhgE7.mp4",
+    "user": {
+      "screen_name": "hkm1682320",
+      "name": "修勾小柴"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2128017234882879488/vid/avc1/720x1280/oT47p9RHMcIZhgE7.mp4?tag=29",
+    "read_time": "2026-12-02T15:01:35",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49305,
+      "timestamp": "2026-12-02T15:01:52"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.5,
+      "timestamp": "2026-12-02T15:01:50",
+      "download_attempts": 0
+    },
+    "full_text": "小狗爱撸射🥺 https://t.co/RqJ42bO2Pg",
+    "publish_time": "2026-12-02T14:44:04"
   }
 ]
