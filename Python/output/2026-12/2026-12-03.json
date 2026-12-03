@@ -2948,8 +2948,14 @@
     "url": "https://pbs.twimg.com/media/HYnDRLIb0AEWV2C.jpg",
     "read_time": "2026-12-03T20:02:27",
     "is_uploaded": false,
-    "upload_info": {},
-    "is_downloaded": true,
+    "upload_info": {
+      "success": false,
+      "error_type": "api_error",
+      "message": "[Errno 2] No such file or directory: '../downloads/HYnDRLIb0AEWV2C.jpg'",
+      "timestamp": "2026-12-03T21:02:04",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
     "download_info": {
       "success": true,
       "size_mb": 0.15,
@@ -2970,8 +2976,14 @@
     "url": "https://pbs.twimg.com/media/HYnDRLWasAAAxtX.jpg",
     "read_time": "2026-12-03T20:02:27",
     "is_uploaded": false,
-    "upload_info": {},
-    "is_downloaded": true,
+    "upload_info": {
+      "success": false,
+      "error_type": "api_error",
+      "message": "[Errno 2] No such file or directory: '../downloads/HYnDRLWasAAAxtX.jpg'",
+      "timestamp": "2026-12-03T21:02:04",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
     "download_info": {
       "success": true,
       "size_mb": 0.15,
@@ -3101,7 +3113,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (156.19MB > 50.00MB)",
       "timestamp": "2026-12-03T20:02:48",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -3138,5 +3150,473 @@
     },
     "full_text": "12.4—7号 在长沙 https://t.co/6VD4oetYYU",
     "publish_time": "2026-12-03T19:59:02"
+  },
+  {
+    "tweet_id": "2128459462721806784",
+    "file_name": "hHZydr3ynK3Ha_da.mp4",
+    "user": {
+      "screen_name": "LiugangLogan",
+      "name": "刘刚Logan"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2128459433743425538/vid/avc1/1080x1920/hHZydr3ynK3Ha_da.mp4?tag=29",
+    "read_time": "2026-12-03T21:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49504,
+      "timestamp": "2026-12-03T21:02:08"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 2.12,
+      "timestamp": "2026-12-03T21:02:04",
+      "download_attempts": 0
+    },
+    "full_text": "生机勃勃 https://t.co/NBG1kiFTbX",
+    "publish_time": "2026-12-03T20:00:55"
+  },
+  {
+    "tweet_id": "2128461442836009116",
+    "file_name": "WUdkxV9pMm9ujka_.mp4",
+    "user": {
+      "screen_name": "BritaBecker",
+      "name": "女记者77（采访直男版)"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2128461300712046592/vid/avc1/720x738/WUdkxV9pMm9ujka_.mp4?tag=29",
+    "read_time": "2026-12-03T21:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49505,
+      "timestamp": "2026-12-03T21:02:11"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 6.11,
+      "timestamp": "2026-12-03T21:02:09",
+      "download_attempts": 0
+    },
+    "full_text": "016\n勾引指南冰哥哥飞机，顶跨，露脸🐍\n \n#直男飞机 #女记者采访 #采访直男 #兵哥哥 https://t.co/zic7sFD6pA",
+    "publish_time": "2026-12-03T20:08:47"
+  },
+  {
+    "tweet_id": "2128467020324937735",
+    "file_name": "HYnVd-KbcAENwV3.jpg",
+    "user": {
+      "screen_name": "shejishi2020",
+      "name": "摄肌师"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYnVd-KbcAENwV3.jpg",
+    "read_time": "2026-12-03T21:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49506,
+      "timestamp": "2026-12-03T21:02:12"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-03T21:02:11",
+      "download_attempts": 0
+    },
+    "full_text": "新一期作品集（103）即将发布😄 https://t.co/8gAr5Z7IXt",
+    "publish_time": "2026-12-03T20:30:57"
+  },
+  {
+    "tweet_id": "2128467928257642584",
+    "file_name": "HYnWSpqacAAc-z7.jpg",
+    "user": {
+      "screen_name": "RYANMUYU",
+      "name": "Ryan🌈"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYnWSpqacAAc-z7.jpg",
+    "read_time": "2026-12-03T21:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49507,
+      "timestamp": "2026-12-03T21:02:13"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.06,
+      "timestamp": "2026-12-03T21:02:12",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/htjmTNAh07",
+    "publish_time": "2026-12-03T20:34:33"
+  },
+  {
+    "tweet_id": "2128469272506839402",
+    "file_name": "HYnXhF4aAAAAxjB.jpg",
+    "user": {
+      "screen_name": "KUKU62699",
+      "name": "KU酷"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYnXhF4aAAAAxjB.jpg",
+    "read_time": "2026-12-03T21:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49508,
+      "timestamp": "2026-12-03T21:02:14"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2026-12-03T21:02:13",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/hX06HKyDA6",
+    "publish_time": "2026-12-03T20:39:54"
+  },
+  {
+    "tweet_id": "2128470236420882802",
+    "file_name": "HYnYZFiawAADPsq.jpg",
+    "user": {
+      "screen_name": "yichimo0720",
+      "name": "摇裤儿"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYnYZFiawAADPsq.jpg",
+    "read_time": "2026-12-03T21:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49509,
+      "timestamp": "2026-12-03T21:02:18"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.22,
+      "timestamp": "2026-12-03T21:02:14",
+      "download_attempts": 0
+    },
+    "full_text": "还是正经点，太反差的还是放不出来呀😓 https://t.co/VGxFzArDM8",
+    "publish_time": "2026-12-03T20:43:44"
+  },
+  {
+    "tweet_id": "2128470236420882802",
+    "file_name": "HYnYZFqbwAAqIUj.jpg",
+    "user": {
+      "screen_name": "yichimo0720",
+      "name": "摇裤儿"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYnYZFqbwAAqIUj.jpg",
+    "read_time": "2026-12-03T21:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49510,
+      "timestamp": "2026-12-03T21:02:18"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.22,
+      "timestamp": "2026-12-03T21:02:15",
+      "download_attempts": 0
+    },
+    "full_text": "还是正经点，太反差的还是放不出来呀😓 https://t.co/VGxFzArDM8",
+    "publish_time": "2026-12-03T20:43:44"
+  },
+  {
+    "tweet_id": "2128470236420882802",
+    "file_name": "HYnYZFkbEAA-KGT.jpg",
+    "user": {
+      "screen_name": "yichimo0720",
+      "name": "摇裤儿"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYnYZFkbEAA-KGT.jpg",
+    "read_time": "2026-12-03T21:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49511,
+      "timestamp": "2026-12-03T21:02:18"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.22,
+      "timestamp": "2026-12-03T21:02:15",
+      "download_attempts": 0
+    },
+    "full_text": "还是正经点，太反差的还是放不出来呀😓 https://t.co/VGxFzArDM8",
+    "publish_time": "2026-12-03T20:43:44"
+  },
+  {
+    "tweet_id": "2128470236420882802",
+    "file_name": "HYnYZFuboAAH5I-.jpg",
+    "user": {
+      "screen_name": "yichimo0720",
+      "name": "摇裤儿"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYnYZFuboAAH5I-.jpg",
+    "read_time": "2026-12-03T21:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49512,
+      "timestamp": "2026-12-03T21:02:18"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.19,
+      "timestamp": "2026-12-03T21:02:15",
+      "download_attempts": 0
+    },
+    "full_text": "还是正经点，太反差的还是放不出来呀😓 https://t.co/VGxFzArDM8",
+    "publish_time": "2026-12-03T20:43:44"
+  },
+  {
+    "tweet_id": "2128470236420882802",
+    "file_name": "HYnYZFlaIAAfaO1.jpg",
+    "user": {
+      "screen_name": "yichimo0720",
+      "name": "摇裤儿"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYnYZFlaIAAfaO1.jpg",
+    "read_time": "2026-12-03T21:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49513,
+      "timestamp": "2026-12-03T21:02:18"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.19,
+      "timestamp": "2026-12-03T21:02:15",
+      "download_attempts": 0
+    },
+    "full_text": "还是正经点，太反差的还是放不出来呀😓 https://t.co/VGxFzArDM8",
+    "publish_time": "2026-12-03T20:43:44"
+  },
+  {
+    "tweet_id": "2128470236420882802",
+    "file_name": "HYnYZFpaoAADLnL.jpg",
+    "user": {
+      "screen_name": "yichimo0720",
+      "name": "摇裤儿"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYnYZFpaoAADLnL.jpg",
+    "read_time": "2026-12-03T21:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49514,
+      "timestamp": "2026-12-03T21:02:18"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.22,
+      "timestamp": "2026-12-03T21:02:16",
+      "download_attempts": 0
+    },
+    "full_text": "还是正经点，太反差的还是放不出来呀😓 https://t.co/VGxFzArDM8",
+    "publish_time": "2026-12-03T20:43:44"
+  },
+  {
+    "tweet_id": "2128470236420882802",
+    "file_name": "HYnYZLoboAA4NBm.jpg",
+    "user": {
+      "screen_name": "yichimo0720",
+      "name": "摇裤儿"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYnYZLoboAA4NBm.jpg",
+    "read_time": "2026-12-03T21:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49515,
+      "timestamp": "2026-12-03T21:02:18"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.19,
+      "timestamp": "2026-12-03T21:02:16",
+      "download_attempts": 0
+    },
+    "full_text": "还是正经点，太反差的还是放不出来呀😓 https://t.co/VGxFzArDM8",
+    "publish_time": "2026-12-03T20:43:44"
+  },
+  {
+    "tweet_id": "2128470236420882802",
+    "file_name": "HYnYZFpaEAAfE52.jpg",
+    "user": {
+      "screen_name": "yichimo0720",
+      "name": "摇裤儿"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYnYZFpaEAAfE52.jpg",
+    "read_time": "2026-12-03T21:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49516,
+      "timestamp": "2026-12-03T21:02:18"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.19,
+      "timestamp": "2026-12-03T21:02:16",
+      "download_attempts": 0
+    },
+    "full_text": "还是正经点，太反差的还是放不出来呀😓 https://t.co/VGxFzArDM8",
+    "publish_time": "2026-12-03T20:43:44"
+  },
+  {
+    "tweet_id": "2128470271069970563",
+    "file_name": "HYnYa9qa0AAIXce.jpg",
+    "user": {
+      "screen_name": "Ykmkzq8",
+      "name": "ykm"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYnYa9qa0AAIXce.jpg",
+    "read_time": "2026-12-03T21:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49517,
+      "timestamp": "2026-12-03T21:02:19"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.05,
+      "timestamp": "2026-12-03T21:02:18",
+      "download_attempts": 0
+    },
+    "full_text": "放个屁股（模糊版） https://t.co/ZlMxKnvfs9",
+    "publish_time": "2026-12-03T20:43:52"
+  },
+  {
+    "tweet_id": "2128470493162573906",
+    "file_name": "HYnYoWIbcAAQ4_T.jpg",
+    "user": {
+      "screen_name": "shakeitbabee",
+      "name": "花事了"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYnYoWIbcAAQ4_T.jpg",
+    "read_time": "2026-12-03T21:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49518,
+      "timestamp": "2026-12-03T21:02:21"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.06,
+      "timestamp": "2026-12-03T21:02:19",
+      "download_attempts": 0
+    },
+    "full_text": "发这里吧\n小红书和抖音不给我推流\n明明这么好看\n当然发这里尺度有点不够看\nbut就这样吧 https://t.co/tPKtncN1ni",
+    "publish_time": "2026-12-03T20:44:45"
+  },
+  {
+    "tweet_id": "2128470493162573906",
+    "file_name": "HYnYoWDbUAApGZ0.jpg",
+    "user": {
+      "screen_name": "shakeitbabee",
+      "name": "花事了"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYnYoWDbUAApGZ0.jpg",
+    "read_time": "2026-12-03T21:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49519,
+      "timestamp": "2026-12-03T21:02:21"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.06,
+      "timestamp": "2026-12-03T21:02:20",
+      "download_attempts": 0
+    },
+    "full_text": "发这里吧\n小红书和抖音不给我推流\n明明这么好看\n当然发这里尺度有点不够看\nbut就这样吧 https://t.co/tPKtncN1ni",
+    "publish_time": "2026-12-03T20:44:45"
+  },
+  {
+    "tweet_id": "2128470920121761826",
+    "file_name": "HYnZAiTboAAAM7w.jpg",
+    "user": {
+      "screen_name": "Szzsen",
+      "name": "Jensen"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYnZAiTboAAAM7w.jpg",
+    "read_time": "2026-12-03T21:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49520,
+      "timestamp": "2026-12-03T21:02:22"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2026-12-03T21:02:21",
+      "download_attempts": 0
+    },
+    "full_text": "北京真的好冷啊！！！！ https://t.co/J5SvqsN3VX",
+    "publish_time": "2026-12-03T20:46:27"
+  },
+  {
+    "tweet_id": "2128474399846359098",
+    "file_name": "HYncK-zaAAAnaDf.jpg",
+    "user": {
+      "screen_name": "zh60016245",
+      "name": "有包皮把半面遮"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYncK-zaAAAnaDf.jpg",
+    "read_time": "2026-12-03T21:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49521,
+      "timestamp": "2026-12-03T21:02:23"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.18,
+      "timestamp": "2026-12-03T21:02:22",
+      "download_attempts": 0
+    },
+    "full_text": "回归一下 https://t.co/hAESNWp4q2",
+    "publish_time": "2026-12-03T21:00:16"
   }
 ]
