@@ -2947,19 +2947,17 @@
     "media_type": "images",
     "url": "https://pbs.twimg.com/media/HYnDRLIb0AEWV2C.jpg",
     "read_time": "2026-12-03T20:02:27",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "[Errno 2] No such file or directory: '../downloads/HYnDRLIb0AEWV2C.jpg'",
-      "timestamp": "2026-12-03T21:02:04",
-      "notification_sent": false
+      "success": true,
+      "message_id": 49522,
+      "timestamp": "2026-12-03T22:02:17"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.15,
-      "timestamp": "2026-12-03T20:02:28",
+      "timestamp": "2026-12-03T22:02:15",
       "download_attempts": 0
     },
     "full_text": "Pleiku https://t.co/sGx9ycHnu1",
@@ -2975,19 +2973,17 @@
     "media_type": "images",
     "url": "https://pbs.twimg.com/media/HYnDRLWasAAAxtX.jpg",
     "read_time": "2026-12-03T20:02:27",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "[Errno 2] No such file or directory: '../downloads/HYnDRLWasAAAxtX.jpg'",
-      "timestamp": "2026-12-03T21:02:04",
-      "notification_sent": false
+      "success": true,
+      "message_id": 49523,
+      "timestamp": "2026-12-03T22:02:17"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.15,
-      "timestamp": "2026-12-03T20:02:28",
+      "timestamp": "2026-12-03T22:02:15",
       "download_attempts": 0
     },
     "full_text": "Pleiku https://t.co/sGx9ycHnu1",
@@ -3618,5 +3614,317 @@
     },
     "full_text": "回归一下 https://t.co/hAESNWp4q2",
     "publish_time": "2026-12-03T21:00:16"
+  },
+  {
+    "tweet_id": "2128475677645242642",
+    "file_name": "BGYvTrcFfSLopId-.mp4",
+    "user": {
+      "screen_name": "sx84604818",
+      "name": "Rexsonic Man+ suits & socks"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2128475637723893760/vid/avc1/720x1280/BGYvTrcFfSLopId-.mp4?tag=29",
+    "read_time": "2026-12-03T22:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49524,
+      "timestamp": "2026-12-03T22:02:20"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.55,
+      "timestamp": "2026-12-03T22:02:17",
+      "download_attempts": 0
+    },
+    "full_text": "👔西裝愛好者👔 https://t.co/Wg2NYKv9Qv",
+    "publish_time": "2026-12-03T21:05:21"
+  },
+  {
+    "tweet_id": "2128480089587536143",
+    "file_name": "nbfnjDOYDIJLzqJk.mp4",
+    "user": {
+      "screen_name": "TianAllen9",
+      "name": "毛牛老公xxx"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2128480037133516800/vid/avc1/720x1280/nbfnjDOYDIJLzqJk.mp4?tag=29",
+    "read_time": "2026-12-03T22:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49525,
+      "timestamp": "2026-12-03T22:02:22"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.17,
+      "timestamp": "2026-12-03T22:02:20",
+      "download_attempts": 0
+    },
+    "full_text": "after gym https://t.co/cfBI3SGXIB",
+    "publish_time": "2026-12-03T21:22:53"
+  },
+  {
+    "tweet_id": "2128481692793110624",
+    "file_name": "HYni0NlaEAA-eh_.jpg",
+    "user": {
+      "screen_name": "uncledoggie",
+      "name": "小狼叔"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYni0NlaEAA-eh_.jpg",
+    "read_time": "2026-12-03T22:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49526,
+      "timestamp": "2026-12-03T22:02:23"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.15,
+      "timestamp": "2026-12-03T22:02:22",
+      "download_attempts": 0
+    },
+    "full_text": "双面煎蛋🍳 https://t.co/W3uzBnWiRu",
+    "publish_time": "2026-12-03T21:29:15"
+  },
+  {
+    "tweet_id": "2128481692793110624",
+    "file_name": "HYni0NibwAAeq1i.jpg",
+    "user": {
+      "screen_name": "uncledoggie",
+      "name": "小狼叔"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYni0NibwAAeq1i.jpg",
+    "read_time": "2026-12-03T22:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49527,
+      "timestamp": "2026-12-03T22:02:23"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2026-12-03T22:02:22",
+      "download_attempts": 0
+    },
+    "full_text": "双面煎蛋🍳 https://t.co/W3uzBnWiRu",
+    "publish_time": "2026-12-03T21:29:15"
+  },
+  {
+    "tweet_id": "2128483915052843307",
+    "file_name": "HYnkrp7aIAAZb7T.jpg",
+    "user": {
+      "screen_name": "Hesinnng",
+      "name": "和大人"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYnkrp7aIAAZb7T.jpg",
+    "read_time": "2026-12-03T22:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49528,
+      "timestamp": "2026-12-03T22:02:24"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.04,
+      "timestamp": "2026-12-03T22:02:23",
+      "download_attempts": 0
+    },
+    "full_text": "🩲内裤品牌：Gvzpea\n\n🍑淘宝店铺：Gvzpea工作室\n\n# https://t.co/u20Fdkn8JK",
+    "publish_time": "2026-12-03T21:38:05"
+  },
+  {
+    "tweet_id": "2128483915052843307",
+    "file_name": "HYnkrk8aIAAS0GG.jpg",
+    "user": {
+      "screen_name": "Hesinnng",
+      "name": "和大人"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYnkrk8aIAAS0GG.jpg",
+    "read_time": "2026-12-03T22:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49529,
+      "timestamp": "2026-12-03T22:02:24"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-03T22:02:23",
+      "download_attempts": 0
+    },
+    "full_text": "🩲内裤品牌：Gvzpea\n\n🍑淘宝店铺：Gvzpea工作室\n\n# https://t.co/u20Fdkn8JK",
+    "publish_time": "2026-12-03T21:38:05"
+  },
+  {
+    "tweet_id": "2128483915052843307",
+    "file_name": "HYnkrpvbYAA6InS.jpg",
+    "user": {
+      "screen_name": "Hesinnng",
+      "name": "和大人"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYnkrpvbYAA6InS.jpg",
+    "read_time": "2026-12-03T22:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49530,
+      "timestamp": "2026-12-03T22:02:24"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.05,
+      "timestamp": "2026-12-03T22:02:23",
+      "download_attempts": 0
+    },
+    "full_text": "🩲内裤品牌：Gvzpea\n\n🍑淘宝店铺：Gvzpea工作室\n\n# https://t.co/u20Fdkn8JK",
+    "publish_time": "2026-12-03T21:38:05"
+  },
+  {
+    "tweet_id": "2128483915052843307",
+    "file_name": "HYnkrV6aQAAbpdx.jpg",
+    "user": {
+      "screen_name": "Hesinnng",
+      "name": "和大人"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYnkrV6aQAAbpdx.jpg",
+    "read_time": "2026-12-03T22:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49531,
+      "timestamp": "2026-12-03T22:02:24"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-03T22:02:23",
+      "download_attempts": 0
+    },
+    "full_text": "🩲内裤品牌：Gvzpea\n\n🍑淘宝店铺：Gvzpea工作室\n\n# https://t.co/u20Fdkn8JK",
+    "publish_time": "2026-12-03T21:38:05"
+  },
+  {
+    "tweet_id": "2128484014189330836",
+    "file_name": "HYnk6_KbkAAwLtW.jpg",
+    "user": {
+      "screen_name": "Ykmkzq8",
+      "name": "ykm"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYnk6_KbkAAwLtW.jpg",
+    "read_time": "2026-12-03T22:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49532,
+      "timestamp": "2026-12-03T22:02:25"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.05,
+      "timestamp": "2026-12-03T22:02:24",
+      "download_attempts": 0
+    },
+    "full_text": "放个屁股（模糊版） https://t.co/NBbSjOOfdF",
+    "publish_time": "2026-12-03T21:38:28"
+  },
+  {
+    "tweet_id": "2128486543618940945",
+    "file_name": "9_TBqYxHM7RYwsaQ.mp4",
+    "user": {
+      "screen_name": "c558668",
+      "name": "吴瑞淞"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2128486513432563712/vid/avc1/720x1280/9_TBqYxHM7RYwsaQ.mp4?tag=29",
+    "read_time": "2026-12-03T22:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49533,
+      "timestamp": "2026-12-03T22:02:26"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.39,
+      "timestamp": "2026-12-03T22:02:25",
+      "download_attempts": 0
+    },
+    "full_text": "过🚪购高清无码作品主页渠道私信 https://t.co/SyTjCPV9Oc",
+    "publish_time": "2026-12-03T21:48:32"
+  },
+  {
+    "tweet_id": "2128486686002724867",
+    "file_name": "HYnnWwBXkAA2siI.jpg",
+    "user": {
+      "screen_name": "jaecitoooo",
+      "name": "jae"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYnnWwBXkAA2siI.jpg",
+    "read_time": "2026-12-03T22:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49534,
+      "timestamp": "2026-12-03T22:02:27"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-03T22:02:26",
+      "download_attempts": 0
+    },
+    "full_text": "😚 https://t.co/Z4UCgluYuF",
+    "publish_time": "2026-12-03T21:49:05"
+  },
+  {
+    "tweet_id": "2128489433314013618",
+    "file_name": "VpGYAObCVZNbTJNz.mp4",
+    "user": {
+      "screen_name": "xiaofeilius",
+      "name": "小肥刘"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2127797241339662336/vid/avc1/1088x1920/VpGYAObCVZNbTJNz.mp4?tag=29",
+    "read_time": "2026-12-03T22:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49535,
+      "timestamp": "2026-12-03T22:02:30"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 10.9,
+      "timestamp": "2026-12-03T22:02:28",
+      "download_attempts": 0
+    },
+    "full_text": "爬山太热了🥵！ https://t.co/M6cbeIR4LM",
+    "publish_time": "2026-12-03T22:00:00"
   }
 ]
