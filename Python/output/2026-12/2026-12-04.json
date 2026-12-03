@@ -674,5 +674,31 @@
     },
     "full_text": "🤫🤫嘘~ https://t.co/AwzEB8h7hu",
     "publish_time": "2026-12-04T05:30:50"
+  },
+  {
+    "tweet_id": "2128614253062160434",
+    "file_name": "GuSY4vlE8tZ0zAKh.mp4",
+    "user": {
+      "screen_name": "rayon1369",
+      "name": "邹良军"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/ext_tw_video/2024084989080752128/pu/vid/avc1/1280x720/GuSY4vlE8tZ0zAKh.mp4?tag=12",
+    "read_time": "2026-12-04T07:03:32",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49584,
+      "timestamp": "2026-12-04T07:03:35"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.44,
+      "timestamp": "2026-12-04T07:03:32",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/AmAX8y8CEP",
+    "publish_time": "2026-12-04T06:16:00"
   }
 ]
