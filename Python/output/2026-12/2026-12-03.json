@@ -4160,5 +4160,371 @@
     },
     "full_text": "抖音主播你这样直播真的没事么？ https://t.co/79X1VjzBcV",
     "publish_time": "2026-12-03T23:00:35"
+  },
+  {
+    "tweet_id": "2128505730043130158",
+    "file_name": "hTQqLfW3w9BXH5WR.mp4",
+    "user": {
+      "screen_name": "rayon1369",
+      "name": "邹良军"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2008848389136625664/vid/avc1/720x1280/hTQqLfW3w9BXH5WR.mp4?tag=21",
+    "read_time": "2026-12-04T00:03:41",
+    "is_uploaded": false,
+    "upload_info": {
+      "success": false,
+      "error_type": "file_too_large",
+      "message": "videos大小超标 (57.09MB > 50.00MB)",
+      "timestamp": "2026-12-04T00:03:46",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
+    "download_info": {
+      "success": true,
+      "size_mb": 57.09,
+      "timestamp": "2026-12-04T00:03:46",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/TZOIaNUXcy",
+    "publish_time": "2026-12-03T23:04:46"
+  },
+  {
+    "tweet_id": "2128506111598977478",
+    "file_name": "HYn5AZ5boAAWUJb.jpg",
+    "user": {
+      "screen_name": "MonsterMan95",
+      "name": "战地女记者"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYn5AZ5boAAWUJb.jpg",
+    "read_time": "2026-12-04T00:03:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49545,
+      "timestamp": "2026-12-04T00:03:49"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-04T00:03:46",
+      "download_attempts": 0
+    },
+    "full_text": "特战班长休假在家，身材绝好胸肌腹肌 https://t.co/nrYI6YMLP3",
+    "publish_time": "2026-12-03T23:06:17"
+  },
+  {
+    "tweet_id": "2128506111598977478",
+    "file_name": "yuTU64FcKnx_VyAJ.mp4",
+    "user": {
+      "screen_name": "MonsterMan95",
+      "name": "战地女记者"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2128506084281438208/vid/avc1/478x854/yuTU64FcKnx_VyAJ.mp4?tag=29",
+    "read_time": "2026-12-04T00:03:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49546,
+      "timestamp": "2026-12-04T00:03:49"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.46,
+      "timestamp": "2026-12-04T00:03:46",
+      "download_attempts": 0
+    },
+    "full_text": "特战班长休假在家，身材绝好胸肌腹肌 https://t.co/nrYI6YMLP3",
+    "publish_time": "2026-12-03T23:06:17"
+  },
+  {
+    "tweet_id": "2128506158164087148",
+    "file_name": "BuTAy7cLGb4UHW5a.mp4",
+    "user": {
+      "screen_name": "rayon1369",
+      "name": "邹良军"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2008147935360696320/vid/avc1/720x1280/BuTAy7cLGb4UHW5a.mp4?tag=21",
+    "read_time": "2026-12-04T00:03:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49547,
+      "timestamp": "2026-12-04T00:03:53"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 4.36,
+      "timestamp": "2026-12-04T00:03:50",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/5b9cVhFcXv",
+    "publish_time": "2026-12-03T23:06:28"
+  },
+  {
+    "tweet_id": "2128507025579770074",
+    "file_name": "TVOEz54aYFqH8tcP.mp4",
+    "user": {
+      "screen_name": "rayon1369",
+      "name": "邹良军"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2004496800603095040/vid/avc1/720x1280/TVOEz54aYFqH8tcP.mp4?tag=21",
+    "read_time": "2026-12-04T00:03:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49548,
+      "timestamp": "2026-12-04T00:03:55"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.0,
+      "timestamp": "2026-12-04T00:03:53",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/RQtzVCrnNP",
+    "publish_time": "2026-12-03T23:09:55"
+  },
+  {
+    "tweet_id": "2128507789480001644",
+    "file_name": "wyOpaw1L4w5f1Yjj.mp4",
+    "user": {
+      "screen_name": "rayon1369",
+      "name": "邹良军"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/1998350998583365632/vid/avc1/720x1280/wyOpaw1L4w5f1Yjj.mp4?tag=21",
+    "read_time": "2026-12-04T00:03:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49549,
+      "timestamp": "2026-12-04T00:03:58"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 6.63,
+      "timestamp": "2026-12-04T00:03:55",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/3TOMFk1IsL",
+    "publish_time": "2026-12-03T23:12:57"
+  },
+  {
+    "tweet_id": "2128508154443153762",
+    "file_name": "axAwjAC_CC1hR5MR.mp4",
+    "user": {
+      "screen_name": "rayon1369",
+      "name": "邹良军"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/1996531304133996544/vid/avc1/480x344/axAwjAC_CC1hR5MR.mp4?tag=21",
+    "read_time": "2026-12-04T00:03:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49550,
+      "timestamp": "2026-12-04T00:04:01"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 9.93,
+      "timestamp": "2026-12-04T00:03:58",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/7fnc6hRYT2",
+    "publish_time": "2026-12-03T23:14:24"
+  },
+  {
+    "tweet_id": "2128508350635934137",
+    "file_name": "MQI4lltNqnshx1JB.mp4",
+    "user": {
+      "screen_name": "rayon1369",
+      "name": "邹良军"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/1995075047585878016/vid/avc1/720x1280/MQI4lltNqnshx1JB.mp4?tag=21",
+    "read_time": "2026-12-04T00:03:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49551,
+      "timestamp": "2026-12-04T00:04:03"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.34,
+      "timestamp": "2026-12-04T00:04:01",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/6zrVlMmFNP",
+    "publish_time": "2026-12-03T23:15:11"
+  },
+  {
+    "tweet_id": "2128509591386521650",
+    "file_name": "HYn8KHZWsAAqWtJ.jpg",
+    "user": {
+      "screen_name": "jaecitoooo",
+      "name": "jae"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYn8KHZWsAAqWtJ.jpg",
+    "read_time": "2026-12-04T00:03:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49552,
+      "timestamp": "2026-12-04T00:04:05"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-04T00:04:03",
+      "download_attempts": 0
+    },
+    "full_text": "Barcelona https://t.co/7iklkDf0jz",
+    "publish_time": "2026-12-03T23:20:07"
+  },
+  {
+    "tweet_id": "2128509591386521650",
+    "file_name": "HYn8KHeXkAACYhX.jpg",
+    "user": {
+      "screen_name": "jaecitoooo",
+      "name": "jae"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYn8KHeXkAACYhX.jpg",
+    "read_time": "2026-12-04T00:03:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49553,
+      "timestamp": "2026-12-04T00:04:05"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.24,
+      "timestamp": "2026-12-04T00:04:03",
+      "download_attempts": 0
+    },
+    "full_text": "Barcelona https://t.co/7iklkDf0jz",
+    "publish_time": "2026-12-03T23:20:07"
+  },
+  {
+    "tweet_id": "2128513352683172141",
+    "file_name": "rPzRM3j__3Ms2zNs.mp4",
+    "user": {
+      "screen_name": "wangluweii",
+      "name": "过期牛油果"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2128513203978264576/vid/avc1/480x854/rPzRM3j__3Ms2zNs.mp4?tag=29",
+    "read_time": "2026-12-04T00:03:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49554,
+      "timestamp": "2026-12-04T00:04:07"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.59,
+      "timestamp": "2026-12-04T00:04:05",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/eozvmZNJdX",
+    "publish_time": "2026-12-03T23:35:03"
+  },
+  {
+    "tweet_id": "2128516322086793507",
+    "file_name": "HYoCTpsbQAEGCyT.jpg",
+    "user": {
+      "screen_name": "d8xf9p",
+      "name": "璟川（抖音同名）"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYoCTpsbQAEGCyT.jpg",
+    "read_time": "2026-12-04T00:03:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49555,
+      "timestamp": "2026-12-04T00:04:08"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-04T00:04:07",
+      "download_attempts": 0
+    },
+    "full_text": "坐标广州番禺，按摩推拿 spa 都可约，咨询可➕绿🫧15656979684 https://t.co/dg58wTM8le",
+    "publish_time": "2026-12-03T23:46:51"
+  },
+  {
+    "tweet_id": "2128518038219866610",
+    "file_name": "HYoD3vkacAAuKxR.jpg",
+    "user": {
+      "screen_name": "MingZ902",
+      "name": "Rolex"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYoD3vkacAAuKxR.jpg",
+    "read_time": "2026-12-04T00:03:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49556,
+      "timestamp": "2026-12-04T00:04:08"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-04T00:04:08",
+      "download_attempts": 0
+    },
+    "full_text": "上海🙋 https://t.co/ckhpjumsXb",
+    "publish_time": "2026-12-03T23:53:40"
+  },
+  {
+    "tweet_id": "2128518443855163684",
+    "file_name": "lYPMY_aqZgCDASNe.mp4",
+    "user": {
+      "screen_name": "nanshaofu",
+      "name": "男少妇"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2128517944393207808/vid/avc1/720x1280/lYPMY_aqZgCDASNe.mp4?tag=29",
+    "read_time": "2026-12-04T00:03:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49557,
+      "timestamp": "2026-12-04T00:04:19"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 42.53,
+      "timestamp": "2026-12-04T00:04:12",
+      "download_attempts": 0
+    },
+    "full_text": "既能做肛塞，也完美解决了戴了肛塞不能再插入的问题。柔软且不会滑出，视觉上将菊花改造成了小穴，自己扣小逼的感觉真不错。同款玩具➡️@SecretGlowVK  #秘光SecretGlowVK https://t.co/K5UZkcMBfB",
+    "publish_time": "2026-12-03T23:55:17"
   }
 ]
