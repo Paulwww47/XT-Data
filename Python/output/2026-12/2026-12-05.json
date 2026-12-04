@@ -1,0 +1,54 @@
+[
+  {
+    "tweet_id": "2128882871654097271",
+    "file_name": "RW04HBUC_AxMNdUP.mp4",
+    "user": {
+      "screen_name": "kking7322",
+      "name": "k king"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2128882684487479296/vid/avc1/1280x720/RW04HBUC_AxMNdUP.mp4?tag=29",
+    "read_time": "2026-12-05T01:02:02",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49730,
+      "timestamp": "2026-12-05T01:02:08"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 18.77,
+      "timestamp": "2026-12-05T01:02:03",
+      "download_attempts": 0
+    },
+    "full_text": "蜜桃外翻逼好好操😍😍 https://t.co/wayZor4wmR",
+    "publish_time": "2026-12-05T00:03:23"
+  },
+  {
+    "tweet_id": "2128887917728956786",
+    "file_name": "HYtURFabAAEvzcI.jpg",
+    "user": {
+      "screen_name": "tg1ctg",
+      "name": "一"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYtURFabAAEvzcI.jpg",
+    "read_time": "2026-12-05T01:02:02",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49731,
+      "timestamp": "2026-12-05T01:02:09"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-05T01:02:08",
+      "download_attempts": 0
+    },
+    "full_text": "许久不见，一切安好❤️ https://t.co/OXwOi14VRJ",
+    "publish_time": "2026-12-05T00:23:27"
+  }
+]
