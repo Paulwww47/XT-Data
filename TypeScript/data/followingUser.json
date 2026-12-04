@@ -5615,6 +5615,20 @@
     }
   },
   {
+    "restId": "1977677256144404480",
+    "legacy": {
+      "name": "zed",
+      "screenName": "lhh031112",
+      "createdAt": "Mon Oct 13 10:06:26 +0000 2025",
+      "description": "绝望的直男",
+      "entities": {
+        "description": {}
+      },
+      "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1977677256144404480/1786612051",
+      "profileImageUrlHttps": ""
+    }
+  },
+  {
     "restId": "1877254827107119104",
     "legacy": {
       "name": "卡皮巴拉",
@@ -8716,6 +8730,33 @@
     }
   },
   {
+    "restId": "1782990881257381889",
+    "legacy": {
+      "name": "srqc18到位技师（12.3-12.7杭州）",
+      "screenName": "srqc18",
+      "createdAt": "Wed Apr 24 04:32:23 +0000 2024",
+      "description": "果冻｜希爱力｜常驻苏州｜可直接➕v\n精油spa按摩师💆｜一对一沉浸式体验\nIns同名v同名",
+      "entities": {
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "w.umct8.cc/s/RSSV4IF6SSHH",
+              "expanded_url": "https://w.umct8.cc/s/RSSV4IF6SSHH",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/9vJaA5zt7t"
+            }
+          ]
+        }
+      },
+      "profileBannerUrl": "",
+      "profileImageUrlHttps": ""
+    }
+  },
+  {
     "restId": "1245745611367944194",
     "legacy": {
       "name": "@zhui",
@@ -10871,21 +10912,9 @@
       "name": "YOUAN",
       "screenName": "youan1144",
       "createdAt": "Sun Apr 06 09:44:52 +0000 2025",
-      "description": "情趣内衣/内裤控/白袜控/轻微furry \nQ：2332623536\nhttps://t.co/JDsQYoJaIe",
+      "description": "",
       "entities": {
-        "description": {
-          "urls": [
-            {
-              "display_url": "instagram.com/linyouan1144?i…",
-              "expanded_url": "https://www.instagram.com/linyouan1144?igsh=MWxxaTluMzV5ZGlr&utm_source=qr",
-              "indices": [
-                35,
-                58
-              ],
-              "url": "https://t.co/JDsQYoJaIe"
-            }
-          ]
-        }
+        "description": {}
       },
       "profileBannerUrl": "",
       "profileImageUrlHttps": ""
@@ -11372,7 +11401,7 @@
       "name": "ZJie",
       "screenName": "ZJiebao",
       "createdAt": "Tue Feb 04 08:10:32 +0000 2020",
-      "description": "0.5 16楼 \n吃prep🉑无套",
+      "description": "纯0 16楼 \n吃prep🉑无套",
       "entities": {
         "description": {}
       },
@@ -11386,7 +11415,7 @@
       "name": "灼",
       "screenName": "zmore77",
       "createdAt": "Thu Feb 27 03:10:57 +0000 2020",
-      "description": "nonsense @hdjvcdddz",
+      "description": "nonsense",
       "entities": {
         "description": {}
       },

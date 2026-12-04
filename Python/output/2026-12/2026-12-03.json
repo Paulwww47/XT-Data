@@ -3200,6 +3200,58 @@
     "publish_time": "2026-12-03T20:08:47"
   },
   {
+    "tweet_id": "2128466104662290751",
+    "file_name": "HYnUoTtbkAAR5Ah.jpg",
+    "user": {
+      "screen_name": "srqc18",
+      "name": "srqc18到位技师（12.3-12.7杭州）"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYnUoTtbkAAR5Ah.jpg",
+    "read_time": "2026-12-04T14:03:25",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49633,
+      "timestamp": "2026-12-04T14:03:28"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-04T14:03:26",
+      "download_attempts": 0
+    },
+    "full_text": "12.3-12.7杭州🙋 https://t.co/YS3D4TIR2C",
+    "publish_time": "2026-12-03T20:27:18"
+  },
+  {
+    "tweet_id": "2128466104662290751",
+    "file_name": "aLNU0hcgCSbYsiub.mp4",
+    "user": {
+      "screen_name": "srqc18",
+      "name": "srqc18到位技师（12.3-12.7杭州）"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2128466087952236544/vid/avc1/720x952/aLNU0hcgCSbYsiub.mp4?tag=29",
+    "read_time": "2026-12-04T14:03:25",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49634,
+      "timestamp": "2026-12-04T14:03:28"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.21,
+      "timestamp": "2026-12-04T14:03:26",
+      "download_attempts": 0
+    },
+    "full_text": "12.3-12.7杭州🙋 https://t.co/YS3D4TIR2C",
+    "publish_time": "2026-12-03T20:27:18"
+  },
+  {
     "tweet_id": "2128467020324937735",
     "file_name": "HYnVd-KbcAENwV3.jpg",
     "user": {
