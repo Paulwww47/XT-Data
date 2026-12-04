@@ -908,5 +908,85 @@
     },
     "full_text": "天要变冷了，等天暖和了再继续\n到时请@acarbose03继续拍下我这样的一面吧！\n#无脑傻逼 #暴露 #野裸 #平板锁 #锁狗 #负锁 https://t.co/KX9lS1uegd",
     "publish_time": "2026-12-05T05:34:31"
+  },
+  {
+    "tweet_id": "2128976263855665277",
+    "file_name": "HYukoJfaIAERafZ.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYukoJfaIAERafZ.jpg",
+    "read_time": "2026-12-05T07:02:07",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49765,
+      "timestamp": "2026-12-05T07:02:10"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-05T07:02:08",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/7SHM9SP68y",
+    "publish_time": "2026-12-05T06:14:30"
+  },
+  {
+    "tweet_id": "2128986624205922448",
+    "file_name": "PkfwWwLQPInEvF0j.mp4",
+    "user": {
+      "screen_name": "Forestwoodwood",
+      "name": "FOREST ALBUM 🏳️‍🌈"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2128451866967330816/vid/avc1/2160x3840/PkfwWwLQPInEvF0j.mp4?tag=29",
+    "read_time": "2026-12-05T07:02:07",
+    "is_uploaded": false,
+    "upload_info": {
+      "success": false,
+      "error_type": "file_too_large",
+      "message": "videos大小超标 (220.19MB > 50.00MB)",
+      "timestamp": "2026-12-05T07:02:18",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
+    "download_info": {
+      "success": true,
+      "size_mb": 220.19,
+      "timestamp": "2026-12-05T07:02:18",
+      "download_attempts": 0
+    },
+    "full_text": "·\nSwang @SWa2880 &amp; 浩賢館長 @chan123940  https://t.co/DNITQbJI3t",
+    "publish_time": "2026-12-05T06:55:40"
+  },
+  {
+    "tweet_id": "2128987806878060630",
+    "file_name": "HYuvHl9bMAAeU_-.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYuvHl9bMAAeU_-.jpg",
+    "read_time": "2026-12-05T07:02:07",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49766,
+      "timestamp": "2026-12-05T07:02:20"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-05T07:02:18",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/3GfzLVAVDK",
+    "publish_time": "2026-12-05T07:00:22"
   }
 ]
