@@ -2229,7 +2229,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (381.83MB > 50.00MB)",
       "timestamp": "2026-12-05T15:02:06",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -2422,5 +2422,83 @@
     },
     "full_text": "https://t.co/oUbv4iGV6R",
     "publish_time": "2026-12-05T14:51:37"
+  },
+  {
+    "tweet_id": "2129120046073196949",
+    "file_name": "HYwnZWAbIAA_nSK.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYwnZWAbIAA_nSK.jpg",
+    "read_time": "2026-12-05T16:02:02",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49822,
+      "timestamp": "2026-12-05T16:02:04"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-05T16:02:02",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/mMqYD53GL4",
+    "publish_time": "2026-12-05T15:45:50"
+  },
+  {
+    "tweet_id": "2129122971239526613",
+    "file_name": "EG2QTWWNXMSf1N5h.mp4",
+    "user": {
+      "screen_name": "xiao57520",
+      "name": "翱哥备用机"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2129122912582180864/vid/avc1/1080x1920/EG2QTWWNXMSf1N5h.mp4?tag=29",
+    "read_time": "2026-12-05T16:02:02",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49823,
+      "timestamp": "2026-12-05T16:02:09"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 4.24,
+      "timestamp": "2026-12-05T16:02:05",
+      "download_attempts": 0
+    },
+    "full_text": "汗水，湿透衣背 https://t.co/8X5scDdJrt",
+    "publish_time": "2026-12-05T15:57:28"
+  },
+  {
+    "tweet_id": "2129123612175307120",
+    "file_name": "HYwqotcawAAU5xZ.jpg",
+    "user": {
+      "screen_name": "XXxLin18cn",
+      "name": "小林不小"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYwqotcawAAU5xZ.jpg",
+    "read_time": "2026-12-05T16:02:02",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49824,
+      "timestamp": "2026-12-05T16:02:10"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-05T16:02:09",
+      "download_attempts": 0
+    },
+    "full_text": "周末要干嘛 https://t.co/JdaFfqia3M",
+    "publish_time": "2026-12-05T16:00:01"
   }
 ]

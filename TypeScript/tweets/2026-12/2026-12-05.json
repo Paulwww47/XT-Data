@@ -1042,5 +1042,47 @@
     "tweetUrl": "https://x.com/eric_kk97/status/2129106399305384165",
     "fullText": "https://t.co/oUbv4iGV6R",
     "publishTime": "2026-12-05T14:51:37"
+  },
+  {
+    "user": {
+      "screenName": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYwnZWAbIAA_nSK.jpg"
+    ],
+    "videos": [],
+    "expandUrls": [],
+    "tweetUrl": "https://x.com/eric_kk97/status/2129120046073196949",
+    "fullText": "https://t.co/mMqYD53GL4",
+    "publishTime": "2026-12-05T15:45:50"
+  },
+  {
+    "user": {
+      "screenName": "xiao57520",
+      "name": "翱哥备用机"
+    },
+    "images": [],
+    "videos": [
+      "https://video.twimg.com/amplify_video/2129122912582180864/vid/avc1/1080x1920/EG2QTWWNXMSf1N5h.mp4?tag=29"
+    ],
+    "expandUrls": [],
+    "tweetUrl": "https://x.com/xiao57520/status/2129122971239526613",
+    "fullText": "汗水，湿透衣背 https://t.co/8X5scDdJrt",
+    "publishTime": "2026-12-05T15:57:28"
+  },
+  {
+    "user": {
+      "screenName": "XXxLin18cn",
+      "name": "小林不小"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HYwqotcawAAU5xZ.jpg"
+    ],
+    "videos": [],
+    "expandUrls": [],
+    "tweetUrl": "https://x.com/XXxLin18cn/status/2129123612175307120",
+    "fullText": "周末要干嘛 https://t.co/JdaFfqia3M",
+    "publishTime": "2026-12-05T16:00:01"
   }
 ]
