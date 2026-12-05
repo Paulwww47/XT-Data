@@ -1,0 +1,54 @@
+[
+  {
+    "tweet_id": "2129244441680793916",
+    "file_name": "HYyYh6RbEAEgUcN.jpg",
+    "user": {
+      "screen_name": "xiaofeilius",
+      "name": "小肥刘"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYyYh6RbEAEgUcN.jpg",
+    "read_time": "2026-12-06T00:02:02",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49883,
+      "timestamp": "2026-12-06T00:02:09"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-06T00:02:06",
+      "download_attempts": 0
+    },
+    "full_text": "清水一期 https://t.co/f6VHhe78HJ",
+    "publish_time": "2026-12-06T00:00:09"
+  },
+  {
+    "tweet_id": "2129244441680793916",
+    "file_name": "HYyYh6UbYAAdp4f.jpg",
+    "user": {
+      "screen_name": "xiaofeilius",
+      "name": "小肥刘"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYyYh6UbYAAdp4f.jpg",
+    "read_time": "2026-12-06T00:02:02",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49884,
+      "timestamp": "2026-12-06T00:02:09"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.25,
+      "timestamp": "2026-12-06T00:02:06",
+      "download_attempts": 0
+    },
+    "full_text": "清水一期 https://t.co/f6VHhe78HJ",
+    "publish_time": "2026-12-06T00:00:09"
+  }
+]
