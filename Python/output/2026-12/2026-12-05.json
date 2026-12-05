@@ -1187,7 +1187,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (102.15MB > 50.00MB)",
       "timestamp": "2026-12-05T09:02:07",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -1250,5 +1250,161 @@
     },
     "full_text": "https://t.co/259ccbnJlg",
     "publish_time": "2026-12-05T08:33:34"
+  },
+  {
+    "tweet_id": "2129021266896322818",
+    "file_name": "HYvNgaXbgAAQ7zH.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYvNgaXbgAAQ7zH.jpg",
+    "read_time": "2026-12-05T10:01:57",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49778,
+      "timestamp": "2026-12-05T10:02:00"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-05T10:01:58",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/n2LRudjgCf",
+    "publish_time": "2026-12-05T09:13:19"
+  },
+  {
+    "tweet_id": "2129031928221475067",
+    "file_name": "7rAX6fiLmBZnVmAf.mp4",
+    "user": {
+      "screen_name": "BBoy1069",
+      "name": "我是臭直男"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2129031867143999489/vid/avc1/720x1280/7rAX6fiLmBZnVmAf.mp4?tag=14",
+    "read_time": "2026-12-05T10:01:57",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49779,
+      "timestamp": "2026-12-05T10:02:03"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.96,
+      "timestamp": "2026-12-05T10:02:00",
+      "download_attempts": 0
+    },
+    "full_text": "【2026年12月5日】今日資源已經更新！FANS投稿的資源不錯，置頂中！以下視頻與更新資源無關！ https://t.co/ZbEgK2KMel",
+    "publish_time": "2026-12-05T09:55:41"
+  },
+  {
+    "tweet_id": "2129032274826129705",
+    "file_name": "HYvXfwBbgAA6gjK.jpg",
+    "user": {
+      "screen_name": "liangqu111",
+      "name": "Leo qu"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYvXfwBbgAA6gjK.jpg",
+    "read_time": "2026-12-05T10:01:57",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49780,
+      "timestamp": "2026-12-05T10:02:04"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-05T10:02:03",
+      "download_attempts": 0
+    },
+    "full_text": "🧦🉑出➗啦🥵 https://t.co/wxFrxV9mtC",
+    "publish_time": "2026-12-05T09:57:04"
+  },
+  {
+    "tweet_id": "2129032649109115383",
+    "file_name": "HYvX6F1bgAAVgcl.jpg",
+    "user": {
+      "screen_name": "liuweikeee",
+      "name": "维克"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYvX6F1bgAAVgcl.jpg",
+    "read_time": "2026-12-05T10:01:57",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49781,
+      "timestamp": "2026-12-05T10:02:05"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-05T10:02:04",
+      "download_attempts": 0
+    },
+    "full_text": "过🚪1️⃣8️⃣8️⃣会有惊喜视频送哦～🍆\n\n微信好友还能解锁一些隐藏🔥内容（需要单独购买🧧） https://t.co/Xs1een20G3",
+    "publish_time": "2026-12-05T09:58:33"
+  },
+  {
+    "tweet_id": "2129032649109115383",
+    "file_name": "HYvX6FnaQAAylFy.jpg",
+    "user": {
+      "screen_name": "liuweikeee",
+      "name": "维克"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYvX6FnaQAAylFy.jpg",
+    "read_time": "2026-12-05T10:01:57",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49782,
+      "timestamp": "2026-12-05T10:02:05"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.05,
+      "timestamp": "2026-12-05T10:02:04",
+      "download_attempts": 0
+    },
+    "full_text": "过🚪1️⃣8️⃣8️⃣会有惊喜视频送哦～🍆\n\n微信好友还能解锁一些隐藏🔥内容（需要单独购买🧧） https://t.co/Xs1een20G3",
+    "publish_time": "2026-12-05T09:58:33"
+  },
+  {
+    "tweet_id": "2129032649109115383",
+    "file_name": "HYvX6FsaAAAgRmL.jpg",
+    "user": {
+      "screen_name": "liuweikeee",
+      "name": "维克"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYvX6FsaAAAgRmL.jpg",
+    "read_time": "2026-12-05T10:01:57",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49783,
+      "timestamp": "2026-12-05T10:02:05"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-05T10:02:04",
+      "download_attempts": 0
+    },
+    "full_text": "过🚪1️⃣8️⃣8️⃣会有惊喜视频送哦～🍆\n\n微信好友还能解锁一些隐藏🔥内容（需要单独购买🧧） https://t.co/Xs1een20G3",
+    "publish_time": "2026-12-05T09:58:33"
   }
 ]
