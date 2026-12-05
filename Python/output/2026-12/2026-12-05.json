@@ -951,7 +951,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (220.19MB > 50.00MB)",
       "timestamp": "2026-12-05T07:02:18",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -988,5 +988,187 @@
     },
     "full_text": "https://t.co/3GfzLVAVDK",
     "publish_time": "2026-12-05T07:00:22"
+  },
+  {
+    "tweet_id": "2128988584485302472",
+    "file_name": "HYuv1FFaYAAjO0S.jpg",
+    "user": {
+      "screen_name": "zh60016245",
+      "name": "有包皮把半面遮"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYuv1FFaYAAjO0S.jpg",
+    "read_time": "2026-12-05T08:01:54",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49767,
+      "timestamp": "2026-12-05T08:01:57"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2026-12-05T08:01:55",
+      "download_attempts": 0
+    },
+    "full_text": "周末快乐 https://t.co/lrYih2Svxh",
+    "publish_time": "2026-12-05T07:03:27"
+  },
+  {
+    "tweet_id": "2128996806227103851",
+    "file_name": "HYu3T2CaMAAjFHx.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYu3T2CaMAAjFHx.jpg",
+    "read_time": "2026-12-05T08:01:54",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49768,
+      "timestamp": "2026-12-05T08:01:58"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-05T08:01:57",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/PQf8DklN9a",
+    "publish_time": "2026-12-05T07:36:08"
+  },
+  {
+    "tweet_id": "2128997046766162048",
+    "file_name": "HYu3h11asAArsxg.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYu3h11asAArsxg.jpg",
+    "read_time": "2026-12-05T08:01:54",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49769,
+      "timestamp": "2026-12-05T08:02:00"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-05T08:01:58",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/0BkMLcrVnI",
+    "publish_time": "2026-12-05T07:37:05"
+  },
+  {
+    "tweet_id": "2129000606962774394",
+    "file_name": "HYu6w1daQAAmd5u.jpg",
+    "user": {
+      "screen_name": "Forestwoodwood",
+      "name": "FOREST ALBUM 🏳️‍🌈"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYu6w1daQAAmd5u.jpg",
+    "read_time": "2026-12-05T08:01:54",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49770,
+      "timestamp": "2026-12-05T08:02:03"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-05T08:02:00",
+      "download_attempts": 0
+    },
+    "full_text": "·\n✨ Visual Appreciation | 作品欣赏 ✨\n\n📸 Photographer 摄影师: 舟心_cq (@zhouxin68 / @zhouxin69)  👉love in the bath 📖 All of the photographer's e-books are available for subscription! （摄影师的所有电子书写真集均已开放可以联系） https://t.co/MukHKBErgu",
+    "publish_time": "2026-12-05T07:51:14"
+  },
+  {
+    "tweet_id": "2129000606962774394",
+    "file_name": "HYu6w1lboAE--BA.jpg",
+    "user": {
+      "screen_name": "Forestwoodwood",
+      "name": "FOREST ALBUM 🏳️‍🌈"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYu6w1lboAE--BA.jpg",
+    "read_time": "2026-12-05T08:01:54",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49771,
+      "timestamp": "2026-12-05T08:02:03"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-05T08:02:00",
+      "download_attempts": 0
+    },
+    "full_text": "·\n✨ Visual Appreciation | 作品欣赏 ✨\n\n📸 Photographer 摄影师: 舟心_cq (@zhouxin68 / @zhouxin69)  👉love in the bath 📖 All of the photographer's e-books are available for subscription! （摄影师的所有电子书写真集均已开放可以联系） https://t.co/MukHKBErgu",
+    "publish_time": "2026-12-05T07:51:14"
+  },
+  {
+    "tweet_id": "2129000606962774394",
+    "file_name": "HYu6w1YaQAAYIbx.jpg",
+    "user": {
+      "screen_name": "Forestwoodwood",
+      "name": "FOREST ALBUM 🏳️‍🌈"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYu6w1YaQAAYIbx.jpg",
+    "read_time": "2026-12-05T08:01:54",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49772,
+      "timestamp": "2026-12-05T08:02:03"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-05T08:02:00",
+      "download_attempts": 0
+    },
+    "full_text": "·\n✨ Visual Appreciation | 作品欣赏 ✨\n\n📸 Photographer 摄影师: 舟心_cq (@zhouxin68 / @zhouxin69)  👉love in the bath 📖 All of the photographer's e-books are available for subscription! （摄影师的所有电子书写真集均已开放可以联系） https://t.co/MukHKBErgu",
+    "publish_time": "2026-12-05T07:51:14"
+  },
+  {
+    "tweet_id": "2129000606962774394",
+    "file_name": "HYu6w1Xa0AAiKYw.jpg",
+    "user": {
+      "screen_name": "Forestwoodwood",
+      "name": "FOREST ALBUM 🏳️‍🌈"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HYu6w1Xa0AAiKYw.jpg",
+    "read_time": "2026-12-05T08:01:54",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49773,
+      "timestamp": "2026-12-05T08:02:03"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-05T08:02:00",
+      "download_attempts": 0
+    },
+    "full_text": "·\n✨ Visual Appreciation | 作品欣赏 ✨\n\n📸 Photographer 摄影师: 舟心_cq (@zhouxin68 / @zhouxin69)  👉love in the bath 📖 All of the photographer's e-books are available for subscription! （摄影师的所有电子书写真集均已开放可以联系） https://t.co/MukHKBErgu",
+    "publish_time": "2026-12-05T07:51:14"
   }
 ]
