@@ -1170,5 +1170,85 @@
     },
     "full_text": "·\n✨ Visual Appreciation | 作品欣赏 ✨\n\n📸 Photographer 摄影师: 舟心_cq (@zhouxin68 / @zhouxin69)  👉love in the bath 📖 All of the photographer's e-books are available for subscription! （摄影师的所有电子书写真集均已开放可以联系） https://t.co/MukHKBErgu",
     "publish_time": "2026-12-05T07:51:14"
+  },
+  {
+    "tweet_id": "2129004212210323679",
+    "file_name": "oBdO4zUT8YbPhaT3.mp4",
+    "user": {
+      "screen_name": "Forestwoodwood",
+      "name": "FOREST ALBUM 🏳️‍🌈"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2129003990394572800/vid/avc1/1920x1080/oBdO4zUT8YbPhaT3.mp4?tag=29",
+    "read_time": "2026-12-05T09:01:55",
+    "is_uploaded": false,
+    "upload_info": {
+      "success": false,
+      "error_type": "file_too_large",
+      "message": "videos大小超标 (102.15MB > 50.00MB)",
+      "timestamp": "2026-12-05T09:02:07",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
+    "download_info": {
+      "success": true,
+      "size_mb": 102.15,
+      "timestamp": "2026-12-05T09:02:07",
+      "download_attempts": 0
+    },
+    "full_text": "·\n“Ain't nothing” ｜MV ：Cheng Chang Fan  范成章  ｜What a pretty song and a beautiful BL story.\n· https://t.co/gEyyXtuNCo",
+    "publish_time": "2026-12-05T08:05:33"
+  },
+  {
+    "tweet_id": "2129011004487139470",
+    "file_name": "Agw7whrgT9sji8Vv.mp4",
+    "user": {
+      "screen_name": "hymanjuan4",
+      "name": "HL"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2129010986799775745/vid/avc1/360x640/Agw7whrgT9sji8Vv.mp4?tag=29",
+    "read_time": "2026-12-05T09:01:55",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49776,
+      "timestamp": "2026-12-05T09:02:10"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.06,
+      "timestamp": "2026-12-05T09:02:07",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/eTBymG9ult",
+    "publish_time": "2026-12-05T08:32:33"
+  },
+  {
+    "tweet_id": "2129011262227198227",
+    "file_name": "zftanGs_LoFcdb_3.mp4",
+    "user": {
+      "screen_name": "hymanjuan4",
+      "name": "HL"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2129011247903612928/vid/avc1/360x640/zftanGs_LoFcdb_3.mp4?tag=29",
+    "read_time": "2026-12-05T09:01:55",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 49777,
+      "timestamp": "2026-12-05T09:02:10"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.48,
+      "timestamp": "2026-12-05T09:02:10",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/259ccbnJlg",
+    "publish_time": "2026-12-05T08:33:34"
   }
 ]
