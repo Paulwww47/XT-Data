@@ -2795,7 +2795,7 @@
       "name": "只想练背（成都版）",
       "screenName": "Eric16Sn",
       "createdAt": "Mon May 07 04:51:42 +0000 2018",
-      "description": "退1 牛 176 75 42 鸡巴16 4.2\n锁是兴趣爱好，没兴趣当m \n无业游民想收个门槛了",
+      "description": "退0.9吧 牛 176 75 42 鸡巴16 4.2\n锁是兴趣爱好，没兴趣当m",
       "entities": {
         "description": {}
       },
@@ -4940,9 +4940,30 @@
       "name": "kaka",
       "screenName": "kaka_lac",
       "createdAt": "Wed Oct 18 18:29:53 +0000 2017",
-      "description": "",
+      "description": "情趣用品店：kaka carnal成人玩具店，会员群：https://t.co/cOe28r8Bvs，内衣店：他氏内衣集合店，会员群：https://t.co/1Y5bvGrXId，防走丢：@kakalac_",
       "entities": {
-        "description": {},
+        "description": {
+          "urls": [
+            {
+              "display_url": "t.me/Kakacarnal",
+              "expanded_url": "https://t.me/Kakacarnal",
+              "indices": [
+                27,
+                50
+              ],
+              "url": "https://t.co/cOe28r8Bvs"
+            },
+            {
+              "display_url": "t.me/toxic_taobao",
+              "expanded_url": "https://t.me/toxic_taobao",
+              "indices": [
+                67,
+                90
+              ],
+              "url": "https://t.co/1Y5bvGrXId"
+            }
+          ]
+        },
         "url": {
           "urls": [
             {
@@ -10926,7 +10947,7 @@
       "name": "ykm",
       "screenName": "Ykmkzq8",
       "createdAt": "Mon Oct 12 09:20:14 +0000 2026",
-      "description": "",
+      "description": "无门槛无原味\n只是拍着玩儿\n🤓",
       "entities": {
         "description": {}
       },
