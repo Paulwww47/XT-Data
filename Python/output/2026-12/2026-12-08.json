@@ -388,5 +388,57 @@
     },
     "full_text": "https://t.co/Z04wiHqKDj",
     "publish_time": "2026-12-08T01:10:27"
+  },
+  {
+    "tweet_id": "2130008204956557613",
+    "file_name": "HY9PLBbbkAAhtPl.jpg",
+    "user": {
+      "screen_name": "allen7460",
+      "name": "arthur"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HY9PLBbbkAAhtPl.jpg",
+    "read_time": "2026-12-08T03:01:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50112,
+      "timestamp": "2026-12-08T03:01:51"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-08T03:01:49",
+      "download_attempts": 0
+    },
+    "full_text": "毛毛快長出來了 https://t.co/SZIM9KDStm",
+    "publish_time": "2026-12-08T02:35:04"
+  },
+  {
+    "tweet_id": "2130012319518462373",
+    "file_name": "HY9S6cUbAAAaWSr.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HY9S6cUbAAAaWSr.jpg",
+    "read_time": "2026-12-08T03:01:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50113,
+      "timestamp": "2026-12-08T03:01:53"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-08T03:01:51",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/oRWPKMfDe8",
+    "publish_time": "2026-12-08T02:51:25"
   }
 ]
