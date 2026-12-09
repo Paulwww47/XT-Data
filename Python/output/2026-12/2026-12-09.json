@@ -2149,7 +2149,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (606.14MB > 50.00MB)",
       "timestamp": "2026-12-09T17:02:03",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -2186,5 +2186,83 @@
     },
     "full_text": "https://t.co/lpXBo7XnvQ",
     "publish_time": "2026-12-09T16:44:32"
+  },
+  {
+    "tweet_id": "2130596617044783151",
+    "file_name": "HZFmSW0a4AAxHYk.jpg",
+    "user": {
+      "screen_name": "RuiHengJin",
+      "name": "H."
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZFmSW0a4AAxHYk.jpg",
+    "read_time": "2026-12-09T18:02:10",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50348,
+      "timestamp": "2026-12-09T18:02:13"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.3,
+      "timestamp": "2026-12-09T18:02:10",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/sU60gPbcst",
+    "publish_time": "2026-12-09T17:33:12"
+  },
+  {
+    "tweet_id": "2130596617044783151",
+    "file_name": "HZFmSWxagAAE-Sg.jpg",
+    "user": {
+      "screen_name": "RuiHengJin",
+      "name": "H."
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZFmSWxagAAE-Sg.jpg",
+    "read_time": "2026-12-09T18:02:10",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50349,
+      "timestamp": "2026-12-09T18:02:13"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.19,
+      "timestamp": "2026-12-09T18:02:11",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/sU60gPbcst",
+    "publish_time": "2026-12-09T17:33:12"
+  },
+  {
+    "tweet_id": "2130599944084226290",
+    "file_name": "HZFpWvZaoAA8G4D.jpg",
+    "user": {
+      "screen_name": "yichimo0720",
+      "name": "摇裤儿"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZFpWvZaoAA8G4D.jpg",
+    "read_time": "2026-12-09T18:02:10",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50350,
+      "timestamp": "2026-12-09T18:02:14"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-09T18:02:13",
+      "download_attempts": 0
+    },
+    "full_text": "方胸？圆胸？八字胸？平胸？一直分不清😟 https://t.co/VXuWhz9jhb",
+    "publish_time": "2026-12-09T17:46:25"
   }
 ]
