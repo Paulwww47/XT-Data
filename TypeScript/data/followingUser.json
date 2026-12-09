@@ -5959,7 +5959,7 @@
       "name": "刘刚Logan",
       "screenName": "LiugangLogan",
       "createdAt": "Sat Jul 13 03:38:53 +0000 2024",
-      "description": "fansone：https://t.co/HwAchX75AQ\n体育硕士， 出🩲🧦\nins/B站/抖音/小红书：刘刚Logan\n加微信门槛🧧188 : liuganglogan",
+      "description": "fansone：https://t.co/HwAchX75AQ\n体育硕士， 出🩲🧦\nB站/抖音/小红书：刘刚Logan\n加微信门槛🧧188 : liuganglogan",
       "entities": {
         "description": {
           "urls": [
@@ -7615,7 +7615,20 @@
       "createdAt": "Tue Jul 18 16:40:50 +0000 2023",
       "description": "This is my only X account. ig: @paw_erikpaw",
       "entities": {
-        "description": {}
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "uv.club/paw_erikpaw",
+              "expanded_url": "https://uv.club/paw_erikpaw",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/QuFascfgSa"
+            }
+          ]
+        }
       },
       "profileBannerUrl": "",
       "profileImageUrlHttps": ""
