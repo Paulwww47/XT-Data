@@ -1519,5 +1519,43 @@
     "tweetUrl": "https://x.com/forMyLittleHawk/status/2130647489074376961",
     "fullText": "🫤 https://t.co/WR7mWXpCMC",
     "publishTime": "2026-12-09T20:55:21"
+  },
+  {
+    "user": {
+      "screenName": "dozzz888",
+      "name": "infj-豆子(上海）"
+    },
+    "images": [],
+    "videos": [],
+    "expandUrls": [],
+    "tweetUrl": "https://x.com/dozzz888/status/2130656096830554244",
+    "fullText": "@grok 这视频什么内容",
+    "publishTime": "2026-12-09T21:29:33"
+  },
+  {
+    "user": {
+      "screenName": "easychen",
+      "name": "EasyChen"
+    },
+    "images": [],
+    "videos": [],
+    "expandUrls": [],
+    "tweetUrl": "https://x.com/easychen/status/2130660308523819356",
+    "fullText": "很棒的开源项目，节省了很多的时间。🙏",
+    "publishTime": "2026-12-09T21:46:17"
+  },
+  {
+    "user": {
+      "screenName": "KensukeYukat",
+      "name": "Jiroジロ"
+    },
+    "images": [],
+    "videos": [
+      "https://video.twimg.com/amplify_video/2130661436875796480/vid/avc1/720x1280/QURlCa1QuMH1rz_8.mp4?tag=29"
+    ],
+    "expandUrls": [],
+    "tweetUrl": "https://x.com/KensukeYukat/status/2130661520703156503",
+    "fullText": "もう1週間も抜いてない😢💦 https://t.co/4AYGyeAmDg",
+    "publishTime": "2026-12-09T21:51:06"
   }
 ]
