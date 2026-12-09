@@ -2080,5 +2080,111 @@
     },
     "full_text": "回成都刷脂了.. https://t.co/BvR0kucYX2",
     "publish_time": "2026-12-09T15:41:28"
+  },
+  {
+    "tweet_id": "2130576325413056909",
+    "file_name": "HZFT31pbgAA59mt.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZFT31pbgAA59mt.jpg",
+    "read_time": "2026-12-09T17:01:56",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50345,
+      "timestamp": "2026-12-09T17:01:58"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-09T17:01:57",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/K2NsjhPE5a",
+    "publish_time": "2026-12-09T16:12:34"
+  },
+  {
+    "tweet_id": "2130576413468291500",
+    "file_name": "HZFT85jaUAA5Ko0.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZFT85jaUAA5Ko0.jpg",
+    "read_time": "2026-12-09T17:01:56",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50346,
+      "timestamp": "2026-12-09T17:02:00"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-09T17:01:58",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/sSRoErCXST",
+    "publish_time": "2026-12-09T16:12:55"
+  },
+  {
+    "tweet_id": "2130579160339010018",
+    "file_name": "hKcq2o1DYyFv7fan.mp4",
+    "user": {
+      "screen_name": "Forestwoodwood",
+      "name": "FOREST ALBUM 🏳️‍🌈"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2130577550170836993/vid/avc1/1920x1080/hKcq2o1DYyFv7fan.mp4?tag=29",
+    "read_time": "2026-12-09T17:01:56",
+    "is_uploaded": false,
+    "upload_info": {
+      "success": false,
+      "error_type": "file_too_large",
+      "message": "videos大小超标 (606.14MB > 50.00MB)",
+      "timestamp": "2026-12-09T17:02:03",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
+    "download_info": {
+      "success": true,
+      "size_mb": 606.14,
+      "timestamp": "2026-12-09T17:02:03",
+      "download_attempts": 0
+    },
+    "full_text": "·\nMister Smart Beach Thailand 2026 (Swimwear Preliminary Competition ).  👏👏👏\nVDO BY POPPORY （Tomorrow Will be post the final ） https://t.co/uN0OkUgjMu",
+    "publish_time": "2026-12-09T16:23:50"
+  },
+  {
+    "tweet_id": "2130584370071408910",
+    "file_name": "EbWlKPkyXkUM0LcT.mp4",
+    "user": {
+      "screen_name": "lixuanzhe36",
+      "name": "Li"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2130584316904439808/vid/avc1/720x1280/EbWlKPkyXkUM0LcT.mp4?tag=29",
+    "read_time": "2026-12-09T17:01:56",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50347,
+      "timestamp": "2026-12-09T17:02:06"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 2.41,
+      "timestamp": "2026-12-09T17:02:03",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/lpXBo7XnvQ",
+    "publish_time": "2026-12-09T16:44:32"
   }
 ]
