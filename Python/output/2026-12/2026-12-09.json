@@ -2082,6 +2082,32 @@
     "publish_time": "2026-12-09T15:41:28"
   },
   {
+    "tweet_id": "2130573979773768147",
+    "file_name": "FWRdhaQaHkP3ggwA.mp4",
+    "user": {
+      "screen_name": "peanuts9527",
+      "name": "花生没有米"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2130572295597166592/vid/avc1/720x1280/FWRdhaQaHkP3ggwA.mp4?tag=29",
+    "read_time": "2026-12-09T20:03:28",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50358,
+      "timestamp": "2026-12-09T20:03:32"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 6.64,
+      "timestamp": "2026-12-09T20:03:28",
+      "download_attempts": 0
+    },
+    "full_text": "Okay shoulder day \n#Gymbro https://t.co/gMTIiyFBfz",
+    "publish_time": "2026-12-09T16:03:15"
+  },
+  {
     "tweet_id": "2130576325413056909",
     "file_name": "HZFT31pbgAA59mt.jpg",
     "user": {
@@ -2275,19 +2301,17 @@
     "media_type": "images",
     "url": "https://pbs.twimg.com/media/HZFwg_6boAA5b6q.jpg",
     "read_time": "2026-12-09T19:01:57",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "urllib3 HTTPError ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-      "timestamp": "2026-12-09T19:01:59",
-      "notification_sent": false
+      "success": true,
+      "message_id": 50359,
+      "timestamp": "2026-12-09T20:03:33"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.1,
-      "timestamp": "2026-12-09T19:01:58",
+      "timestamp": "2026-12-09T20:03:32",
       "download_attempts": 0
     },
     "full_text": "鲲之大，不知其几公分也。 https://t.co/yPBXweTxAa",
@@ -2303,19 +2327,17 @@
     "media_type": "images",
     "url": "https://pbs.twimg.com/media/HZFwhDHaAAEnDA9.jpg",
     "read_time": "2026-12-09T19:01:57",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "urllib3 HTTPError ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-      "timestamp": "2026-12-09T19:01:59",
-      "notification_sent": false
+      "success": true,
+      "message_id": 50360,
+      "timestamp": "2026-12-09T20:03:33"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.12,
-      "timestamp": "2026-12-09T19:01:58",
+      "timestamp": "2026-12-09T20:03:32",
       "download_attempts": 0
     },
     "full_text": "鲲之大，不知其几公分也。 https://t.co/yPBXweTxAa",
@@ -2502,5 +2524,291 @@
     },
     "full_text": "初步认识锁精环，买了两个，试了试确实性感，手感也好，也许你会感觉更爽💰 https://t.co/mDj8lHyqLY",
     "publish_time": "2026-12-09T18:47:27"
+  },
+  {
+    "tweet_id": "2130618788584501370",
+    "file_name": "HZF6ffpagAAIw7f.jpg",
+    "user": {
+      "screen_name": "Sebastian_lezai",
+      "name": "Sebastian.Lezai"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZF6ffpagAAIw7f.jpg",
+    "read_time": "2026-12-09T20:03:28",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50361,
+      "timestamp": "2026-12-09T20:03:34"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.17,
+      "timestamp": "2026-12-09T20:03:33",
+      "download_attempts": 0
+    },
+    "full_text": "👀 https://t.co/ptEW4p3F5F",
+    "publish_time": "2026-12-09T19:01:18"
+  },
+  {
+    "tweet_id": "2130619212779659288",
+    "file_name": "uCaBe3mzAVrSryhz.mp4",
+    "user": {
+      "screen_name": "bigduanglu",
+      "name": "paper"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2130619099080437760/vid/avc1/720x1280/uCaBe3mzAVrSryhz.mp4?tag=29",
+    "read_time": "2026-12-09T20:03:28",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50362,
+      "timestamp": "2026-12-09T20:03:38"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 16.35,
+      "timestamp": "2026-12-09T20:03:35",
+      "download_attempts": 0
+    },
+    "full_text": "尿的到处都是 https://t.co/1g30ia7mZL",
+    "publish_time": "2026-12-09T19:02:59"
+  },
+  {
+    "tweet_id": "2130620232163283272",
+    "file_name": "HZF7zQZaQAAT5Kk.jpg",
+    "user": {
+      "screen_name": "Leon_pan999",
+      "name": "Leon"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZF7zQZaQAAT5Kk.jpg",
+    "read_time": "2026-12-09T20:03:28",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50363,
+      "timestamp": "2026-12-09T20:03:39"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.15,
+      "timestamp": "2026-12-09T20:03:38",
+      "download_attempts": 0
+    },
+    "full_text": "我真的绷不住了…\n这是我一次遇到真的有人在洗澡间cruise\n我跑完步在更衣室坐着收拾衣服\n我就隐隐约约光线在动\n定睛一看他是真的一直对着外面在撸😭\n我这段时间每天都能看到他在健身\n我感觉其实是在邀请我\n但是不可以这样的\n我们要打造一个安全的健身环境 https://t.co/iyFiJ9ueei",
+    "publish_time": "2026-12-09T19:07:03"
+  },
+  {
+    "tweet_id": "2130627129092218912",
+    "file_name": "HZGCFFEa8AEt3um.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZGCFFEa8AEt3um.jpg",
+    "read_time": "2026-12-09T20:03:28",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50364,
+      "timestamp": "2026-12-09T20:03:39"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-09T20:03:39",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/ud55cadMfM",
+    "publish_time": "2026-12-09T19:34:27"
+  },
+  {
+    "tweet_id": "2130628757774045622",
+    "file_name": "HZGDiS5bUAAzSbu.jpg",
+    "user": {
+      "screen_name": "HD2778",
+      "name": "HD"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZGDiS5bUAAzSbu.jpg",
+    "read_time": "2026-12-09T20:03:28",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50365,
+      "timestamp": "2026-12-09T20:03:40"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-09T20:03:39",
+      "download_attempts": 0
+    },
+    "full_text": "日行一善积大德，日行两善积积大大德 https://t.co/5IWAAxKFuu",
+    "publish_time": "2026-12-09T19:40:55"
+  },
+  {
+    "tweet_id": "2130628757774045622",
+    "file_name": "HZGDiS2bwAAm0cl.jpg",
+    "user": {
+      "screen_name": "HD2778",
+      "name": "HD"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZGDiS2bwAAm0cl.jpg",
+    "read_time": "2026-12-09T20:03:28",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50366,
+      "timestamp": "2026-12-09T20:03:40"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-09T20:03:39",
+      "download_attempts": 0
+    },
+    "full_text": "日行一善积大德，日行两善积积大大德 https://t.co/5IWAAxKFuu",
+    "publish_time": "2026-12-09T19:40:55"
+  },
+  {
+    "tweet_id": "2130630053767913502",
+    "file_name": "HZGEvC5bQAAu1NY.jpg",
+    "user": {
+      "screen_name": "markma58304799",
+      "name": "MARK.xiaohui"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZGEvC5bQAAu1NY.jpg",
+    "read_time": "2026-12-09T20:03:28",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50367,
+      "timestamp": "2026-12-09T20:03:41"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.17,
+      "timestamp": "2026-12-09T20:03:40",
+      "download_attempts": 0
+    },
+    "full_text": "【双改单案例】眼修复术后即刻对比🆚\n再铁的T也扛不住这欧式大双👋 \n术后真的好看很多🔝\n（眼修复 双改单 私 我） https://t.co/IvdGelW3w7",
+    "publish_time": "2026-12-09T19:46:04"
+  },
+  {
+    "tweet_id": "2130630505175585020",
+    "file_name": "HZGFJNxaAAAqdAw.jpg",
+    "user": {
+      "screen_name": "Leon_pan999",
+      "name": "Leon"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZGFJNxaAAAqdAw.jpg",
+    "read_time": "2026-12-09T20:03:28",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50368,
+      "timestamp": "2026-12-09T20:03:42"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-09T20:03:41",
+      "download_attempts": 0
+    },
+    "full_text": "关于健身增肌这个事情..\n我开始健身的时侯是2024/2 \n60kg左右 肌肉大概28kg \n现在体重大概是70kg 肌肉量在33kg\n其实在2024/12的时候我的体重就已经到65kg 肌肉也涨到了31kg \n那个时候的体态就有一些变化了\n也就是所谓的新手福利期\n这段时间我请了私教一周三练\n2025年到现在其实进步非常缓慢了… https://t.co/NjDJ2aztVQ",
+    "publish_time": "2026-12-09T19:47:52"
+  },
+  {
+    "tweet_id": "2130630505175585020",
+    "file_name": "HZGFJNxboAAY0Zd.jpg",
+    "user": {
+      "screen_name": "Leon_pan999",
+      "name": "Leon"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZGFJNxboAAY0Zd.jpg",
+    "read_time": "2026-12-09T20:03:28",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50369,
+      "timestamp": "2026-12-09T20:03:42"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.21,
+      "timestamp": "2026-12-09T20:03:41",
+      "download_attempts": 0
+    },
+    "full_text": "关于健身增肌这个事情..\n我开始健身的时侯是2024/2 \n60kg左右 肌肉大概28kg \n现在体重大概是70kg 肌肉量在33kg\n其实在2024/12的时候我的体重就已经到65kg 肌肉也涨到了31kg \n那个时候的体态就有一些变化了\n也就是所谓的新手福利期\n这段时间我请了私教一周三练\n2025年到现在其实进步非常缓慢了… https://t.co/NjDJ2aztVQ",
+    "publish_time": "2026-12-09T19:47:52"
+  },
+  {
+    "tweet_id": "2130630526059094481",
+    "file_name": "HZGFIiBbEAA9ZKw.jpg",
+    "user": {
+      "screen_name": "MonsterMan95",
+      "name": "战地女记者"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZGFIiBbEAA9ZKw.jpg",
+    "read_time": "2026-12-09T20:03:28",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50370,
+      "timestamp": "2026-12-09T20:03:44"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-09T20:03:42",
+      "download_attempts": 0
+    },
+    "full_text": "撩了直男战友好久终于撩到了战友的大屁股大鸡吧真的是欲罢不能\n#兵哥哥\n#现役\n#军警\n\nhttps://t.co/W2ws62iEAj https://t.co/v0pEYWqPcn",
+    "publish_time": "2026-12-09T19:47:57"
+  },
+  {
+    "tweet_id": "2130630526059094481",
+    "file_name": "sfGllBO-MzhVik5a.mp4",
+    "user": {
+      "screen_name": "MonsterMan95",
+      "name": "战地女记者"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2130630480341114880/vid/avc1/720x872/sfGllBO-MzhVik5a.mp4?tag=29",
+    "read_time": "2026-12-09T20:03:28",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50371,
+      "timestamp": "2026-12-09T20:03:44"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.24,
+      "timestamp": "2026-12-09T20:03:42",
+      "download_attempts": 0
+    },
+    "full_text": "撩了直男战友好久终于撩到了战友的大屁股大鸡吧真的是欲罢不能\n#兵哥哥\n#现役\n#军警\n\nhttps://t.co/W2ws62iEAj https://t.co/v0pEYWqPcn",
+    "publish_time": "2026-12-09T19:47:57"
   }
 ]
