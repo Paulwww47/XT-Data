@@ -2793,19 +2793,17 @@
     "media_type": "images",
     "url": "https://pbs.twimg.com/media/HZK0DbwbkAAK4d1.jpg",
     "read_time": "2026-12-10T18:01:55",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "[Errno 2] No such file or directory: '../downloads/HZK0DbwbkAAK4d1.jpg'",
-      "timestamp": "2026-12-10T19:02:00",
-      "notification_sent": false
+      "success": true,
+      "message_id": 50514,
+      "timestamp": "2026-12-10T20:02:18"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.09,
-      "timestamp": "2026-12-10T18:02:57",
+      "timestamp": "2026-12-10T20:02:16",
       "download_attempts": 0
     },
     "full_text": "·\n🎬氛围肌肉男子摄影 分享\n\n摄影师：@Appearsfoto \n· https://t.co/A2hPkktEn7",
@@ -3044,5 +3042,291 @@
     },
     "full_text": "想要 好难憋 https://t.co/ForaGBb9zx",
     "publish_time": "2026-12-10T19:00:33"
+  },
+  {
+    "tweet_id": "2130987860123886041",
+    "file_name": "HZLKJwMb0AA3DP5.jpg",
+    "user": {
+      "screen_name": "HD2778",
+      "name": "HD"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZLKJwMb0AA3DP5.jpg",
+    "read_time": "2026-12-10T20:02:16",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50515,
+      "timestamp": "2026-12-10T20:02:20"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.06,
+      "timestamp": "2026-12-10T20:02:18",
+      "download_attempts": 0
+    },
+    "full_text": "想我就给我发些烧烧的照片 https://t.co/tcTQlVqEIq",
+    "publish_time": "2026-12-10T19:27:52"
+  },
+  {
+    "tweet_id": "2130987860123886041",
+    "file_name": "HZLKJwMaQAABHJe.jpg",
+    "user": {
+      "screen_name": "HD2778",
+      "name": "HD"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZLKJwMaQAABHJe.jpg",
+    "read_time": "2026-12-10T20:02:16",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50516,
+      "timestamp": "2026-12-10T20:02:20"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.06,
+      "timestamp": "2026-12-10T20:02:18",
+      "download_attempts": 0
+    },
+    "full_text": "想我就给我发些烧烧的照片 https://t.co/tcTQlVqEIq",
+    "publish_time": "2026-12-10T19:27:52"
+  },
+  {
+    "tweet_id": "2130988174390538474",
+    "file_name": "HZLKWHVa8AA-qRQ.jpg",
+    "user": {
+      "screen_name": "Sebastian_lezai",
+      "name": "Sebastian.Lezai"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZLKWHVa8AA-qRQ.jpg",
+    "read_time": "2026-12-10T20:02:16",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50517,
+      "timestamp": "2026-12-10T20:02:22"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-10T20:02:20",
+      "download_attempts": 0
+    },
+    "full_text": "😶‍🌫️😶‍🌫️😶‍🌫️ https://t.co/MkiLD7Kjvd",
+    "publish_time": "2026-12-10T19:29:07"
+  },
+  {
+    "tweet_id": "2130989068653867473",
+    "file_name": "63TB5IV_mShbcDWW.mp4",
+    "user": {
+      "screen_name": "sx84604818",
+      "name": "Rexsonic Man+ suits & socks"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2130989024525590528/vid/avc1/720x1280/63TB5IV_mShbcDWW.mp4?tag=29",
+    "read_time": "2026-12-10T20:02:16",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50518,
+      "timestamp": "2026-12-10T20:02:25"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.44,
+      "timestamp": "2026-12-10T20:02:22",
+      "download_attempts": 0
+    },
+    "full_text": "👔西裝愛好者👔 https://t.co/JkMB2jSDMP",
+    "publish_time": "2026-12-10T19:32:40"
+  },
+  {
+    "tweet_id": "2130989324514795745",
+    "file_name": "O0PMoCoHwD-3lHrD.mp4",
+    "user": {
+      "screen_name": "sx84604818",
+      "name": "Rexsonic Man+ suits & socks"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2130989172571930624/vid/avc1/720x1280/O0PMoCoHwD-3lHrD.mp4?tag=29",
+    "read_time": "2026-12-10T20:02:16",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50519,
+      "timestamp": "2026-12-10T20:02:28"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.29,
+      "timestamp": "2026-12-10T20:02:25",
+      "download_attempts": 0
+    },
+    "full_text": "👔西裝愛好者👔 https://t.co/PLRWq9zvQz",
+    "publish_time": "2026-12-10T19:33:41"
+  },
+  {
+    "tweet_id": "2130989460074717544",
+    "file_name": "TSJRUnwrmb6ibMNq.mp4",
+    "user": {
+      "screen_name": "sx84604818",
+      "name": "Rexsonic Man+ suits & socks"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2130989414465863680/vid/avc1/720x1280/TSJRUnwrmb6ibMNq.mp4?tag=29",
+    "read_time": "2026-12-10T20:02:16",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50520,
+      "timestamp": "2026-12-10T20:02:29"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.28,
+      "timestamp": "2026-12-10T20:02:28",
+      "download_attempts": 0
+    },
+    "full_text": "👔西裝愛好者👔 https://t.co/rbUqm3lMwS",
+    "publish_time": "2026-12-10T19:34:13"
+  },
+  {
+    "tweet_id": "2130990011483119756",
+    "file_name": "Fv2ZmSHstwEzizS7.mp4",
+    "user": {
+      "screen_name": "sx84604818",
+      "name": "Rexsonic Man+ suits & socks"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2130989694095900672/vid/avc1/720x1280/Fv2ZmSHstwEzizS7.mp4?tag=29",
+    "read_time": "2026-12-10T20:02:16",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50521,
+      "timestamp": "2026-12-10T20:02:31"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 2.12,
+      "timestamp": "2026-12-10T20:02:29",
+      "download_attempts": 0
+    },
+    "full_text": "👔西裝愛好者👔 https://t.co/TrAgCyPhlT",
+    "publish_time": "2026-12-10T19:36:25"
+  },
+  {
+    "tweet_id": "2130990349686567145",
+    "file_name": "HZLMbREbEAAJ3QT.jpg",
+    "user": {
+      "screen_name": "tempooooo1224",
+      "name": "正切_"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZLMbREbEAAJ3QT.jpg",
+    "read_time": "2026-12-10T20:02:16",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50522,
+      "timestamp": "2026-12-10T20:02:32"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-10T20:02:31",
+      "download_attempts": 0
+    },
+    "full_text": "长得好看的人当然更容易do到爱😋 https://t.co/JEMOfFHij7",
+    "publish_time": "2026-12-10T19:37:45"
+  },
+  {
+    "tweet_id": "2130990939648950763",
+    "file_name": "HZLM9AZboAAXM34.jpg",
+    "user": {
+      "screen_name": "chounizadi2021",
+      "name": "男神传送门"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZLM9AZboAAXM34.jpg",
+    "read_time": "2026-12-10T20:02:16",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50523,
+      "timestamp": "2026-12-10T20:02:33"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-10T20:02:32",
+      "download_attempts": 0
+    },
+    "full_text": "【粉丝投稿】谁知道这个是谁，知道的请私信。第一个私信开门的可以免费寻人。（发帖寻人收费🧧，vpn不稳定，寻人/征友/买男性用品加个人VX（SYLjiankang2023），注明来意否则不通过） https://t.co/P4Ut2E7YnF",
+    "publish_time": "2026-12-10T19:40:06"
+  },
+  {
+    "tweet_id": "2130994374465225117",
+    "file_name": "HZLQFeEbEAAbvDA.jpg",
+    "user": {
+      "screen_name": "seyiphotoman",
+      "name": "seyi色一📷"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZLQFeEbEAAbvDA.jpg",
+    "read_time": "2026-12-10T20:02:16",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50524,
+      "timestamp": "2026-12-10T20:02:33"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-10T20:02:33",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/WXl1p2Hd6s",
+    "publish_time": "2026-12-10T19:53:45"
+  },
+  {
+    "tweet_id": "2130995673449562445",
+    "file_name": "HZLRRPLbAAA3ljD.jpg",
+    "user": {
+      "screen_name": "Leon_pan999",
+      "name": "Leon"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZLRRPLbAAA3ljD.jpg",
+    "read_time": "2026-12-10T20:02:16",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50525,
+      "timestamp": "2026-12-10T20:02:34"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.02,
+      "timestamp": "2026-12-10T20:02:33",
+      "download_attempts": 0
+    },
+    "full_text": "真让我蹭到好心大哥的蛋白粉投喂了😭 https://t.co/X9r6wvdr5C",
+    "publish_time": "2026-12-10T19:58:55"
   }
 ]
