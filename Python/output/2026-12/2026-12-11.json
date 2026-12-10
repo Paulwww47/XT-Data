@@ -570,5 +570,31 @@
     },
     "full_text": "https://t.co/B8E0tjxhkt",
     "publish_time": "2026-12-11T05:03:10"
+  },
+  {
+    "tweet_id": "2131159880647991315",
+    "file_name": "HZNmmpcXkAAVDHh.jpg",
+    "user": {
+      "screen_name": "zbgubobo165253",
+      "name": "自闭郭包包"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZNmmpcXkAAVDHh.jpg",
+    "read_time": "2026-12-11T07:03:39",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50585,
+      "timestamp": "2026-12-11T07:03:41"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-11T07:03:39",
+      "download_attempts": 0
+    },
+    "full_text": "汪汪 https://t.co/ZHn4Hh500u",
+    "publish_time": "2026-12-11T06:51:25"
   }
 ]
