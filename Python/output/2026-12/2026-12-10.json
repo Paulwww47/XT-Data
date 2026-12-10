@@ -2511,7 +2511,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (627.63MB > 50.00MB)",
       "timestamp": "2026-12-10T18:02:56",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -2794,8 +2794,14 @@
     "url": "https://pbs.twimg.com/media/HZK0DbwbkAAK4d1.jpg",
     "read_time": "2026-12-10T18:01:55",
     "is_uploaded": false,
-    "upload_info": {},
-    "is_downloaded": true,
+    "upload_info": {
+      "success": false,
+      "error_type": "api_error",
+      "message": "[Errno 2] No such file or directory: '../downloads/HZK0DbwbkAAK4d1.jpg'",
+      "timestamp": "2026-12-10T19:02:00",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
     "download_info": {
       "success": true,
       "size_mb": 0.09,
@@ -2804,5 +2810,239 @@
     },
     "full_text": "·\n🎬氛围肌肉男子摄影 分享\n\n摄影师：@Appearsfoto \n· https://t.co/A2hPkktEn7",
     "publish_time": "2026-12-10T17:51:21"
+  },
+  {
+    "tweet_id": "2130966633866985885",
+    "file_name": "i1iTi0FnOPpZWog0.mp4",
+    "user": {
+      "screen_name": "Big_straight_H",
+      "name": "荒"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2130959746526310400/vid/avc1/720x1280/i1iTi0FnOPpZWog0.mp4?tag=29",
+    "read_time": "2026-12-10T19:01:59",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50505,
+      "timestamp": "2026-12-10T19:02:04"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.49,
+      "timestamp": "2026-12-10T19:02:00",
+      "download_attempts": 0
+    },
+    "full_text": "我上次這樣塞 對方男友就直接射了🥵 https://t.co/HMLoFyPyGa",
+    "publish_time": "2026-12-10T18:03:31"
+  },
+  {
+    "tweet_id": "2130966976571011225",
+    "file_name": "HZK3K2oaQAAAhkl.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZK3K2oaQAAAhkl.jpg",
+    "read_time": "2026-12-10T19:01:59",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50506,
+      "timestamp": "2026-12-10T19:02:05"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.05,
+      "timestamp": "2026-12-10T19:02:04",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/WZ3ZxhYx69",
+    "publish_time": "2026-12-10T18:04:53"
+  },
+  {
+    "tweet_id": "2130968654020034706",
+    "file_name": "HZK4sgGbYAAtFzR.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZK4sgGbYAAtFzR.jpg",
+    "read_time": "2026-12-10T19:01:59",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50507,
+      "timestamp": "2026-12-10T19:02:06"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-10T19:02:05",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/6IZBywuWH7",
+    "publish_time": "2026-12-10T18:11:33"
+  },
+  {
+    "tweet_id": "2130974054383591690",
+    "file_name": "HZK9mwzbIAA0Ol6.jpg",
+    "user": {
+      "screen_name": "peanuts9527",
+      "name": "花生没有米"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZK9mwzbIAA0Ol6.jpg",
+    "read_time": "2026-12-10T19:01:59",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50508,
+      "timestamp": "2026-12-10T19:02:07"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2026-12-10T19:02:06",
+      "download_attempts": 0
+    },
+    "full_text": "really hot https://t.co/ckEnWGBHgq",
+    "publish_time": "2026-12-10T18:33:00"
+  },
+  {
+    "tweet_id": "2130974054383591690",
+    "file_name": "HZK9mswbgAA8XID.jpg",
+    "user": {
+      "screen_name": "peanuts9527",
+      "name": "花生没有米"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZK9mswbgAA8XID.jpg",
+    "read_time": "2026-12-10T19:01:59",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50509,
+      "timestamp": "2026-12-10T19:02:07"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-10T19:02:06",
+      "download_attempts": 0
+    },
+    "full_text": "really hot https://t.co/ckEnWGBHgq",
+    "publish_time": "2026-12-10T18:33:00"
+  },
+  {
+    "tweet_id": "2130975144118206555",
+    "file_name": "HyEyvIPsp41fyG_Q.mp4",
+    "user": {
+      "screen_name": "showdown5763",
+      "name": "小蔣"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2130975107481051136/vid/avc1/1080x1920/HyEyvIPsp41fyG_Q.mp4?tag=29",
+    "read_time": "2026-12-10T19:01:59",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50510,
+      "timestamp": "2026-12-10T19:02:10"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 5.63,
+      "timestamp": "2026-12-10T19:02:07",
+      "download_attempts": 0
+    },
+    "full_text": "奶油槍準備😈 https://t.co/XHYtE5g39K",
+    "publish_time": "2026-12-10T18:37:20"
+  },
+  {
+    "tweet_id": "2130980984778801662",
+    "file_name": "HZLD6MkbEAAT8P6.jpg",
+    "user": {
+      "screen_name": "Hunker50054218",
+      "name": "Hunker"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZLD6MkbEAAT8P6.jpg",
+    "read_time": "2026-12-10T19:01:59",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50511,
+      "timestamp": "2026-12-10T19:02:12"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.2,
+      "timestamp": "2026-12-10T19:02:10",
+      "download_attempts": 0
+    },
+    "full_text": "想要 好难憋 https://t.co/ForaGBb9zx",
+    "publish_time": "2026-12-10T19:00:33"
+  },
+  {
+    "tweet_id": "2130980984778801662",
+    "file_name": "HZLD6MkboAAJF9v.jpg",
+    "user": {
+      "screen_name": "Hunker50054218",
+      "name": "Hunker"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZLD6MkboAAJF9v.jpg",
+    "read_time": "2026-12-10T19:01:59",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50512,
+      "timestamp": "2026-12-10T19:02:12"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.19,
+      "timestamp": "2026-12-10T19:02:10",
+      "download_attempts": 0
+    },
+    "full_text": "想要 好难憋 https://t.co/ForaGBb9zx",
+    "publish_time": "2026-12-10T19:00:33"
+  },
+  {
+    "tweet_id": "2130980984778801662",
+    "file_name": "HZLD6MlaAAAnZQo.jpg",
+    "user": {
+      "screen_name": "Hunker50054218",
+      "name": "Hunker"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZLD6MlaAAAnZQo.jpg",
+    "read_time": "2026-12-10T19:01:59",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50513,
+      "timestamp": "2026-12-10T19:02:12"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.2,
+      "timestamp": "2026-12-10T19:02:10",
+      "download_attempts": 0
+    },
+    "full_text": "想要 好难憋 https://t.co/ForaGBb9zx",
+    "publish_time": "2026-12-10T19:00:33"
   }
 ]
