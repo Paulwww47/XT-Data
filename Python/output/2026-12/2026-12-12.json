@@ -1,0 +1,106 @@
+[
+  {
+    "tweet_id": "2131422101861290306",
+    "file_name": "HZRVGDhaoAAZq-k.jpg",
+    "user": {
+      "screen_name": "Richaaard777",
+      "name": "Richaaard-"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZRVGDhaoAAZq-k.jpg",
+    "read_time": "2026-12-12T01:02:12",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50739,
+      "timestamp": "2026-12-12T01:02:15"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.15,
+      "timestamp": "2026-12-12T01:02:13",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/T2R2bFJhhi",
+    "publish_time": "2026-12-12T00:13:23"
+  },
+  {
+    "tweet_id": "2131423520932712886",
+    "file_name": "HZRWY-UbIAEG31O.jpg",
+    "user": {
+      "screen_name": "xiaofeilius",
+      "name": "小肥刘"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZRWY-UbIAEG31O.jpg",
+    "read_time": "2026-12-12T01:02:12",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50740,
+      "timestamp": "2026-12-12T01:02:18"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-12T01:02:15",
+      "download_attempts": 0
+    },
+    "full_text": "前面 or 后面 https://t.co/mkgsyB17Bs",
+    "publish_time": "2026-12-12T00:19:01"
+  },
+  {
+    "tweet_id": "2131423520932712886",
+    "file_name": "HZRWY-Ea0AARorM.jpg",
+    "user": {
+      "screen_name": "xiaofeilius",
+      "name": "小肥刘"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZRWY-Ea0AARorM.jpg",
+    "read_time": "2026-12-12T01:02:12",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50741,
+      "timestamp": "2026-12-12T01:02:18"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-12T01:02:16",
+      "download_attempts": 0
+    },
+    "full_text": "前面 or 后面 https://t.co/mkgsyB17Bs",
+    "publish_time": "2026-12-12T00:19:01"
+  },
+  {
+    "tweet_id": "2131431056113082539",
+    "file_name": "RGv520ixi3El9XRk.mp4",
+    "user": {
+      "screen_name": "hymanjuan4",
+      "name": "HL"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2131431034395013120/vid/avc1/720x1280/RGv520ixi3El9XRk.mp4?tag=29",
+    "read_time": "2026-12-12T01:02:12",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50742,
+      "timestamp": "2026-12-12T01:02:21"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 2.85,
+      "timestamp": "2026-12-12T01:02:18",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/ZHTdntPVlr",
+    "publish_time": "2026-12-12T00:48:58"
+  }
+]
