@@ -1416,8 +1416,14 @@
     "url": "https://pbs.twimg.com/media/HZO11GjaUAAjJ3U.jpg",
     "read_time": "2026-12-11T13:02:33",
     "is_uploaded": false,
-    "upload_info": {},
-    "is_downloaded": true,
+    "upload_info": {
+      "success": false,
+      "error_type": "api_error",
+      "message": "[Errno 2] No such file or directory: '../downloads/HZO11GjaUAAjJ3U.jpg'",
+      "timestamp": "2026-12-11T14:03:48",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
     "download_info": {
       "success": true,
       "size_mb": 0.17,
@@ -1438,8 +1444,14 @@
     "url": "https://pbs.twimg.com/media/HZO11GjaYAAQkzW.jpg",
     "read_time": "2026-12-11T13:02:33",
     "is_uploaded": false,
-    "upload_info": {},
-    "is_downloaded": true,
+    "upload_info": {
+      "success": false,
+      "error_type": "api_error",
+      "message": "[Errno 2] No such file or directory: '../downloads/HZO11GjaYAAQkzW.jpg'",
+      "timestamp": "2026-12-11T14:03:48",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
     "download_info": {
       "success": true,
       "size_mb": 0.16,
@@ -1465,7 +1477,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (53.11MB > 50.00MB)",
       "timestamp": "2026-12-11T13:02:47",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -1736,5 +1748,291 @@
     },
     "full_text": "偷拍群99💰入群 https://t.co/zDqDbpRIPD",
     "publish_time": "2026-12-11T12:57:21"
+  },
+  {
+    "tweet_id": "2131253013927096519",
+    "file_name": "i8-xhuE6MgMY4rNI.mp4",
+    "user": {
+      "screen_name": "hymanjuan4",
+      "name": "HL"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2131252996453605376/vid/avc1/720x1280/i8-xhuE6MgMY4rNI.mp4?tag=29",
+    "read_time": "2026-12-11T14:03:42",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50627,
+      "timestamp": "2026-12-11T14:03:50"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.43,
+      "timestamp": "2026-12-11T14:03:48",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/XQo1N4EHqH",
+    "publish_time": "2026-12-11T13:01:29"
+  },
+  {
+    "tweet_id": "2131253063474450487",
+    "file_name": "1Gryv-XwbOL0_8DS.mp4",
+    "user": {
+      "screen_name": "ban_deng53543",
+      "name": "野辰"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2131252541900156929/vid/avc1/720x1276/1Gryv-XwbOL0_8DS.mp4?tag=14",
+    "read_time": "2026-12-11T14:03:42",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50628,
+      "timestamp": "2026-12-11T14:03:54"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 33.36,
+      "timestamp": "2026-12-11T14:03:50",
+      "download_attempts": 0
+    },
+    "full_text": "骚大叔没事儿就爱撸狗屌射精#中年大叔#骚狗#打飞机 https://t.co/1obTE3W6N7",
+    "publish_time": "2026-12-11T13:01:41"
+  },
+  {
+    "tweet_id": "2131253063474450487",
+    "file_name": "kUM2Z_RoWM2TJTHo.mp4",
+    "user": {
+      "screen_name": "ban_deng53543",
+      "name": "野辰"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2131252546979459072/vid/avc1/720x1276/kUM2Z_RoWM2TJTHo.mp4?tag=14",
+    "read_time": "2026-12-11T14:03:42",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50629,
+      "timestamp": "2026-12-11T14:03:59"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 40.71,
+      "timestamp": "2026-12-11T14:03:50",
+      "download_attempts": 0
+    },
+    "full_text": "骚大叔没事儿就爱撸狗屌射精#中年大叔#骚狗#打飞机 https://t.co/1obTE3W6N7",
+    "publish_time": "2026-12-11T13:01:41"
+  },
+  {
+    "tweet_id": "2131258032915128346",
+    "file_name": "tRYJfJTuC61fZchn.mp4",
+    "user": {
+      "screen_name": "RuiHengJin",
+      "name": "H."
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2131257925784199168/vid/avc1/720x960/tRYJfJTuC61fZchn.mp4?tag=29",
+    "read_time": "2026-12-11T14:03:42",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50630,
+      "timestamp": "2026-12-11T14:04:02"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 4.14,
+      "timestamp": "2026-12-11T14:04:00",
+      "download_attempts": 0
+    },
+    "full_text": "🍑🥴⚠️ https://t.co/jKUyoENHnP",
+    "publish_time": "2026-12-11T13:21:26"
+  },
+  {
+    "tweet_id": "2131259542155743626",
+    "file_name": "HZPBQELboAEvWG7.jpg",
+    "user": {
+      "screen_name": "Andrewanzhu",
+      "name": "安猪大王"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZPBQELboAEvWG7.jpg",
+    "read_time": "2026-12-11T14:03:42",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50631,
+      "timestamp": "2026-12-11T14:04:03"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-11T14:04:02",
+      "download_attempts": 0
+    },
+    "full_text": "毛茸茸限定版 https://t.co/giQ0ISQAKt",
+    "publish_time": "2026-12-11T13:27:26"
+  },
+  {
+    "tweet_id": "2131259542155743626",
+    "file_name": "HZPBQEIbEAEVJlh.jpg",
+    "user": {
+      "screen_name": "Andrewanzhu",
+      "name": "安猪大王"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZPBQEIbEAEVJlh.jpg",
+    "read_time": "2026-12-11T14:03:42",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50632,
+      "timestamp": "2026-12-11T14:04:03"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-11T14:04:02",
+      "download_attempts": 0
+    },
+    "full_text": "毛茸茸限定版 https://t.co/giQ0ISQAKt",
+    "publish_time": "2026-12-11T13:27:26"
+  },
+  {
+    "tweet_id": "2131260283255665007",
+    "file_name": "HZPB6F2bsAAykCa.jpg",
+    "user": {
+      "screen_name": "yi_cheng116688",
+      "name": "小一丞"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZPB6F2bsAAykCa.jpg",
+    "read_time": "2026-12-11T14:03:42",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50633,
+      "timestamp": "2026-12-11T14:04:04"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.21,
+      "timestamp": "2026-12-11T14:04:03",
+      "download_attempts": 0
+    },
+    "full_text": "冷 https://t.co/5lxc9CUKUn",
+    "publish_time": "2026-12-11T13:30:23"
+  },
+  {
+    "tweet_id": "2131260283255665007",
+    "file_name": "HZPB6FxbEAAWivJ.jpg",
+    "user": {
+      "screen_name": "yi_cheng116688",
+      "name": "小一丞"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZPB6FxbEAAWivJ.jpg",
+    "read_time": "2026-12-11T14:03:42",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50634,
+      "timestamp": "2026-12-11T14:04:04"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.23,
+      "timestamp": "2026-12-11T14:04:03",
+      "download_attempts": 0
+    },
+    "full_text": "冷 https://t.co/5lxc9CUKUn",
+    "publish_time": "2026-12-11T13:30:23"
+  },
+  {
+    "tweet_id": "2131260283255665007",
+    "file_name": "HZPB6F5aIAENKZ4.jpg",
+    "user": {
+      "screen_name": "yi_cheng116688",
+      "name": "小一丞"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZPB6F5aIAENKZ4.jpg",
+    "read_time": "2026-12-11T14:03:42",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50635,
+      "timestamp": "2026-12-11T14:04:04"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.28,
+      "timestamp": "2026-12-11T14:04:03",
+      "download_attempts": 0
+    },
+    "full_text": "冷 https://t.co/5lxc9CUKUn",
+    "publish_time": "2026-12-11T13:30:23"
+  },
+  {
+    "tweet_id": "2131260283255665007",
+    "file_name": "HZPB6KfakAAXyrg.jpg",
+    "user": {
+      "screen_name": "yi_cheng116688",
+      "name": "小一丞"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZPB6KfakAAXyrg.jpg",
+    "read_time": "2026-12-11T14:03:42",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50636,
+      "timestamp": "2026-12-11T14:04:04"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.23,
+      "timestamp": "2026-12-11T14:04:03",
+      "download_attempts": 0
+    },
+    "full_text": "冷 https://t.co/5lxc9CUKUn",
+    "publish_time": "2026-12-11T13:30:23"
+  },
+  {
+    "tweet_id": "2131260544632119312",
+    "file_name": "HZPCKcUaQAA4q2r.jpg",
+    "user": {
+      "screen_name": "markma58304799",
+      "name": "MARK.xiaohui"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZPCKcUaQAA4q2r.jpg",
+    "read_time": "2026-12-11T14:03:42",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50637,
+      "timestamp": "2026-12-11T14:04:05"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.15,
+      "timestamp": "2026-12-11T14:04:04",
+      "download_attempts": 0
+    },
+    "full_text": "【双改单案例】即刻效果\n褪去厚重钝感 眉眼清简干净\n自带清冷高级少年感👏\n（双改单 咨询 私我） https://t.co/uWYTrWaWln",
+    "publish_time": "2026-12-11T13:31:25"
   }
 ]
