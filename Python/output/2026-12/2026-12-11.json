@@ -1415,19 +1415,17 @@
     "media_type": "images",
     "url": "https://pbs.twimg.com/media/HZO11GjaUAAjJ3U.jpg",
     "read_time": "2026-12-11T13:02:33",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "[Errno 2] No such file or directory: '../downloads/HZO11GjaUAAjJ3U.jpg'",
-      "timestamp": "2026-12-11T14:03:48",
-      "notification_sent": false
+      "success": true,
+      "message_id": 50638,
+      "timestamp": "2026-12-11T15:02:20"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.17,
-      "timestamp": "2026-12-11T13:02:41",
+      "timestamp": "2026-12-11T15:02:18",
       "download_attempts": 0
     },
     "full_text": "·\n🧍🏻眼镜哥的日常，健身，旅行｜ IG：syannni   📍IP location: 上海 https://t.co/bhPKSyShMP",
@@ -1443,19 +1441,17 @@
     "media_type": "images",
     "url": "https://pbs.twimg.com/media/HZO11GjaYAAQkzW.jpg",
     "read_time": "2026-12-11T13:02:33",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "[Errno 2] No such file or directory: '../downloads/HZO11GjaYAAQkzW.jpg'",
-      "timestamp": "2026-12-11T14:03:48",
-      "notification_sent": false
+      "success": true,
+      "message_id": 50639,
+      "timestamp": "2026-12-11T15:02:20"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.16,
-      "timestamp": "2026-12-11T13:02:41",
+      "timestamp": "2026-12-11T15:02:18",
       "download_attempts": 0
     },
     "full_text": "·\n🧍🏻眼镜哥的日常，健身，旅行｜ IG：syannni   📍IP location: 上海 https://t.co/bhPKSyShMP",
@@ -2034,5 +2030,239 @@
     },
     "full_text": "【双改单案例】即刻效果\n褪去厚重钝感 眉眼清简干净\n自带清冷高级少年感👏\n（双改单 咨询 私我） https://t.co/uWYTrWaWln",
     "publish_time": "2026-12-11T13:31:25"
+  },
+  {
+    "tweet_id": "2131270151316357184",
+    "file_name": "Rt8j4mrLrvLHeTqF.mp4",
+    "user": {
+      "screen_name": "yangmoyum",
+      "name": "阳沫雨（长沙"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2131269394533847040/vid/avc1/1280x720/Rt8j4mrLrvLHeTqF.mp4?tag=29",
+    "read_time": "2026-12-11T15:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50640,
+      "timestamp": "2026-12-11T15:02:24"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 11.34,
+      "timestamp": "2026-12-11T15:02:20",
+      "download_attempts": 0
+    },
+    "full_text": "感觉自己doi真的超卖力🥵🥵🥵\n最近在长沙，欢迎预约SPA🥵🥵🥵\n📹@shuai_kang63539 https://t.co/aDpjS1w48p",
+    "publish_time": "2026-12-11T14:09:35"
+  },
+  {
+    "tweet_id": "2131272196173820213",
+    "file_name": "HZPMwgHbQAAcHR8.jpg",
+    "user": {
+      "screen_name": "vmya_",
+      "name": "vm"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZPMwgHbQAAcHR8.jpg",
+    "read_time": "2026-12-11T15:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50641,
+      "timestamp": "2026-12-11T15:02:25"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-11T15:02:24",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/X2j7RJiWJz",
+    "publish_time": "2026-12-11T14:17:43"
+  },
+  {
+    "tweet_id": "2131274843350090135",
+    "file_name": "HZPPK8ubYAAy17R.jpg",
+    "user": {
+      "screen_name": "huiyoudafuji",
+      "name": "会有大腹肌（武汉"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZPPK8ubYAAy17R.jpg",
+    "read_time": "2026-12-11T15:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50642,
+      "timestamp": "2026-12-11T15:02:26"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.15,
+      "timestamp": "2026-12-11T15:02:25",
+      "download_attempts": 0
+    },
+    "full_text": "感谢@Kioki_ikoki 帮我制作的图，也是有朝一日臣服在黑爹吊下了\n#无脑傻逼 #平板锁 #媚黑 #JackOfSpades #Gooners #傻逼 https://t.co/Syl67oxys3",
+    "publish_time": "2026-12-11T14:28:14"
+  },
+  {
+    "tweet_id": "2131280615463117302",
+    "file_name": "HZPUa2Qb0AAVeVm.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZPUa2Qb0AAVeVm.jpg",
+    "read_time": "2026-12-11T15:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50643,
+      "timestamp": "2026-12-11T15:02:27"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-11T15:02:26",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/SLBhzqTb9L",
+    "publish_time": "2026-12-11T14:51:10"
+  },
+  {
+    "tweet_id": "2131280615463117302",
+    "file_name": "HZPUa2ObQAAT9DH.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZPUa2ObQAAT9DH.jpg",
+    "read_time": "2026-12-11T15:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50644,
+      "timestamp": "2026-12-11T15:02:27"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-11T15:02:26",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/SLBhzqTb9L",
+    "publish_time": "2026-12-11T14:51:10"
+  },
+  {
+    "tweet_id": "2131280724275896803",
+    "file_name": "HZPUhP5aUAAnYf9.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZPUhP5aUAAnYf9.jpg",
+    "read_time": "2026-12-11T15:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50645,
+      "timestamp": "2026-12-11T15:02:28"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-11T15:02:27",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/7fTEPLxdop",
+    "publish_time": "2026-12-11T14:51:36"
+  },
+  {
+    "tweet_id": "2131281162895282294",
+    "file_name": "HZPU63ibEAADrov.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZPU63ibEAADrov.jpg",
+    "read_time": "2026-12-11T15:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50646,
+      "timestamp": "2026-12-11T15:02:29"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-11T15:02:28",
+      "download_attempts": 0
+    },
+    "full_text": "wIz_yan https://t.co/bVotsgMJKD",
+    "publish_time": "2026-12-11T14:53:21"
+  },
+  {
+    "tweet_id": "2131281162895282294",
+    "file_name": "HZPU63lbgAAxEHh.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZPU63lbgAAxEHh.jpg",
+    "read_time": "2026-12-11T15:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50647,
+      "timestamp": "2026-12-11T15:02:29"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-11T15:02:28",
+      "download_attempts": 0
+    },
+    "full_text": "wIz_yan https://t.co/bVotsgMJKD",
+    "publish_time": "2026-12-11T14:53:21"
+  },
+  {
+    "tweet_id": "2131281843203002621",
+    "file_name": "HZPVhtuaYAAFgGH.jpg",
+    "user": {
+      "screen_name": "yyuer0",
+      "name": "无限感"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZPVhtuaYAAFgGH.jpg",
+    "read_time": "2026-12-11T15:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50648,
+      "timestamp": "2026-12-11T15:02:30"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-11T15:02:30",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/Yb4omOqFmn",
+    "publish_time": "2026-12-11T14:56:03"
   }
 ]
