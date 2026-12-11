@@ -613,7 +613,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (109.24MB > 50.00MB)",
       "timestamp": "2026-12-11T08:02:04",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -624,5 +624,57 @@
     },
     "full_text": "How can stomping someone's neck and eventually murdering him be one simple mistake???? People like this should just unalive themselves cause we don't need stupid people on earth https://t.co/3ySTCrWZYa",
     "publish_time": "2026-12-11T07:41:04"
+  },
+  {
+    "tweet_id": "2131179069437886665",
+    "file_name": "7J9CFsh4Y3n-2FrI.mp4",
+    "user": {
+      "screen_name": "junglewildwild",
+      "name": "丛林野兽"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2131179026140069888/vid/avc1/720x1280/7J9CFsh4Y3n-2FrI.mp4?tag=29",
+    "read_time": "2026-12-11T09:01:58",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50586,
+      "timestamp": "2026-12-11T09:02:02"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 4.6,
+      "timestamp": "2026-12-11T09:01:59",
+      "download_attempts": 0
+    },
+    "full_text": "一场高强度下来浑身紧绷，钻进暖舱慢慢升温，温热感顺着肌肉散开，卸下赛道里积攒的酸胀，安静放空，好好给身体修复时间。\n\n比起冰敷，偶尔换一种恢复方式，DOSE微光温热暖疗，柔和的热力包裹全身，舒缓紧绷的筋膜，让疲惫的肌肉慢慢舒展，是运动员专属的慢充电\n\n#希格纳斯 #海南陵水  #海岛运动生活节 https://t.co/PFdwGl842T",
+    "publish_time": "2026-12-11T08:07:40"
+  },
+  {
+    "tweet_id": "2131190481543676319",
+    "file_name": "BCZ_uh1Jr3g9vxri.mp4",
+    "user": {
+      "screen_name": "hymanjuan4",
+      "name": "HL"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2131190463143231488/vid/avc1/360x640/BCZ_uh1Jr3g9vxri.mp4?tag=29",
+    "read_time": "2026-12-11T09:01:58",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50587,
+      "timestamp": "2026-12-11T09:02:04"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 2.76,
+      "timestamp": "2026-12-11T09:02:03",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/kpfVyU7lBd",
+    "publish_time": "2026-12-11T08:53:01"
   }
 ]
