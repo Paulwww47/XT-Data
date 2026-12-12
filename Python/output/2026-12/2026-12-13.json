@@ -1128,8 +1128,14 @@
     "url": "https://pbs.twimg.com/media/HZXfPfRawAAMaU_.jpg",
     "read_time": "2026-12-13T05:02:16",
     "is_uploaded": false,
-    "upload_info": {},
-    "is_downloaded": true,
+    "upload_info": {
+      "success": false,
+      "error_type": "api_error",
+      "message": "[Errno 2] No such file or directory: '../downloads/HZXfPfRawAAMaU_.jpg'",
+      "timestamp": "2026-12-13T06:02:31",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
     "download_info": {
       "success": true,
       "size_mb": 0.12,
@@ -1150,8 +1156,14 @@
     "url": "https://pbs.twimg.com/media/HZXfPfNaQAABS5n.jpg",
     "read_time": "2026-12-13T05:02:16",
     "is_uploaded": false,
-    "upload_info": {},
-    "is_downloaded": true,
+    "upload_info": {
+      "success": false,
+      "error_type": "api_error",
+      "message": "[Errno 2] No such file or directory: '../downloads/HZXfPfNaQAABS5n.jpg'",
+      "timestamp": "2026-12-13T06:02:31",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
     "download_info": {
       "success": true,
       "size_mb": 0.13,
@@ -1160,5 +1172,57 @@
     },
     "full_text": "🏃🏻‍♂️《风度 men's uno》11月刊，原创摄影师是微博的@ zack大叔_ 👍。 \n出镜：周锡达Evi 💪 。\n等来摄影师放出超高清全套，感谢摄影师@ zack大叔_ ，必须收藏 🤩 ​​​我选了12张分享 https://t.co/QoihTL5yzs",
     "publish_time": "2026-12-13T04:55:27"
+  },
+  {
+    "tweet_id": "2131865368696385753",
+    "file_name": "HZXoQM5aAAE2B5p.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZXoQM5aAAE2B5p.jpg",
+    "read_time": "2026-12-13T06:02:30",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50953,
+      "timestamp": "2026-12-13T06:02:32"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-13T06:02:31",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/rExdzKSkWw",
+    "publish_time": "2026-12-13T05:34:46"
+  },
+  {
+    "tweet_id": "2131866319276655034",
+    "file_name": "HZXpHUVb0AAiJ24.jpg",
+    "user": {
+      "screen_name": "Mcsswest",
+      "name": "出门不带脑"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZXpHUVb0AAiJ24.jpg",
+    "read_time": "2026-12-13T06:02:30",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50954,
+      "timestamp": "2026-12-13T06:02:34"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-13T06:02:32",
+      "download_attempts": 0
+    },
+    "full_text": "又这个点了🥲 https://t.co/oyMzOIOGzd",
+    "publish_time": "2026-12-13T05:38:33"
   }
 ]
