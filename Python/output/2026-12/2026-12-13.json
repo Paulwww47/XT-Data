@@ -1127,19 +1127,17 @@
     "media_type": "images",
     "url": "https://pbs.twimg.com/media/HZXfPfRawAAMaU_.jpg",
     "read_time": "2026-12-13T05:02:16",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "[Errno 2] No such file or directory: '../downloads/HZXfPfRawAAMaU_.jpg'",
-      "timestamp": "2026-12-13T06:02:31",
-      "notification_sent": false
+      "success": true,
+      "message_id": 50955,
+      "timestamp": "2026-12-13T07:02:12"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.12,
-      "timestamp": "2026-12-13T05:02:17",
+      "timestamp": "2026-12-13T07:02:10",
       "download_attempts": 0
     },
     "full_text": "🏃🏻‍♂️《风度 men's uno》11月刊，原创摄影师是微博的@ zack大叔_ 👍。 \n出镜：周锡达Evi 💪 。\n等来摄影师放出超高清全套，感谢摄影师@ zack大叔_ ，必须收藏 🤩 ​​​我选了12张分享 https://t.co/QoihTL5yzs",
@@ -1155,19 +1153,17 @@
     "media_type": "images",
     "url": "https://pbs.twimg.com/media/HZXfPfNaQAABS5n.jpg",
     "read_time": "2026-12-13T05:02:16",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "[Errno 2] No such file or directory: '../downloads/HZXfPfNaQAABS5n.jpg'",
-      "timestamp": "2026-12-13T06:02:31",
-      "notification_sent": false
+      "success": true,
+      "message_id": 50956,
+      "timestamp": "2026-12-13T07:02:12"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.13,
-      "timestamp": "2026-12-13T05:02:17",
+      "timestamp": "2026-12-13T07:02:10",
       "download_attempts": 0
     },
     "full_text": "🏃🏻‍♂️《风度 men's uno》11月刊，原创摄影师是微博的@ zack大叔_ 👍。 \n出镜：周锡达Evi 💪 。\n等来摄影师放出超高清全套，感谢摄影师@ zack大叔_ ，必须收藏 🤩 ​​​我选了12张分享 https://t.co/QoihTL5yzs",
@@ -1224,5 +1220,31 @@
     },
     "full_text": "又这个点了🥲 https://t.co/oyMzOIOGzd",
     "publish_time": "2026-12-13T05:38:33"
+  },
+  {
+    "tweet_id": "2131881803208376566",
+    "file_name": "hzyVxNARJYvieSgS.mp4",
+    "user": {
+      "screen_name": "rayon1369",
+      "name": "邹良军"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2125886619010158592/vid/avc1/632x1280/hzyVxNARJYvieSgS.mp4?tag=29",
+    "read_time": "2026-12-13T07:02:09",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50957,
+      "timestamp": "2026-12-13T07:02:16"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 4.65,
+      "timestamp": "2026-12-13T07:02:13",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/MrMz6nr5Au",
+    "publish_time": "2026-12-13T06:40:04"
   }
 ]
