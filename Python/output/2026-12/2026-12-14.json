@@ -15,7 +15,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (85.48MB > 50.00MB)",
       "timestamp": "2026-12-14T01:01:56",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -338,5 +338,85 @@
     },
     "full_text": "https://t.co/Q0HuTEEYfP",
     "publish_time": "2026-12-14T00:53:09"
+  },
+  {
+    "tweet_id": "2132165013523878330",
+    "file_name": "xZby1s1hjfbF_hKr.mp4",
+    "user": {
+      "screen_name": "MarcMa1991",
+      "name": "MMarc"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132164800872595456/vid/avc1/2160x3840/xZby1s1hjfbF_hKr.mp4?tag=29",
+    "read_time": "2026-12-14T02:01:51",
+    "is_uploaded": false,
+    "upload_info": {
+      "success": false,
+      "error_type": "file_too_large",
+      "message": "videos大小超标 (61.43MB > 50.00MB)",
+      "timestamp": "2026-12-14T02:01:57",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
+    "download_info": {
+      "success": true,
+      "size_mb": 61.43,
+      "timestamp": "2026-12-14T02:01:57",
+      "download_attempts": 0
+    },
+    "full_text": "#bathroom https://t.co/8c3TWlLD2L",
+    "publish_time": "2026-12-14T01:25:27"
+  },
+  {
+    "tweet_id": "2132165823276138989",
+    "file_name": "oLebk6gyn1ytQdNW.mp4",
+    "user": {
+      "screen_name": "ji_zhe30139",
+      "name": "冰冰"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132165740010917888/vid/avc1/1280x720/oLebk6gyn1ytQdNW.mp4?tag=29",
+    "read_time": "2026-12-14T02:01:51",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51116,
+      "timestamp": "2026-12-14T02:02:02"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 4.36,
+      "timestamp": "2026-12-14T02:01:58",
+      "download_attempts": 0
+    },
+    "full_text": "家长：老师，我家孩子这道题不会\n我：好的，我给孩子录一下\n#直男 https://t.co/OvlWIAFvOM",
+    "publish_time": "2026-12-14T01:28:40"
+  },
+  {
+    "tweet_id": "2132165823276138989",
+    "file_name": "IFRb9-akOx7Fs9XL.mp4",
+    "user": {
+      "screen_name": "ji_zhe30139",
+      "name": "冰冰"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132165740044374016/vid/avc1/720x1280/IFRb9-akOx7Fs9XL.mp4?tag=29",
+    "read_time": "2026-12-14T02:01:51",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51117,
+      "timestamp": "2026-12-14T02:02:02"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.74,
+      "timestamp": "2026-12-14T02:01:58",
+      "download_attempts": 0
+    },
+    "full_text": "家长：老师，我家孩子这道题不会\n我：好的，我给孩子录一下\n#直男 https://t.co/OvlWIAFvOM",
+    "publish_time": "2026-12-14T01:28:40"
   }
 ]

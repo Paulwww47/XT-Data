@@ -102,5 +102,46 @@
     "tweetUrl": "https://x.com/TianAllen9/status/2132156883998015682",
     "fullText": "https://t.co/Q0HuTEEYfP",
     "publishTime": "2026-12-14T00:53:09"
+  },
+  {
+    "user": {
+      "screenName": "MarcMa1991",
+      "name": "MMarc"
+    },
+    "images": [],
+    "videos": [
+      "https://video.twimg.com/amplify_video/2132164800872595456/vid/avc1/2160x3840/xZby1s1hjfbF_hKr.mp4?tag=29"
+    ],
+    "expandUrls": [],
+    "tweetUrl": "https://x.com/MarcMa1991/status/2132165013523878330",
+    "fullText": "#bathroom https://t.co/8c3TWlLD2L",
+    "publishTime": "2026-12-14T01:25:27"
+  },
+  {
+    "user": {
+      "screenName": "ji_zhe30139",
+      "name": "冰冰"
+    },
+    "images": [],
+    "videos": [
+      "https://video.twimg.com/amplify_video/2132165740010917888/vid/avc1/1280x720/oLebk6gyn1ytQdNW.mp4?tag=29",
+      "https://video.twimg.com/amplify_video/2132165740044374016/vid/avc1/720x1280/IFRb9-akOx7Fs9XL.mp4?tag=29"
+    ],
+    "expandUrls": [],
+    "tweetUrl": "https://x.com/ji_zhe30139/status/2132165823276138989",
+    "fullText": "家长：老师，我家孩子这道题不会\n我：好的，我给孩子录一下\n#直男 https://t.co/OvlWIAFvOM",
+    "publishTime": "2026-12-14T01:28:40"
+  },
+  {
+    "user": {
+      "screenName": "ji_zhe30139",
+      "name": "冰冰"
+    },
+    "images": [],
+    "videos": [],
+    "expandUrls": [],
+    "tweetUrl": "https://x.com/ji_zhe30139/status/2132166408750669928",
+    "fullText": "傻眼了，怎么这么胖了我😭",
+    "publishTime": "2026-12-14T01:31:00"
   }
 ]
