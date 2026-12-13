@@ -5239,30 +5239,9 @@
       "name": "kaka",
       "screenName": "kaka_lac",
       "createdAt": "Wed Oct 18 18:29:53 +0000 2017",
-      "description": "情趣用品店：kaka carnal成人玩具店，会员群：https://t.co/cOe28r8Bvs，内衣店：他氏内衣集合店，会员群：https://t.co/1Y5bvGrXId，防走丢：@kakalac_",
+      "description": "",
       "entities": {
-        "description": {
-          "urls": [
-            {
-              "display_url": "t.me/Kakacarnal",
-              "expanded_url": "https://t.me/Kakacarnal",
-              "indices": [
-                27,
-                50
-              ],
-              "url": "https://t.co/cOe28r8Bvs"
-            },
-            {
-              "display_url": "t.me/toxic_taobao",
-              "expanded_url": "https://t.me/toxic_taobao",
-              "indices": [
-                67,
-                90
-              ],
-              "url": "https://t.co/1Y5bvGrXId"
-            }
-          ]
-        },
+        "description": {},
         "url": {
           "urls": [
             {
@@ -5272,7 +5251,7 @@
                 0,
                 23
               ],
-              "url": "https://t.co/fisLrH3Ob1"
+              "url": "https://t.co/fisLrH4m0z"
             }
           ]
         }
@@ -7859,7 +7838,7 @@
       "name": "花生没有米",
       "screenName": "peanuts9527",
       "createdAt": "Tue Oct 09 06:58:59 +0000 2018",
-      "description": "/自由\n/痕迹\n人生副本！",
+      "description": "/自由，想说点你们不知道的东西，也有可能我也不知道，胡说八道anyway\n/痕迹，只为记录，cyberpeanuts\n/小伙子有两副面孔，一面朝着阳光，一面转头看过去",
       "entities": {
         "description": {}
       },
@@ -11343,7 +11322,7 @@
       "name": "ykm",
       "screenName": "Ykmkzq8",
       "createdAt": "Mon Oct 12 09:20:14 +0000 2026",
-      "description": "无门槛无原味 只是拍着玩儿🤓\n提问：\nhttps://t.co/fISHFwpxsD",
+      "description": "只是拍着玩儿🤓\n提问：\nhttps://t.co/fISHFwq5ib",
       "entities": {
         "description": {
           "urls": [
@@ -11351,10 +11330,10 @@
               "display_url": "ngl.link/ykm51301",
               "expanded_url": "https://ngl.link/ykm51301",
               "indices": [
-                19,
-                42
+                12,
+                35
               ],
-              "url": "https://t.co/fISHFwpxsD"
+              "url": "https://t.co/fISHFwq5ib"
             }
           ]
         }

@@ -1883,15 +1883,18 @@
     "media_type": "videos",
     "url": "https://video.twimg.com/amplify_video/2131983173068468224/vid/avc1/720x958/GhqsDgYLU13SqDOy.mp4?tag=29",
     "read_time": "2026-12-13T14:02:15",
-    "is_uploaded": false,
-    "upload_info": {},
-    "is_downloaded": false,
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50985,
+      "timestamp": "2026-12-13T15:03:26"
+    },
+    "is_downloaded": true,
     "download_info": {
-      "success": false,
-      "error_type": "download_error",
-      "message": "HTTPSConnectionPool(host='video.twimg.com', port=443): Read timed out. (read timeout=30)",
-      "timestamp": "2026-12-13T14:02:53",
-      "download_attempts": 1
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-13T15:03:24",
+      "download_attempts": 0
     },
     "full_text": "hi? https://t.co/bTklbQN475",
     "publish_time": "2026-12-13T13:22:56"
@@ -1999,5 +2002,553 @@
     },
     "full_text": "在泡汤的地方被粉丝认了出来..本人的虚荣心得到了极大的满足（问了一下是推还是微博还是ins，结果是小红书） https://t.co/KIWI7DhgUr",
     "publish_time": "2026-12-13T13:38:28"
+  },
+  {
+    "tweet_id": "2131997117707350495",
+    "file_name": "HZZgDo7bYAA6R2-.jpg",
+    "user": {
+      "screen_name": "Happyali0809",
+      "name": "Black阿黎—12.27曼谷"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZZgDo7bYAA6R2-.jpg",
+    "read_time": "2026-12-13T15:03:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50986,
+      "timestamp": "2026-12-13T15:03:29"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-13T15:03:26",
+      "download_attempts": 0
+    },
+    "full_text": "跨年在这里度过#曼谷5A级打卡景区#王牌 https://t.co/tMSpwEOdEx",
+    "publish_time": "2026-12-13T14:18:18"
+  },
+  {
+    "tweet_id": "2131997117707350495",
+    "file_name": "HZZgDo4bkAEQONQ.jpg",
+    "user": {
+      "screen_name": "Happyali0809",
+      "name": "Black阿黎—12.27曼谷"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZZgDo4bkAEQONQ.jpg",
+    "read_time": "2026-12-13T15:03:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50987,
+      "timestamp": "2026-12-13T15:03:29"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-13T15:03:26",
+      "download_attempts": 0
+    },
+    "full_text": "跨年在这里度过#曼谷5A级打卡景区#王牌 https://t.co/tMSpwEOdEx",
+    "publish_time": "2026-12-13T14:18:18"
+  },
+  {
+    "tweet_id": "2131997117707350495",
+    "file_name": "HZZgDo7aYAIajPT.jpg",
+    "user": {
+      "screen_name": "Happyali0809",
+      "name": "Black阿黎—12.27曼谷"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZZgDo7aYAIajPT.jpg",
+    "read_time": "2026-12-13T15:03:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50988,
+      "timestamp": "2026-12-13T15:03:29"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.24,
+      "timestamp": "2026-12-13T15:03:26",
+      "download_attempts": 0
+    },
+    "full_text": "跨年在这里度过#曼谷5A级打卡景区#王牌 https://t.co/tMSpwEOdEx",
+    "publish_time": "2026-12-13T14:18:18"
+  },
+  {
+    "tweet_id": "2131997117707350495",
+    "file_name": "HZZgDo1asAAid3w.jpg",
+    "user": {
+      "screen_name": "Happyali0809",
+      "name": "Black阿黎—12.27曼谷"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZZgDo1asAAid3w.jpg",
+    "read_time": "2026-12-13T15:03:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50989,
+      "timestamp": "2026-12-13T15:03:29"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.19,
+      "timestamp": "2026-12-13T15:03:26",
+      "download_attempts": 0
+    },
+    "full_text": "跨年在这里度过#曼谷5A级打卡景区#王牌 https://t.co/tMSpwEOdEx",
+    "publish_time": "2026-12-13T14:18:18"
+  },
+  {
+    "tweet_id": "2132000061479653465",
+    "file_name": "lbeAdslnjE6JQSys.mp4",
+    "user": {
+      "screen_name": "paeching",
+      "name": "屁吃"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2131999974418481153/vid/avc1/720x1278/lbeAdslnjE6JQSys.mp4?tag=29",
+    "read_time": "2026-12-13T15:03:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50990,
+      "timestamp": "2026-12-13T15:03:33"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 13.85,
+      "timestamp": "2026-12-13T15:03:30",
+      "download_attempts": 0
+    },
+    "full_text": "为了回馈粉丝对我的支持，我建了Twitter群现已创好，与大家共享，凡是今日进群的不收取任何费用，进群解锁联系方式+可观看所有完整版视频与写真！\n直通车👉：https://t.co/mZMDbtdR58\n唯一暗号：    吃 https://t.co/gRt1WjGMaJ",
+    "publish_time": "2026-12-13T14:29:59"
+  },
+  {
+    "tweet_id": "2132002497162285368",
+    "file_name": "HZZk-GzbwAAjXJQ.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZZk-GzbwAAjXJQ.jpg",
+    "read_time": "2026-12-13T15:03:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50991,
+      "timestamp": "2026-12-13T15:03:34"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-13T15:03:33",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/rLiCnd4vDy",
+    "publish_time": "2026-12-13T14:39:40"
+  },
+  {
+    "tweet_id": "2132003086071963873",
+    "file_name": "HZZlfiDb0AAq9bn.jpg",
+    "user": {
+      "screen_name": "Subsodier",
+      "name": "战损小兵"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZZlfiDb0AAq9bn.jpg",
+    "read_time": "2026-12-13T15:03:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50992,
+      "timestamp": "2026-12-13T15:03:35"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-13T15:03:34",
+      "download_attempts": 0
+    },
+    "full_text": "深夜的健身房出现一条公狗 https://t.co/iyQPo8fwlt",
+    "publish_time": "2026-12-13T14:42:01"
+  },
+  {
+    "tweet_id": "2132003086071963873",
+    "file_name": "HZZlffEbcAAKVqW.jpg",
+    "user": {
+      "screen_name": "Subsodier",
+      "name": "战损小兵"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZZlffEbcAAKVqW.jpg",
+    "read_time": "2026-12-13T15:03:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50993,
+      "timestamp": "2026-12-13T15:03:35"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.18,
+      "timestamp": "2026-12-13T15:03:34",
+      "download_attempts": 0
+    },
+    "full_text": "深夜的健身房出现一条公狗 https://t.co/iyQPo8fwlt",
+    "publish_time": "2026-12-13T14:42:01"
+  },
+  {
+    "tweet_id": "2132003086071963873",
+    "file_name": "HZZlffJa0AAqSql.jpg",
+    "user": {
+      "screen_name": "Subsodier",
+      "name": "战损小兵"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZZlffJa0AAqSql.jpg",
+    "read_time": "2026-12-13T15:03:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50994,
+      "timestamp": "2026-12-13T15:03:35"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-13T15:03:34",
+      "download_attempts": 0
+    },
+    "full_text": "深夜的健身房出现一条公狗 https://t.co/iyQPo8fwlt",
+    "publish_time": "2026-12-13T14:42:01"
+  },
+  {
+    "tweet_id": "2132003086071963873",
+    "file_name": "HZZlfh8aYAASy8K.jpg",
+    "user": {
+      "screen_name": "Subsodier",
+      "name": "战损小兵"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZZlfh8aYAASy8K.jpg",
+    "read_time": "2026-12-13T15:03:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50995,
+      "timestamp": "2026-12-13T15:03:35"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-13T15:03:34",
+      "download_attempts": 0
+    },
+    "full_text": "深夜的健身房出现一条公狗 https://t.co/iyQPo8fwlt",
+    "publish_time": "2026-12-13T14:42:01"
+  },
+  {
+    "tweet_id": "2132003086071963873",
+    "file_name": "HZZlffHasAE78pQ.jpg",
+    "user": {
+      "screen_name": "Subsodier",
+      "name": "战损小兵"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZZlffHasAE78pQ.jpg",
+    "read_time": "2026-12-13T15:03:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50996,
+      "timestamp": "2026-12-13T15:03:35"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.15,
+      "timestamp": "2026-12-13T15:03:34",
+      "download_attempts": 0
+    },
+    "full_text": "深夜的健身房出现一条公狗 https://t.co/iyQPo8fwlt",
+    "publish_time": "2026-12-13T14:42:01"
+  },
+  {
+    "tweet_id": "2132003086071963873",
+    "file_name": "HZZlffGa4AAq6VD.jpg",
+    "user": {
+      "screen_name": "Subsodier",
+      "name": "战损小兵"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZZlffGa4AAq6VD.jpg",
+    "read_time": "2026-12-13T15:03:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50997,
+      "timestamp": "2026-12-13T15:03:35"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-13T15:03:34",
+      "download_attempts": 0
+    },
+    "full_text": "深夜的健身房出现一条公狗 https://t.co/iyQPo8fwlt",
+    "publish_time": "2026-12-13T14:42:01"
+  },
+  {
+    "tweet_id": "2132003086071963873",
+    "file_name": "HZZlffEacAALvGj.jpg",
+    "user": {
+      "screen_name": "Subsodier",
+      "name": "战损小兵"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZZlffEacAALvGj.jpg",
+    "read_time": "2026-12-13T15:03:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50998,
+      "timestamp": "2026-12-13T15:03:35"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-13T15:03:34",
+      "download_attempts": 0
+    },
+    "full_text": "深夜的健身房出现一条公狗 https://t.co/iyQPo8fwlt",
+    "publish_time": "2026-12-13T14:42:01"
+  },
+  {
+    "tweet_id": "2132003086071963873",
+    "file_name": "HZZlfh8bkAAMYHF.jpg",
+    "user": {
+      "screen_name": "Subsodier",
+      "name": "战损小兵"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZZlfh8bkAAMYHF.jpg",
+    "read_time": "2026-12-13T15:03:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 50999,
+      "timestamp": "2026-12-13T15:03:35"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-13T15:03:34",
+      "download_attempts": 0
+    },
+    "full_text": "深夜的健身房出现一条公狗 https://t.co/iyQPo8fwlt",
+    "publish_time": "2026-12-13T14:42:01"
+  },
+  {
+    "tweet_id": "2132003541996974218",
+    "file_name": "SoZFXV5Xa8P4V-YR.mp4",
+    "user": {
+      "screen_name": "maco82537076",
+      "name": "锋霖situ🐮"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132003500070760448/vid/avc1/720x1280/SoZFXV5Xa8P4V-YR.mp4?tag=29",
+    "read_time": "2026-12-13T15:03:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51000,
+      "timestamp": "2026-12-13T15:03:37"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.34,
+      "timestamp": "2026-12-13T15:03:36",
+      "download_attempts": 0
+    },
+    "full_text": "周末了，别刷手机了，来帮爸爸刷🐔巴吧 https://t.co/tkJtM7gt6c",
+    "publish_time": "2026-12-13T14:43:49"
+  },
+  {
+    "tweet_id": "2132003785174368485",
+    "file_name": "r1fr9FDm48clMp6Q.mp4",
+    "user": {
+      "screen_name": "kaka_lac",
+      "name": "kaka"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132003568479866880/vid/avc1/1080x2340/r1fr9FDm48clMp6Q.mp4?tag=29",
+    "read_time": "2026-12-13T15:03:24",
+    "is_uploaded": false,
+    "upload_info": {
+      "success": false,
+      "error_type": "file_too_large",
+      "message": "videos大小超标 (51.93MB > 50.00MB)",
+      "timestamp": "2026-12-13T15:03:39",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
+    "download_info": {
+      "success": true,
+      "size_mb": 51.93,
+      "timestamp": "2026-12-13T15:03:39",
+      "download_attempts": 0
+    },
+    "full_text": "大家心心念念的私密空间，今天决定大放水！\n不用付费，不用绕路，只要今天进群，所有视频完整版合集，全部无门槛免费开启。\n• 📡 神秘入口：https://t.co/yjOo7KILkh\n• 💬 空间暗号 : 哥哥\n名额有限，满员即刻关门。有些精彩，都在空间里见哦～ https://t.co/6KUtTJcsiD",
+    "publish_time": "2026-12-13T14:44:47"
+  },
+  {
+    "tweet_id": "2132004212959850506",
+    "file_name": "HZZmhSKb0AAogFH.jpg",
+    "user": {
+      "screen_name": "Subsodier",
+      "name": "战损小兵"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZZmhSKb0AAogFH.jpg",
+    "read_time": "2026-12-13T15:03:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51001,
+      "timestamp": "2026-12-13T15:03:40"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-13T15:03:39",
+      "download_attempts": 0
+    },
+    "full_text": "欢迎来ig 找我玩 https://t.co/furXA5ZQkm",
+    "publish_time": "2026-12-13T14:46:29"
+  },
+  {
+    "tweet_id": "2132004212959850506",
+    "file_name": "HZZmhSJbgAAiRns.jpg",
+    "user": {
+      "screen_name": "Subsodier",
+      "name": "战损小兵"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZZmhSJbgAAiRns.jpg",
+    "read_time": "2026-12-13T15:03:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51002,
+      "timestamp": "2026-12-13T15:03:40"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-13T15:03:39",
+      "download_attempts": 0
+    },
+    "full_text": "欢迎来ig 找我玩 https://t.co/furXA5ZQkm",
+    "publish_time": "2026-12-13T14:46:29"
+  },
+  {
+    "tweet_id": "2132004318836654569",
+    "file_name": "HZZmoCobIAA99Ht.jpg",
+    "user": {
+      "screen_name": "Hunker50054218",
+      "name": "Hunker"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZZmoCobIAA99Ht.jpg",
+    "read_time": "2026-12-13T15:03:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51003,
+      "timestamp": "2026-12-13T15:03:41"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.15,
+      "timestamp": "2026-12-13T15:03:40",
+      "download_attempts": 0
+    },
+    "full_text": "想在温泉做爱 https://t.co/ldMnWlwoXO",
+    "publish_time": "2026-12-13T14:46:54"
+  },
+  {
+    "tweet_id": "2132004318836654569",
+    "file_name": "HZZmoCqaAAA7pik.jpg",
+    "user": {
+      "screen_name": "Hunker50054218",
+      "name": "Hunker"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZZmoCqaAAA7pik.jpg",
+    "read_time": "2026-12-13T15:03:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51004,
+      "timestamp": "2026-12-13T15:03:41"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.15,
+      "timestamp": "2026-12-13T15:03:40",
+      "download_attempts": 0
+    },
+    "full_text": "想在温泉做爱 https://t.co/ldMnWlwoXO",
+    "publish_time": "2026-12-13T14:46:54"
+  },
+  {
+    "tweet_id": "2132006604967149997",
+    "file_name": "HZZor9YbMAAeI7p.jpg",
+    "user": {
+      "screen_name": "chounizadi2021",
+      "name": "男神传送门"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZZor9YbMAAeI7p.jpg",
+    "read_time": "2026-12-13T15:03:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51005,
+      "timestamp": "2026-12-13T15:03:42"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.05,
+      "timestamp": "2026-12-13T15:03:41",
+      "download_attempts": 0
+    },
+    "full_text": "【粉丝投稿】谁知道这个是谁，知道的请私信。第一个私信开门的可以免费寻人。（发帖寻人收费🧧，vpn不稳定，寻人/征友/买男性用品加个人VX（SYLjiankang2023），注明来意否则不通过） https://t.co/ape3o5LIsR",
+    "publish_time": "2026-12-13T14:56:00"
   }
 ]
