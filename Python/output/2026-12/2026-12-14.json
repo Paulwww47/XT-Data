@@ -355,7 +355,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (61.43MB > 50.00MB)",
       "timestamp": "2026-12-14T02:01:57",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -418,5 +418,57 @@
     },
     "full_text": "家长：老师，我家孩子这道题不会\n我：好的，我给孩子录一下\n#直男 https://t.co/OvlWIAFvOM",
     "publish_time": "2026-12-14T01:28:40"
+  },
+  {
+    "tweet_id": "2132178066160165026",
+    "file_name": "ynWd_U4-gpj_iKT1.mp4",
+    "user": {
+      "screen_name": "xiao57520",
+      "name": "翱哥备用机"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132178027287314432/vid/avc1/1080x1920/ynWd_U4-gpj_iKT1.mp4?tag=29",
+    "read_time": "2026-12-14T03:01:52",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51118,
+      "timestamp": "2026-12-14T03:01:56"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 5.91,
+      "timestamp": "2026-12-14T03:01:53",
+      "download_attempts": 0
+    },
+    "full_text": "沐浴 https://t.co/OiAAMDTBwT",
+    "publish_time": "2026-12-14T02:17:19"
+  },
+  {
+    "tweet_id": "2132182865077215243",
+    "file_name": "Ljo89IKBFTPbq2rA.mp4",
+    "user": {
+      "screen_name": "XiaoLaoHuAHA",
+      "name": "a.hu-a"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132182841207459841/vid/avc1/720x1280/Ljo89IKBFTPbq2rA.mp4?tag=29",
+    "read_time": "2026-12-14T03:01:52",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51119,
+      "timestamp": "2026-12-14T03:01:58"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.76,
+      "timestamp": "2026-12-14T03:01:57",
+      "download_attempts": 0
+    },
+    "full_text": "主人的任务（不是） https://t.co/P503WVX1pu",
+    "publish_time": "2026-12-14T02:36:23"
   }
 ]
