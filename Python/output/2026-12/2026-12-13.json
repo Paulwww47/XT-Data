@@ -2409,7 +2409,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (51.93MB > 50.00MB)",
       "timestamp": "2026-12-13T15:03:39",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -2550,5 +2550,109 @@
     },
     "full_text": "【粉丝投稿】谁知道这个是谁，知道的请私信。第一个私信开门的可以免费寻人。（发帖寻人收费🧧，vpn不稳定，寻人/征友/买男性用品加个人VX（SYLjiankang2023），注明来意否则不通过） https://t.co/ape3o5LIsR",
     "publish_time": "2026-12-13T14:56:00"
+  },
+  {
+    "tweet_id": "2132011577541013629",
+    "file_name": "3OXSJQcXMpzgJZUt.mp4",
+    "user": {
+      "screen_name": "reidADC",
+      "name": "小肉叔"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132011479125913601/vid/avc1/720x1000/3OXSJQcXMpzgJZUt.mp4?tag=29",
+    "read_time": "2026-12-13T16:02:12",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51006,
+      "timestamp": "2026-12-13T16:02:17"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.94,
+      "timestamp": "2026-12-13T16:02:12",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/bALvUnFlfs",
+    "publish_time": "2026-12-13T15:15:45"
+  },
+  {
+    "tweet_id": "2132012176458350973",
+    "file_name": "NQftvZsdcI0lUxUQ.mp4",
+    "user": {
+      "screen_name": "tuoxie0",
+      "name": "拖鞋"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132012096716144641/vid/avc1/720x1280/NQftvZsdcI0lUxUQ.mp4?tag=29",
+    "read_time": "2026-12-13T16:02:12",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51007,
+      "timestamp": "2026-12-13T16:02:20"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 9.99,
+      "timestamp": "2026-12-13T16:02:17",
+      "download_attempts": 0
+    },
+    "full_text": "爱吗？ #黑袜 #训练裤 #大黑吊 #喘息 #喷射 https://t.co/4dm2XlEoKa",
+    "publish_time": "2026-12-13T15:18:08"
+  },
+  {
+    "tweet_id": "2132017592437211365",
+    "file_name": "HZZystIaYAAd8hq.jpg",
+    "user": {
+      "screen_name": "yichimo0720",
+      "name": "摇裤儿"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZZystIaYAAd8hq.jpg",
+    "read_time": "2026-12-13T16:02:12",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51008,
+      "timestamp": "2026-12-13T16:02:21"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-13T16:02:20",
+      "download_attempts": 0
+    },
+    "full_text": "我靠，为什么都记不起来这是在哪啊。好醉呀🥵🥵 https://t.co/GCfBnGyizf",
+    "publish_time": "2026-12-13T15:39:39"
+  },
+  {
+    "tweet_id": "2132020499643547795",
+    "file_name": "HZZ1VvqaMAAgV3e.jpg",
+    "user": {
+      "screen_name": "ColinHoo_Wuhan",
+      "name": "ColinHoo"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZZ1VvqaMAAgV3e.jpg",
+    "read_time": "2026-12-13T16:02:12",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51009,
+      "timestamp": "2026-12-13T16:02:22"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-13T16:02:21",
+      "download_attempts": 0
+    },
+    "full_text": "武汉的天气真的要冬眠 https://t.co/7fMZB5iMbX",
+    "publish_time": "2026-12-13T15:51:12"
   }
 ]
