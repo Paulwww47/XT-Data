@@ -9,19 +9,17 @@
     "media_type": "images",
     "url": "https://pbs.twimg.com/media/HZgy_EvbcAIt0ur.jpg",
     "read_time": "2026-12-15T01:01:52",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "urllib3 HTTPError ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-      "timestamp": "2026-12-15T01:01:53",
-      "notification_sent": false
+      "success": true,
+      "message_id": 51308,
+      "timestamp": "2026-12-15T02:03:35"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.11,
-      "timestamp": "2026-12-15T01:01:52",
+      "timestamp": "2026-12-15T02:03:33",
       "download_attempts": 0
     },
     "full_text": "现役兵哥哥腼腆的很，看起来好嫩，🐔也很干净的感觉，就是太害羞了\n\nhttps://t.co/VlQAjzLG5U完整影片欢迎订阅\n#制服\n#喷射\n#现役\n#内消 https://t.co/ckqjZwc8Vs",
@@ -208,5 +206,187 @@
     },
     "full_text": "我有两颗圣诞树🎄 https://t.co/LtPMA9L3lR",
     "publish_time": "2026-12-15T00:51:59"
+  },
+  {
+    "tweet_id": "2132525872976679359",
+    "file_name": "HZhA8txaYAEUD-X.jpg",
+    "user": {
+      "screen_name": "MarcMa1991",
+      "name": "MMarc"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZhA8txaYAEUD-X.jpg",
+    "read_time": "2026-12-15T02:03:29",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51309,
+      "timestamp": "2026-12-15T02:03:38"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-15T02:03:35",
+      "download_attempts": 0
+    },
+    "full_text": "#FitnessModel https://t.co/Sv2nFsB9hN",
+    "publish_time": "2026-12-15T01:19:23"
+  },
+  {
+    "tweet_id": "2132525872976679359",
+    "file_name": "HZhA8u-bgAAmBCu.jpg",
+    "user": {
+      "screen_name": "MarcMa1991",
+      "name": "MMarc"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZhA8u-bgAAmBCu.jpg",
+    "read_time": "2026-12-15T02:03:29",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51310,
+      "timestamp": "2026-12-15T02:03:38"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-15T02:03:35",
+      "download_attempts": 0
+    },
+    "full_text": "#FitnessModel https://t.co/Sv2nFsB9hN",
+    "publish_time": "2026-12-15T01:19:23"
+  },
+  {
+    "tweet_id": "2132525872976679359",
+    "file_name": "HZhA8u-bkAAPM5K.jpg",
+    "user": {
+      "screen_name": "MarcMa1991",
+      "name": "MMarc"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZhA8u-bkAAPM5K.jpg",
+    "read_time": "2026-12-15T02:03:29",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51311,
+      "timestamp": "2026-12-15T02:03:38"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-15T02:03:35",
+      "download_attempts": 0
+    },
+    "full_text": "#FitnessModel https://t.co/Sv2nFsB9hN",
+    "publish_time": "2026-12-15T01:19:23"
+  },
+  {
+    "tweet_id": "2132525872976679359",
+    "file_name": "HZhA8tubcAIePMt.jpg",
+    "user": {
+      "screen_name": "MarcMa1991",
+      "name": "MMarc"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZhA8tubcAIePMt.jpg",
+    "read_time": "2026-12-15T02:03:29",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51312,
+      "timestamp": "2026-12-15T02:03:38"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-15T02:03:35",
+      "download_attempts": 0
+    },
+    "full_text": "#FitnessModel https://t.co/Sv2nFsB9hN",
+    "publish_time": "2026-12-15T01:19:23"
+  },
+  {
+    "tweet_id": "2132527301074231675",
+    "file_name": "HZhCRpUaUAAVTeb.jpg",
+    "user": {
+      "screen_name": "seyiphotoman",
+      "name": "seyi色一📷"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZhCRpUaUAAVTeb.jpg",
+    "read_time": "2026-12-15T02:03:29",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51313,
+      "timestamp": "2026-12-15T02:03:39"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-15T02:03:38",
+      "download_attempts": 0
+    },
+    "full_text": "倪敬华也是熟悉的老面孔了\n\n这次又拍了新的内容🥵🥵🥵 https://t.co/1tqbCjNZrH",
+    "publish_time": "2026-12-15T01:25:03"
+  },
+  {
+    "tweet_id": "2132529470481596528",
+    "file_name": "yy90LvhyNpNsYKa4.mp4",
+    "user": {
+      "screen_name": "xiao57520",
+      "name": "翱哥备用机"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132529442060980225/vid/avc1/1080x1920/yy90LvhyNpNsYKa4.mp4?tag=29",
+    "read_time": "2026-12-15T02:03:29",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51314,
+      "timestamp": "2026-12-15T02:03:42"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 2.6,
+      "timestamp": "2026-12-15T02:03:39",
+      "download_attempts": 0
+    },
+    "full_text": "抽一个 https://t.co/dTcrRhQzRc",
+    "publish_time": "2026-12-15T01:33:40"
+  },
+  {
+    "tweet_id": "2132529642750013662",
+    "file_name": "VuDYzXCg5phsmxg-.mp4",
+    "user": {
+      "screen_name": "chenbin3625",
+      "name": "冰太重（Shanghai）"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132529608646098944/vid/avc1/720x1280/VuDYzXCg5phsmxg-.mp4?tag=29",
+    "read_time": "2026-12-15T02:03:29",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51315,
+      "timestamp": "2026-12-15T02:03:44"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 2.41,
+      "timestamp": "2026-12-15T02:03:42",
+      "download_attempts": 0
+    },
+    "full_text": "两个黑皮准备开战 https://t.co/uzijAYQfhm",
+    "publish_time": "2026-12-15T01:34:21"
   }
 ]
