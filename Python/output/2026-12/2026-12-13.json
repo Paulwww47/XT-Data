@@ -4476,6 +4476,32 @@
     "publish_time": "2026-12-13T21:44:22"
   },
   {
+    "tweet_id": "2132109392514621747",
+    "file_name": "HZbGLTObQAAlsNB.jpg",
+    "user": {
+      "screen_name": "Zerrrzch",
+      "name": "小猪"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZbGLTObQAAlsNB.jpg",
+    "read_time": "2026-12-14T12:03:11",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51156,
+      "timestamp": "2026-12-14T12:03:13"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-14T12:03:11",
+      "download_attempts": 0
+    },
+    "full_text": "无聊发发 https://t.co/NudKaJ2kUh",
+    "publish_time": "2026-12-13T21:44:26"
+  },
+  {
     "tweet_id": "2132110528197898519",
     "file_name": "zg7YJWdB8O8VrK0a.mp4",
     "user": {
