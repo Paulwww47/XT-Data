@@ -197,7 +197,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (191.27MB > 50.00MB)",
       "timestamp": "2026-12-16T02:02:51",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -260,5 +260,343 @@
     },
     "full_text": "安吉好好玩 https://t.co/McS34HQC2s",
     "publish_time": "2026-12-16T01:50:52"
+  },
+  {
+    "tweet_id": "2132900184892031487",
+    "file_name": "HZmVaHkbEAAwDbM.jpg",
+    "user": {
+      "screen_name": "Zhx99762",
+      "name": "张鸿鑫"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZmVaHkbEAAwDbM.jpg",
+    "read_time": "2026-12-16T03:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51486,
+      "timestamp": "2026-12-16T03:02:16"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-16T03:02:14",
+      "download_attempts": 0
+    },
+    "full_text": "独居  想找个对象   一起生活旅游.. \n有眼缘可以私信 介绍一下自个信息照片 https://t.co/2Pv31SAYFu",
+    "publish_time": "2026-12-16T02:06:46"
+  },
+  {
+    "tweet_id": "2132908889922535752",
+    "file_name": "-51y6v8IRrz3qUv9.mp4",
+    "user": {
+      "screen_name": "Chenmingxxxx",
+      "name": "Chenmingxxx"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132908064986554368/vid/avc1/720x1248/-51y6v8IRrz3qUv9.mp4?tag=29",
+    "read_time": "2026-12-16T03:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51487,
+      "timestamp": "2026-12-16T03:02:19"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.28,
+      "timestamp": "2026-12-16T03:02:16",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/ZQC2tAk4y6",
+    "publish_time": "2026-12-16T02:41:21"
+  },
+  {
+    "tweet_id": "2132908908499161402",
+    "file_name": "-51y6v8IRrz3qUv9.mp4",
+    "user": {
+      "screen_name": "Chenmingxxxx",
+      "name": "Chenmingxxx"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132908064986554368/vid/avc1/720x1248/-51y6v8IRrz3qUv9.mp4?tag=29",
+    "read_time": "2026-12-16T03:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51488,
+      "timestamp": "2026-12-16T03:02:22"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.28,
+      "timestamp": "2026-12-16T03:02:20",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/ZQC2tAk4y6",
+    "publish_time": "2026-12-16T02:41:25"
+  },
+  {
+    "tweet_id": "2132908929705271685",
+    "file_name": "-51y6v8IRrz3qUv9.mp4",
+    "user": {
+      "screen_name": "Chenmingxxxx",
+      "name": "Chenmingxxx"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132908064986554368/vid/avc1/720x1248/-51y6v8IRrz3qUv9.mp4?tag=29",
+    "read_time": "2026-12-16T03:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51489,
+      "timestamp": "2026-12-16T03:02:23"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.28,
+      "timestamp": "2026-12-16T03:02:22",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/ZQC2tAjwIy",
+    "publish_time": "2026-12-16T02:41:31"
+  },
+  {
+    "tweet_id": "2132908953088512402",
+    "file_name": "-51y6v8IRrz3qUv9.mp4",
+    "user": {
+      "screen_name": "Chenmingxxxx",
+      "name": "Chenmingxxx"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132908064986554368/vid/avc1/720x1248/-51y6v8IRrz3qUv9.mp4?tag=29",
+    "read_time": "2026-12-16T03:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51490,
+      "timestamp": "2026-12-16T03:02:25"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.28,
+      "timestamp": "2026-12-16T03:02:23",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/ZQC2tAjwIy",
+    "publish_time": "2026-12-16T02:41:36"
+  },
+  {
+    "tweet_id": "2132908977755136134",
+    "file_name": "-51y6v8IRrz3qUv9.mp4",
+    "user": {
+      "screen_name": "Chenmingxxxx",
+      "name": "Chenmingxxx"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132908064986554368/vid/avc1/720x1248/-51y6v8IRrz3qUv9.mp4?tag=29",
+    "read_time": "2026-12-16T03:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51491,
+      "timestamp": "2026-12-16T03:02:26"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.28,
+      "timestamp": "2026-12-16T03:02:25",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/ZQC2tAjwIy",
+    "publish_time": "2026-12-16T02:41:42"
+  },
+  {
+    "tweet_id": "2132909082038157528",
+    "file_name": "-51y6v8IRrz3qUv9.mp4",
+    "user": {
+      "screen_name": "Chenmingxxxx",
+      "name": "Chenmingxxx"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132908064986554368/vid/avc1/720x1248/-51y6v8IRrz3qUv9.mp4?tag=29",
+    "read_time": "2026-12-16T03:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51492,
+      "timestamp": "2026-12-16T03:02:27"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.28,
+      "timestamp": "2026-12-16T03:02:26",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/ZQC2tAjwIy",
+    "publish_time": "2026-12-16T02:42:07"
+  },
+  {
+    "tweet_id": "2132910562753556658",
+    "file_name": "IDoIA9uAhHBOaD0-.mp4",
+    "user": {
+      "screen_name": "Chenmingxxxx",
+      "name": "Chenmingxxx"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132910338441990144/vid/avc1/640x352/IDoIA9uAhHBOaD0-.mp4?tag=29",
+    "read_time": "2026-12-16T03:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51493,
+      "timestamp": "2026-12-16T03:02:28"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.54,
+      "timestamp": "2026-12-16T03:02:27",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/xs2xNxuJIB",
+    "publish_time": "2026-12-16T02:48:00"
+  },
+  {
+    "tweet_id": "2132910584593047594",
+    "file_name": "IDoIA9uAhHBOaD0-.mp4",
+    "user": {
+      "screen_name": "Chenmingxxxx",
+      "name": "Chenmingxxx"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132910338441990144/vid/avc1/640x352/IDoIA9uAhHBOaD0-.mp4?tag=29",
+    "read_time": "2026-12-16T03:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51494,
+      "timestamp": "2026-12-16T03:02:29"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.54,
+      "timestamp": "2026-12-16T03:02:28",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/xs2xNxubT3",
+    "publish_time": "2026-12-16T02:48:05"
+  },
+  {
+    "tweet_id": "2132910611084546160",
+    "file_name": "IDoIA9uAhHBOaD0-.mp4",
+    "user": {
+      "screen_name": "Chenmingxxxx",
+      "name": "Chenmingxxx"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132910338441990144/vid/avc1/640x352/IDoIA9uAhHBOaD0-.mp4?tag=29",
+    "read_time": "2026-12-16T03:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51495,
+      "timestamp": "2026-12-16T03:02:30"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.54,
+      "timestamp": "2026-12-16T03:02:29",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/xs2xNxuJIB",
+    "publish_time": "2026-12-16T02:48:11"
+  },
+  {
+    "tweet_id": "2132910636137103481",
+    "file_name": "IDoIA9uAhHBOaD0-.mp4",
+    "user": {
+      "screen_name": "Chenmingxxxx",
+      "name": "Chenmingxxx"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132910338441990144/vid/avc1/640x352/IDoIA9uAhHBOaD0-.mp4?tag=29",
+    "read_time": "2026-12-16T03:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51496,
+      "timestamp": "2026-12-16T03:02:32"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.54,
+      "timestamp": "2026-12-16T03:02:31",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/xs2xNxuJIB",
+    "publish_time": "2026-12-16T02:48:17"
+  },
+  {
+    "tweet_id": "2132910678478647805",
+    "file_name": "IDoIA9uAhHBOaD0-.mp4",
+    "user": {
+      "screen_name": "Chenmingxxxx",
+      "name": "Chenmingxxx"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132910338441990144/vid/avc1/640x352/IDoIA9uAhHBOaD0-.mp4?tag=29",
+    "read_time": "2026-12-16T03:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51497,
+      "timestamp": "2026-12-16T03:02:33"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.54,
+      "timestamp": "2026-12-16T03:02:32",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/xs2xNxuJIB",
+    "publish_time": "2026-12-16T02:48:27"
+  },
+  {
+    "tweet_id": "2132910701018493397",
+    "file_name": "IDoIA9uAhHBOaD0-.mp4",
+    "user": {
+      "screen_name": "Chenmingxxxx",
+      "name": "Chenmingxxx"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132910338441990144/vid/avc1/640x352/IDoIA9uAhHBOaD0-.mp4?tag=29",
+    "read_time": "2026-12-16T03:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51498,
+      "timestamp": "2026-12-16T03:02:34"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.54,
+      "timestamp": "2026-12-16T03:02:33",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/xs2xNxubT3",
+    "publish_time": "2026-12-16T02:48:33"
   }
 ]
