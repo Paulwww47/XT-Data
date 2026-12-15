@@ -2589,7 +2589,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (2786.43MB > 50.00MB)",
       "timestamp": "2026-12-15T16:04:21",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -2626,5 +2626,239 @@
     },
     "full_text": "收不到验证码怎么解决啊，花了好多钱加的电报群啊，都没片看了😭 https://t.co/k0FHV35NzI",
     "publish_time": "2026-12-15T15:56:46"
+  },
+  {
+    "tweet_id": "2132748648375255110",
+    "file_name": "qkx15K2Djk1Xr0ik.mp4",
+    "user": {
+      "screen_name": "hymanjuan4",
+      "name": "HL"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132748628867559424/vid/avc1/360x640/qkx15K2Djk1Xr0ik.mp4?tag=29",
+    "read_time": "2026-12-15T17:02:06",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51403,
+      "timestamp": "2026-12-15T17:02:08"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.81,
+      "timestamp": "2026-12-15T17:02:06",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/Vt9NwSIBf0",
+    "publish_time": "2026-12-15T16:04:36"
+  },
+  {
+    "tweet_id": "2132750973034795102",
+    "file_name": "HZkNswfaUAA-DTu.jpg",
+    "user": {
+      "screen_name": "zh60016245",
+      "name": "有包皮把半面遮"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZkNswfaUAA-DTu.jpg",
+    "read_time": "2026-12-15T17:02:06",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51404,
+      "timestamp": "2026-12-15T17:02:09"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-15T17:02:08",
+      "download_attempts": 0
+    },
+    "full_text": "蛙型人 https://t.co/n3HaK07zLF",
+    "publish_time": "2026-12-15T16:13:51"
+  },
+  {
+    "tweet_id": "2132752071292326297",
+    "file_name": "HZkOsz-aoAAisnm.jpg",
+    "user": {
+      "screen_name": "9ulovebear",
+      "name": "9u"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZkOsz-aoAAisnm.jpg",
+    "read_time": "2026-12-15T17:02:06",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51405,
+      "timestamp": "2026-12-15T17:02:10"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-15T17:02:09",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/cKE3WaFd6k",
+    "publish_time": "2026-12-15T16:18:13"
+  },
+  {
+    "tweet_id": "2132759554194821522",
+    "file_name": "HZkVgg-bIAAbAos.jpg",
+    "user": {
+      "screen_name": "zhenjun0571",
+      "name": "尼克劳斯"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZkVgg-bIAAbAos.jpg",
+    "read_time": "2026-12-15T17:02:06",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51406,
+      "timestamp": "2026-12-15T17:02:11"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-15T17:02:10",
+      "download_attempts": 0
+    },
+    "full_text": "和平精英为主\n不打游戏不要进 https://t.co/wNtAaB645P",
+    "publish_time": "2026-12-15T16:47:57"
+  },
+  {
+    "tweet_id": "2132760356519051531",
+    "file_name": "HgMWOgPkBKWLs6SC.mp4",
+    "user": {
+      "screen_name": "Hhhhddo8",
+      "name": "Hhhh"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132760339477622784/vid/avc1/720x1280/HgMWOgPkBKWLs6SC.mp4?tag=29",
+    "read_time": "2026-12-15T17:02:06",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51407,
+      "timestamp": "2026-12-15T17:02:13"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.52,
+      "timestamp": "2026-12-15T17:02:12",
+      "download_attempts": 0
+    },
+    "full_text": "#体育生 #健身教练 #直男 #腹肌  #粗口 #胸肌 https://t.co/p2njRTFBMZ",
+    "publish_time": "2026-12-15T16:51:08"
+  },
+  {
+    "tweet_id": "2132761703272296906",
+    "file_name": "HZkXddhbsAAaOqM.jpg",
+    "user": {
+      "screen_name": "Finnrixzg",
+      "name": "Finn仔"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZkXddhbsAAaOqM.jpg",
+    "read_time": "2026-12-15T17:02:06",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51408,
+      "timestamp": "2026-12-15T17:02:14"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.15,
+      "timestamp": "2026-12-15T17:02:13",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/2NfqceBhGZ",
+    "publish_time": "2026-12-15T16:56:29"
+  },
+  {
+    "tweet_id": "2132761831626187077",
+    "file_name": "HZkXkswWoAAi2c4.jpg",
+    "user": {
+      "screen_name": "lchng1800061",
+      "name": "李bt"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZkXkswWoAAi2c4.jpg",
+    "read_time": "2026-12-15T17:02:06",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51409,
+      "timestamp": "2026-12-15T17:02:15"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-15T17:02:14",
+      "download_attempts": 0
+    },
+    "full_text": "8个月的健身还是有变化的  🐻变（？） \n现在是\n1  、🐻\n2 、狒狒\n3 、🐒\n4 、🐷\n5 、纸包🐔 https://t.co/pCout4J4hE",
+    "publish_time": "2026-12-15T16:57:00"
+  },
+  {
+    "tweet_id": "2132761831626187077",
+    "file_name": "HZkXkpTXMAAcPFU.jpg",
+    "user": {
+      "screen_name": "lchng1800061",
+      "name": "李bt"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZkXkpTXMAAcPFU.jpg",
+    "read_time": "2026-12-15T17:02:06",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51410,
+      "timestamp": "2026-12-15T17:02:15"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-15T17:02:14",
+      "download_attempts": 0
+    },
+    "full_text": "8个月的健身还是有变化的  🐻变（？） \n现在是\n1  、🐻\n2 、狒狒\n3 、🐒\n4 、🐷\n5 、纸包🐔 https://t.co/pCout4J4hE",
+    "publish_time": "2026-12-15T16:57:00"
+  },
+  {
+    "tweet_id": "2132762256610042074",
+    "file_name": "HZkX9p5bMAA20w-.jpg",
+    "user": {
+      "screen_name": "RYANMUYU",
+      "name": "Ryan🌈"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZkX9p5bMAA20w-.jpg",
+    "read_time": "2026-12-15T17:02:06",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51411,
+      "timestamp": "2026-12-15T17:02:16"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-15T17:02:15",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/ByJcaLbBwR",
+    "publish_time": "2026-12-15T16:58:41"
   }
 ]
