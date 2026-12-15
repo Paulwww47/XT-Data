@@ -2260,5 +2260,31 @@
     },
     "full_text": "hh https://t.co/O0pLhc33R7",
     "publish_time": "2026-12-15T13:44:52"
+  },
+  {
+    "tweet_id": "2132724922254524736",
+    "file_name": "z31HmZpMpd3JhXQ0.mp4",
+    "user": {
+      "screen_name": "LiugangLogan",
+      "name": "刘刚Logan"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132724824221044736/vid/avc1/1920x1080/z31HmZpMpd3JhXQ0.mp4?tag=29",
+    "read_time": "2026-12-15T15:02:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51388,
+      "timestamp": "2026-12-15T15:02:07"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 28.4,
+      "timestamp": "2026-12-15T15:02:00",
+      "download_attempts": 0
+    },
+    "full_text": "2026年工作报告：\n\n防丢：@Wanghanzhe1S https://t.co/Ar5G6CjFZb",
+    "publish_time": "2026-12-15T14:30:20"
   }
 ]
