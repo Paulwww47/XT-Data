@@ -1698,6 +1698,20 @@
     }
   },
   {
+    "restId": "1499996332244692994",
+    "legacy": {
+      "name": "cedrus",
+      "screenName": "cedrus73886373",
+      "createdAt": "Sat Mar 05 06:32:55 +0000 2022",
+      "description": "How can we say goodbye \n🌈",
+      "entities": {
+        "description": {}
+      },
+      "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1499996332244692994/1651682042",
+      "profileImageUrlHttps": ""
+    }
+  },
+  {
     "restId": "896587996379488256",
     "legacy": {
       "name": "Celexa",
@@ -3119,7 +3133,7 @@
       "name": "🈚",
       "screenName": "fanzhitian",
       "createdAt": "Thu Feb 15 15:37:03 +0000 2018",
-      "description": "喜矮胖熊叔  1s🍆，喜🧦和内裤，聊天带照",
+      "description": "1s🍆喜矮胖熊叔  ，喜🧦和内裤，聊天带照",
       "entities": {
         "description": {}
       },
@@ -4615,7 +4629,7 @@
       "name": "380（睡觉版）",
       "screenName": "ismgto",
       "createdAt": "Thu Oct 06 17:44:56 +0000 2016",
-      "description": "就一个号哦，纯分享日常",
+      "description": "就一个号哦，纯分享日常，小蓝ismgto",
       "entities": {
         "description": {}
       },
@@ -5280,9 +5294,30 @@
       "name": "kaka",
       "screenName": "kaka_lac",
       "createdAt": "Wed Oct 18 18:29:53 +0000 2017",
-      "description": "",
+      "description": "情趣用品店：kaka carnal成人玩具店，会员群：https://t.co/cOe28r99l0，内衣店：他氏内衣集合店，会员群：https://t.co/1Y5bvGsvxL，防走丢：@kakalac_",
       "entities": {
-        "description": {},
+        "description": {
+          "urls": [
+            {
+              "display_url": "t.me/Kakacarnal",
+              "expanded_url": "https://t.me/Kakacarnal",
+              "indices": [
+                27,
+                50
+              ],
+              "url": "https://t.co/cOe28r99l0"
+            },
+            {
+              "display_url": "t.me/toxic_taobao",
+              "expanded_url": "https://t.me/toxic_taobao",
+              "indices": [
+                67,
+                90
+              ],
+              "url": "https://t.co/1Y5bvGsvxL"
+            }
+          ]
+        },
         "url": {
           "urls": [
             {
@@ -9145,11 +9180,11 @@
       "name": "蔸仔一条",
       "screenName": "simon5148",
       "createdAt": "Sat Mar 19 11:46:59 +0000 2022",
-      "description": "锁、野外、天体、m爱好者",
+      "description": "",
       "entities": {
         "description": {}
       },
-      "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1505148792093376516/1774418255",
+      "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1505148792093376516/1797326056",
       "profileImageUrlHttps": ""
     }
   },
@@ -9200,7 +9235,7 @@
       "name": "京东",
       "screenName": "SKXilanJ0220",
       "createdAt": "Tue May 13 07:23:49 +0000 2025",
-      "description": "看完你的 看你的",
+      "description": "隐藏身份是🧑‍🌾",
       "entities": {
         "description": {}
       },
