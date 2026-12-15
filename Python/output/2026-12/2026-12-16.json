@@ -154,5 +154,111 @@
     },
     "full_text": "预告🥺 https://t.co/Ni3N4392xB",
     "publish_time": "2026-12-16T00:35:14"
+  },
+  {
+    "tweet_id": "2132892539460153596",
+    "file_name": "HZmOdZHaUAAAx8C.jpg",
+    "user": {
+      "screen_name": "allen7460",
+      "name": "arthur"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZmOdZHaUAAAx8C.jpg",
+    "read_time": "2026-12-16T02:02:33",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51483,
+      "timestamp": "2026-12-16T02:02:35"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-16T02:02:33",
+      "download_attempts": 0
+    },
+    "full_text": "可以從背後嗎 https://t.co/S3Pk0szYHJ",
+    "publish_time": "2026-12-16T01:36:23"
+  },
+  {
+    "tweet_id": "2132896159484285004",
+    "file_name": "vU2N69-ICb7gkqaH.mp4",
+    "user": {
+      "screen_name": "mengtaotao1994",
+      "name": "练不大的小涛涛"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132894760130211840/vid/avc1/1280x720/vU2N69-ICb7gkqaH.mp4?tag=29",
+    "read_time": "2026-12-16T02:02:33",
+    "is_uploaded": false,
+    "upload_info": {
+      "success": false,
+      "error_type": "file_too_large",
+      "message": "videos大小超标 (191.27MB > 50.00MB)",
+      "timestamp": "2026-12-16T02:02:51",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
+    "download_info": {
+      "success": true,
+      "size_mb": 191.27,
+      "timestamp": "2026-12-16T02:02:51",
+      "download_attempts": 0
+    },
+    "full_text": "老片 https://t.co/v3DLRF1uzq",
+    "publish_time": "2026-12-16T01:50:46"
+  },
+  {
+    "tweet_id": "2132896183286927755",
+    "file_name": "HZmRp3-aUAAvnmr.jpg",
+    "user": {
+      "screen_name": "KIDDEN7777777",
+      "name": "kidden"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZmRp3-aUAAvnmr.jpg",
+    "read_time": "2026-12-16T02:02:33",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51484,
+      "timestamp": "2026-12-16T02:02:53"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.18,
+      "timestamp": "2026-12-16T02:02:51",
+      "download_attempts": 0
+    },
+    "full_text": "安吉好好玩 https://t.co/McS34HQC2s",
+    "publish_time": "2026-12-16T01:50:52"
+  },
+  {
+    "tweet_id": "2132896183286927755",
+    "file_name": "HZmRvI9bAAA_FZw.jpg",
+    "user": {
+      "screen_name": "KIDDEN7777777",
+      "name": "kidden"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZmRvI9bAAA_FZw.jpg",
+    "read_time": "2026-12-16T02:02:33",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51485,
+      "timestamp": "2026-12-16T02:02:53"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-16T02:02:51",
+      "download_attempts": 0
+    },
+    "full_text": "安吉好好玩 https://t.co/McS34HQC2s",
+    "publish_time": "2026-12-16T01:50:52"
   }
 ]
