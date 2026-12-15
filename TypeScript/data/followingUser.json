@@ -5350,7 +5350,20 @@
       "createdAt": "Tue Oct 04 02:46:02 +0000 2022",
       "description": "",
       "entities": {
-        "description": {}
+        "description": {},
+        "url": {
+          "urls": [
+            {
+              "display_url": "instagram.com/is.sh.ek",
+              "expanded_url": "http://instagram.com/is.sh.ek",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/wx3MuSt02X"
+            }
+          ]
+        }
       },
       "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1577127831758594048/1793731081",
       "profileImageUrlHttps": ""
