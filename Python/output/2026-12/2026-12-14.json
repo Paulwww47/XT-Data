@@ -3878,6 +3878,58 @@
     "publish_time": "2026-12-14T19:22:34"
   },
   {
+    "tweet_id": "2132436324200370648",
+    "file_name": "o5iLJ9E7KaKSvfDV.mp4",
+    "user": {
+      "screen_name": "lchng1800061",
+      "name": "李bt"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2132436263802400768/vid/avc1/720x1280/o5iLJ9E7KaKSvfDV.mp4?tag=29",
+    "read_time": "2026-12-15T16:03:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51389,
+      "timestamp": "2026-12-15T16:03:53"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.29,
+      "timestamp": "2026-12-15T16:03:50",
+      "download_attempts": 0
+    },
+    "full_text": "你想对我做什么 https://t.co/25u6t0K66S",
+    "publish_time": "2026-12-14T19:23:33"
+  },
+  {
+    "tweet_id": "2132439099265204531",
+    "file_name": "HZfyDQxb0AAq1zn.mp4",
+    "user": {
+      "screen_name": "lchng1800061",
+      "name": "李bt"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/tweet_video/HZfyDQxb0AAq1zn.mp4",
+    "read_time": "2026-12-15T16:03:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51390,
+      "timestamp": "2026-12-15T16:03:54"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.01,
+      "timestamp": "2026-12-15T16:03:53",
+      "download_attempts": 0
+    },
+    "full_text": "没有人觉得rush 一点用没有吗？别人使用的所谓爽感到底是什么感觉 ，还是只是所谓的0为了迎合1而表演出的爽感 https://t.co/dbrz3wLnMC",
+    "publish_time": "2026-12-14T19:34:34"
+  },
+  {
     "tweet_id": "2132440922692669900",
     "file_name": "HZfztmZaAAAidfi.jpg",
     "user": {
