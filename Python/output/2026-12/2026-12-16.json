@@ -1040,5 +1040,57 @@
     },
     "full_text": "有狗吗 https://t.co/1IqxqiamsP",
     "publish_time": "2026-12-16T08:18:27"
+  },
+  {
+    "tweet_id": "2133008750122614951",
+    "file_name": "HZn4JXpaEAAdzPr.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZn4JXpaEAAdzPr.jpg",
+    "read_time": "2026-12-16T10:02:18",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51518,
+      "timestamp": "2026-12-16T10:02:21"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.18,
+      "timestamp": "2026-12-16T10:02:19",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/Q6WRaP9INA",
+    "publish_time": "2026-12-16T09:18:10"
+  },
+  {
+    "tweet_id": "2133014761768100166",
+    "file_name": "HZn9k5vaMAAZp7Z.jpg",
+    "user": {
+      "screen_name": "KaelBaird41054",
+      "name": "小小智🌈"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZn9k5vaMAAZp7Z.jpg",
+    "read_time": "2026-12-16T10:02:18",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51519,
+      "timestamp": "2026-12-16T10:02:23"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-16T10:02:21",
+      "download_attempts": 0
+    },
+    "full_text": "早 https://t.co/yDa582YcTt",
+    "publish_time": "2026-12-16T09:42:03"
   }
 ]
