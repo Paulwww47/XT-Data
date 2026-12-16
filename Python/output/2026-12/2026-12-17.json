@@ -223,7 +223,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (155.80MB > 50.00MB)",
       "timestamp": "2026-12-17T02:02:49",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -416,5 +416,83 @@
     },
     "full_text": "突然发现2w了🤓 https://t.co/8hALfAwBvt",
     "publish_time": "2026-12-17T01:31:03"
+  },
+  {
+    "tweet_id": "2133263994886697108",
+    "file_name": "HZrgQuAa4AAjSds.jpg",
+    "user": {
+      "screen_name": "xiao57520",
+      "name": "翱哥备用机"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZrgQuAa4AAjSds.jpg",
+    "read_time": "2026-12-17T03:03:59",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51688,
+      "timestamp": "2026-12-17T03:04:07"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.15,
+      "timestamp": "2026-12-17T03:04:06",
+      "download_attempts": 0
+    },
+    "full_text": "4W粉发福利 https://t.co/CIWrRXifZo",
+    "publish_time": "2026-12-17T02:12:25"
+  },
+  {
+    "tweet_id": "2133268945579004282",
+    "file_name": "HZrkzAcaYAA5dKN.jpg",
+    "user": {
+      "screen_name": "Mcsswest",
+      "name": "出门不带脑"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZrkzAcaYAA5dKN.jpg",
+    "read_time": "2026-12-17T03:03:59",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51689,
+      "timestamp": "2026-12-17T03:04:08"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-17T03:04:07",
+      "download_attempts": 0
+    },
+    "full_text": "假账号，谨防被骗🙂 https://t.co/OX3KzmzmS2",
+    "publish_time": "2026-12-17T02:32:05"
+  },
+  {
+    "tweet_id": "2133269767784128620",
+    "file_name": "HZrlilFbIAAiUkt.jpg",
+    "user": {
+      "screen_name": "Mcsswest",
+      "name": "出门不带脑"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZrlilFbIAAiUkt.jpg",
+    "read_time": "2026-12-17T03:03:59",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51690,
+      "timestamp": "2026-12-17T03:04:09"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.17,
+      "timestamp": "2026-12-17T03:04:08",
+      "download_attempts": 0
+    },
+    "full_text": "乖～（按头） https://t.co/3BHSaVUuB0",
+    "publish_time": "2026-12-17T02:35:21"
   }
 ]
