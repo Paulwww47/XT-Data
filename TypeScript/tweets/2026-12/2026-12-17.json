@@ -249,5 +249,34 @@
     "tweetUrl": "https://x.com/biaoxuezhang123/status/2133278173840449860",
     "fullText": "https://t.co/7Y3AaU2u6S",
     "publishTime": "2026-12-17T03:08:45"
+  },
+  {
+    "user": {
+      "screenName": "silas61481444",
+      "name": "Aiden/s"
+    },
+    "images": [],
+    "videos": [
+      "https://video.twimg.com/tweet_video/HZr5e86bsAAEruD.mp4"
+    ],
+    "expandUrls": [],
+    "tweetUrl": "https://x.com/silas61481444/status/2133291704287744236",
+    "fullText": "实体真不好做. https://t.co/ii05SXfIon",
+    "publishTime": "2026-12-17T04:02:31"
+  },
+  {
+    "user": {
+      "screenName": "hu15310017",
+      "name": "何图图"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HZr_q9DaYAAILFa.jpg",
+      "https://pbs.twimg.com/media/HZr_q9CaYAAsV64.jpg"
+    ],
+    "videos": [],
+    "expandUrls": [],
+    "tweetUrl": "https://x.com/hu15310017/status/2133298520321052733",
+    "fullText": "北海会是一个浪漫的地方\n我期待美梦的到来 https://t.co/QBG30eIQCE",
+    "publishTime": "2026-12-17T04:29:36"
   }
 ]
