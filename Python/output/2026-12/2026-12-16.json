@@ -4489,7 +4489,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (62.77MB > 50.00MB)",
       "timestamp": "2026-12-16T23:02:40",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -4734,5 +4734,135 @@
     },
     "full_text": "#top https://t.co/B2zAQnsOQS",
     "publish_time": "2026-12-16T22:58:24"
+  },
+  {
+    "tweet_id": "2133215942176039040",
+    "file_name": "HZq0IpZaYAE6MLE.jpg",
+    "user": {
+      "screen_name": "kaka_lac",
+      "name": "kaka"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZq0IpZaYAE6MLE.jpg",
+    "read_time": "2026-12-17T00:02:27",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51661,
+      "timestamp": "2026-12-17T00:02:31"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-17T00:02:27",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/QPNIvjxBNv",
+    "publish_time": "2026-12-16T23:01:28"
+  },
+  {
+    "tweet_id": "2133215942176039040",
+    "file_name": "HZq0IpQbMAEK_bv.jpg",
+    "user": {
+      "screen_name": "kaka_lac",
+      "name": "kaka"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZq0IpQbMAEK_bv.jpg",
+    "read_time": "2026-12-17T00:02:27",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51662,
+      "timestamp": "2026-12-17T00:02:31"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-17T00:02:28",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/QPNIvjxBNv",
+    "publish_time": "2026-12-16T23:01:28"
+  },
+  {
+    "tweet_id": "2133215942176039040",
+    "file_name": "HZq0IpTasAA7f7p.jpg",
+    "user": {
+      "screen_name": "kaka_lac",
+      "name": "kaka"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZq0IpTasAA7f7p.jpg",
+    "read_time": "2026-12-17T00:02:27",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51663,
+      "timestamp": "2026-12-17T00:02:31"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-17T00:02:28",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/QPNIvjxBNv",
+    "publish_time": "2026-12-16T23:01:28"
+  },
+  {
+    "tweet_id": "2133225919783588206",
+    "file_name": "W0q_hH-yoYHLJ-bY.mp4",
+    "user": {
+      "screen_name": "JAX23632335",
+      "name": "xx"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2133225895846658048/vid/avc1/720x1280/W0q_hH-yoYHLJ-bY.mp4?tag=29",
+    "read_time": "2026-12-17T00:02:27",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51664,
+      "timestamp": "2026-12-17T00:02:33"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.62,
+      "timestamp": "2026-12-17T00:02:31",
+      "download_attempts": 0
+    },
+    "full_text": "給我最愛的 @SHOPjjmalibu https://t.co/H5M5d3Evoq",
+    "publish_time": "2026-12-16T23:41:07"
+  },
+  {
+    "tweet_id": "2133229363076501928",
+    "file_name": "HZrAfEobcAAaFyJ.jpg",
+    "user": {
+      "screen_name": "hairyman9988",
+      "name": "hairyman9527"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZrAfEobcAAaFyJ.jpg",
+    "read_time": "2026-12-17T00:02:27",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51665,
+      "timestamp": "2026-12-17T00:02:35"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-17T00:02:34",
+      "download_attempts": 0
+    },
+    "full_text": "已更新54部，都是优质，持续输出中。。。\n\nhttps://t.co/b4Bb3AAXRt https://t.co/8TsMx6WFuf",
+    "publish_time": "2026-12-16T23:54:48"
   }
 ]
