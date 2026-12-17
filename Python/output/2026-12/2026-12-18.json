@@ -35,19 +35,17 @@
     "media_type": "images",
     "url": "https://pbs.twimg.com/media/HZwO9v7bQAAvbhU.jpg",
     "read_time": "2026-12-18T01:02:13",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "urllib3 HTTPError ('Connection aborted.', TimeoutError('The write operation timed out'))",
-      "timestamp": "2026-12-18T01:02:36",
-      "notification_sent": false
+      "success": true,
+      "message_id": 51873,
+      "timestamp": "2026-12-18T02:02:10"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.13,
-      "timestamp": "2026-12-18T01:02:16",
+      "timestamp": "2026-12-18T02:02:06",
       "download_attempts": 0
     },
     "full_text": "https://t.co/U8JIOeEZ1t",
@@ -63,19 +61,17 @@
     "media_type": "videos",
     "url": "https://video.twimg.com/amplify_video/2133596777542774784/vid/avc1/718x1280/30K-bP9YD8Va4l-l.mp4?tag=29",
     "read_time": "2026-12-18T01:02:13",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "urllib3 HTTPError ('Connection aborted.', TimeoutError('The write operation timed out'))",
-      "timestamp": "2026-12-18T01:02:36",
-      "notification_sent": false
+      "success": true,
+      "message_id": 51874,
+      "timestamp": "2026-12-18T02:02:10"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.96,
-      "timestamp": "2026-12-18T01:02:16",
+      "timestamp": "2026-12-18T02:02:06",
       "download_attempts": 0
     },
     "full_text": "https://t.co/U8JIOeEZ1t",
@@ -132,5 +128,135 @@
     },
     "full_text": "努力恢復訓練中，接一月後的預定單，\n争取讓每個老板都不白來 https://t.co/pEOMMK0A5R",
     "publish_time": "2026-12-18T00:49:42"
+  },
+  {
+    "tweet_id": "2133614726802481649",
+    "file_name": "HZwfQ1kaYAAMzIf.jpg",
+    "user": {
+      "screen_name": "wangsan820",
+      "name": "王利华的键盘"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZwfQ1kaYAAMzIf.jpg",
+    "read_time": "2026-12-18T02:02:06",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51875,
+      "timestamp": "2026-12-18T02:02:12"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-18T02:02:10",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/S1Xr0ZAwNp",
+    "publish_time": "2026-12-18T01:26:06"
+  },
+  {
+    "tweet_id": "2133614726802481649",
+    "file_name": "HZwfQ0UaEAAO1mq.jpg",
+    "user": {
+      "screen_name": "wangsan820",
+      "name": "王利华的键盘"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZwfQ0UaEAAO1mq.jpg",
+    "read_time": "2026-12-18T02:02:06",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51876,
+      "timestamp": "2026-12-18T02:02:12"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-18T02:02:10",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/S1Xr0ZAwNp",
+    "publish_time": "2026-12-18T01:26:06"
+  },
+  {
+    "tweet_id": "2133617254961205433",
+    "file_name": "SzYxL7i3NOUuXoZh.mp4",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2133617198900166657/vid/avc1/720x1280/SzYxL7i3NOUuXoZh.mp4?tag=29",
+    "read_time": "2026-12-18T02:02:06",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51877,
+      "timestamp": "2026-12-18T02:02:15"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.93,
+      "timestamp": "2026-12-18T02:02:13",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/iiDhgyzPRg",
+    "publish_time": "2026-12-18T01:36:08"
+  },
+  {
+    "tweet_id": "2133621228804170084",
+    "file_name": "HZwlMN4aQAENCjK.jpg",
+    "user": {
+      "screen_name": "52778zhinan",
+      "name": "有求必硬"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZwlMN4aQAENCjK.jpg",
+    "read_time": "2026-12-18T02:02:06",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51878,
+      "timestamp": "2026-12-18T02:02:16"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-18T02:02:15",
+      "download_attempts": 0
+    },
+    "full_text": "现役兵哥哥周末在宿舍玩，身材好好，后面去厕所飙射\n\nhttps://t.co/VlQAjzLG5U完整影片欢迎订阅\n#制服\n#喷射\n#现役\n#内消 https://t.co/BRLQyWsZip",
+    "publish_time": "2026-12-18T01:51:56"
+  },
+  {
+    "tweet_id": "2133623140072952158",
+    "file_name": "HZwm7cVaMAAxqI6.jpg",
+    "user": {
+      "screen_name": "Happyali0809",
+      "name": "Black阿黎—12.27曼谷"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZwm7cVaMAAxqI6.jpg",
+    "read_time": "2026-12-18T02:02:06",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51879,
+      "timestamp": "2026-12-18T02:02:17"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.18,
+      "timestamp": "2026-12-18T02:02:16",
+      "download_attempts": 0
+    },
+    "full_text": "本周六晚上9点—12点，我在上海ASH做一日店长，欢迎来找我玩 https://t.co/uKO7mlNKhf",
+    "publish_time": "2026-12-18T01:59:32"
   }
 ]
