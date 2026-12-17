@@ -3305,7 +3305,7 @@
       "name": "茄野",
       "screenName": "FOXBLACKTOP",
       "createdAt": "Tue Apr 18 22:21:38 +0000 2023",
-      "description": "茄野出品必是精品-小号 @Qianganwell \n抖音：Charmander_well",
+      "description": "茄野出品必是精品-小号 @Qianganwell \n抖音：Charmander_well\nqq：3054815158（门槛购片）",
       "entities": {
         "description": {}
       },
@@ -4387,7 +4387,7 @@
       "name": "Horge🤖",
       "screenName": "HorgeL_",
       "createdAt": "Sat Dec 05 14:31:07 +0000 2020",
-      "description": "推止于推，没别的账号！！不卖东西，真假自辨！\n打招呼我要先确认建模😘🚪18888",
+      "description": "真假自辨！！！\n打招呼我要先确认建模😘🚪18888",
       "entities": {
         "description": {}
       },
@@ -6041,12 +6041,26 @@
     }
   },
   {
+    "restId": "1101096506764001280",
+    "legacy": {
+      "name": "惊崎队长",
+      "screenName": "Lazy_oct",
+      "createdAt": "Thu Feb 28 12:27:19 +0000 2019",
+      "description": "｜XP多 反差 ｜\n｜👔 🪢 🐶🧦💪｜",
+      "entities": {
+        "description": {}
+      },
+      "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1101096506764001280/1795971175",
+      "profileImageUrlHttps": ""
+    }
+  },
+  {
     "restId": "2031298256618270723",
     "legacy": {
       "name": "李bt",
       "screenName": "lchng1800061",
       "createdAt": "Tue Mar 10 09:17:10 +0000 2026",
-      "description": "不涉黄 但是可以看👀\n短发 寸头 \n分享健身日常打卡\n有宝子",
+      "description": "短发 寸头 \n分享健身日常打卡\n有宝子",
       "entities": {
         "description": {}
       },
@@ -7110,6 +7124,45 @@
     }
   },
   {
+    "restId": "1093711225706504192",
+    "legacy": {
+      "name": "K1ro",
+      "screenName": "MinaMinoKou",
+      "createdAt": "Fri Feb 08 03:20:51 +0000 2019",
+      "description": "主页内容真假自辨 未發過漏點照片 謹慎關注 會及時更新 目前173 74kg 1S 喜猴狒 顏控 多毛優先 NPNC 私信看的不及時請多見諒～  Click to view all my social accounts https://t.co/lZKtMZhvAH",
+      "entities": {
+        "description": {
+          "urls": [
+            {
+              "display_url": "linktr.ee/MinaminoKou",
+              "expanded_url": "https://linktr.ee/MinaminoKou",
+              "indices": [
+                110,
+                133
+              ],
+              "url": "https://t.co/lZKtMZhvAH"
+            }
+          ]
+        },
+        "url": {
+          "urls": [
+            {
+              "display_url": "linktr.ee/MinaminoKou",
+              "expanded_url": "https://linktr.ee/MinaminoKou",
+              "indices": [
+                0,
+                23
+              ],
+              "url": "https://t.co/lZKtMZhvAH"
+            }
+          ]
+        }
+      },
+      "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1093711225706504192/1625664999",
+      "profileImageUrlHttps": ""
+    }
+  },
+  {
     "restId": "1449410128206184451",
     "legacy": {
       "name": "阿田",
@@ -7620,6 +7673,20 @@
       "screenName": "NissanLiu98",
       "createdAt": "Wed May 27 04:48:29 +0000 2026",
       "description": "",
+      "entities": {
+        "description": {}
+      },
+      "profileBannerUrl": "",
+      "profileImageUrlHttps": ""
+    }
+  },
+  {
+    "restId": "1763560605196455936",
+    "legacy": {
+      "name": "牛牛警长",
+      "screenName": "niu01m",
+      "createdAt": "Fri Mar 01 13:43:24 +0000 2024",
+      "description": "健身💪小白 南京 175-68-1 私信带照",
       "entities": {
         "description": {}
       },
@@ -9246,7 +9313,7 @@
       "name": "Aiden/s",
       "screenName": "silas61481444",
       "createdAt": "Sun May 12 05:29:14 +0000 2019",
-      "description": "Northeaster based in Wuxi, IG：aiden_shanghai.🍠：Aiden",
+      "description": "Northeaster based in Wuxi, IG：aiden_shanghai.🍠：Aiden\n玩玩而已，不必认真，好好体验生活，拓宽人生阅历.",
       "entities": {
         "description": {}
       },
@@ -10103,7 +10170,7 @@
       "name": "Tyler",
       "screenName": "tylerleeeeee94",
       "createdAt": "Sat Nov 30 03:58:50 +0000 2019",
-      "description": "Brains and brawls \nMEng Imperial Aeronautics\nTracking gym progress and progress pics",
+      "description": "Brains and brawls \nMEng Imperial College Aeronautics\nTracking gym progress and progress pics",
       "entities": {
         "description": {},
         "url": {
@@ -10115,7 +10182,7 @@
                 0,
                 23
               ],
-              "url": "https://t.co/3QxIStZSgy"
+              "url": "https://t.co/hOv50Lj87J"
             }
           ]
         }
