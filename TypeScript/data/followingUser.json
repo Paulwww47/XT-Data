@@ -1758,7 +1758,7 @@
       "name": "Zuzi",
       "screenName": "CdZuzi",
       "createdAt": "Mon Dec 01 10:11:22 +0000 2025",
-      "description": "175/76/1-0.5\nDW 1004292 💆🏻‍♂️",
+      "description": "175/75/0.5\nDW 1004292 💆🏻‍♂️",
       "entities": {
         "description": {}
       },
@@ -1805,20 +1805,6 @@
         "description": {}
       },
       "profileBannerUrl": "",
-      "profileImageUrlHttps": ""
-    }
-  },
-  {
-    "restId": "1755407400927199232",
-    "legacy": {
-      "name": "起司伯格",
-      "screenName": "Cheesbaobao",
-      "createdAt": "Thu Feb 08 01:45:29 +0000 2024",
-      "description": "不想认识 不交朋友",
-      "entities": {
-        "description": {}
-      },
-      "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1755407400927199232/1781605519",
       "profileImageUrlHttps": ""
     }
   },
@@ -3726,6 +3712,20 @@
         }
       },
       "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1785482791293255680/1714529700",
+      "profileImageUrlHttps": ""
+    }
+  },
+  {
+    "restId": "1755407400927199232",
+    "legacy": {
+      "name": "起司伯格",
+      "screenName": "good_baobao",
+      "createdAt": "Thu Feb 08 01:45:29 +0000 2024",
+      "description": "不想认识 不交朋友",
+      "entities": {
+        "description": {}
+      },
+      "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1755407400927199232/1781605519",
       "profileImageUrlHttps": ""
     }
   },
@@ -6488,7 +6488,7 @@
       "name": "占",
       "screenName": "lizhnwi55452",
       "createdAt": "Wed Jan 01 18:53:39 +0000 2025",
-      "description": "28-175-70喜SM🦶袜",
+      "description": "28-175-70-0.5S",
       "entities": {
         "description": {}
       },
