@@ -321,19 +321,17 @@
     "media_type": "videos",
     "url": "https://video.twimg.com/amplify_video/2133638725477470208/vid/avc1/720x1280/_Rpy4HRfn9J9_ZxQ.mp4?tag=29",
     "read_time": "2026-12-18T04:02:14",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "urllib3 HTTPError ('Connection aborted.', TimeoutError('The write operation timed out'))",
-      "timestamp": "2026-12-18T04:02:35",
-      "notification_sent": false
+      "success": true,
+      "message_id": 51886,
+      "timestamp": "2026-12-18T05:02:17"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 1.05,
-      "timestamp": "2026-12-18T04:02:15",
+      "timestamp": "2026-12-18T05:02:14",
       "download_attempts": 0
     },
     "full_text": "谁不喜欢大奶子？ #醇野挽风 https://t.co/L2HCAMyOYo",
@@ -442,5 +440,57 @@
     },
     "full_text": "这内裤跟不穿有区别？🥲 https://t.co/zr5bPr5cIB",
     "publish_time": "2026-12-18T03:15:10"
+  },
+  {
+    "tweet_id": "2133660702447694067",
+    "file_name": "HZxJExebUAAPzDO.jpg",
+    "user": {
+      "screen_name": "zbgubobo165253",
+      "name": "自闭郭包包"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZxJExebUAAPzDO.jpg",
+    "read_time": "2026-12-18T05:02:14",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51887,
+      "timestamp": "2026-12-18T05:02:18"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-18T05:02:17",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/HI5f5aYMPs",
+    "publish_time": "2026-12-18T04:28:47"
+  },
+  {
+    "tweet_id": "2133661052357456158",
+    "file_name": "dhLtd89k1uIJKVVN.mp4",
+    "user": {
+      "screen_name": "zbgubobo165253",
+      "name": "自闭郭包包"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2133660805086478336/vid/avc1/720x1280/dhLtd89k1uIJKVVN.mp4?tag=14",
+    "read_time": "2026-12-18T05:02:14",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51888,
+      "timestamp": "2026-12-18T05:02:23"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 2.04,
+      "timestamp": "2026-12-18T05:02:18",
+      "download_attempts": 0
+    },
+    "full_text": "什么时间才能是喷出来的 https://t.co/tfSJUfb67t",
+    "publish_time": "2026-12-18T04:30:11"
   }
 ]
