@@ -310,5 +310,137 @@
     },
     "full_text": "感觉实际上没有多大😢 https://t.co/Gah9ZaTeWu",
     "publish_time": "2026-12-18T02:43:36"
+  },
+  {
+    "tweet_id": "2133638745639497735",
+    "file_name": "_Rpy4HRfn9J9_ZxQ.mp4",
+    "user": {
+      "screen_name": "Wanfeng549513",
+      "name": "如何挽风"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2133638725477470208/vid/avc1/720x1280/_Rpy4HRfn9J9_ZxQ.mp4?tag=29",
+    "read_time": "2026-12-18T04:02:14",
+    "is_uploaded": false,
+    "upload_info": {
+      "success": false,
+      "error_type": "api_error",
+      "message": "urllib3 HTTPError ('Connection aborted.', TimeoutError('The write operation timed out'))",
+      "timestamp": "2026-12-18T04:02:35",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.05,
+      "timestamp": "2026-12-18T04:02:15",
+      "download_attempts": 0
+    },
+    "full_text": "谁不喜欢大奶子？ #醇野挽风 https://t.co/L2HCAMyOYo",
+    "publish_time": "2026-12-18T03:01:32"
+  },
+  {
+    "tweet_id": "2133639986088136878",
+    "file_name": "HZw2QVaacAA-DJu.jpg",
+    "user": {
+      "screen_name": "zhenjun0571",
+      "name": "尼克劳斯"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZw2QVaacAA-DJu.jpg",
+    "read_time": "2026-12-18T04:02:14",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51882,
+      "timestamp": "2026-12-18T04:02:40"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.15,
+      "timestamp": "2026-12-18T04:02:35",
+      "download_attempts": 0
+    },
+    "full_text": "来吃🐔\n滴～～ https://t.co/3D3NQTYGZh",
+    "publish_time": "2026-12-18T03:06:28"
+  },
+  {
+    "tweet_id": "2133640836101611809",
+    "file_name": "HZw3BzkaMAAPCeA.jpg",
+    "user": {
+      "screen_name": "snkrss01",
+      "name": "snkrss"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZw3BzkaMAAPCeA.jpg",
+    "read_time": "2026-12-18T04:02:14",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51883,
+      "timestamp": "2026-12-18T04:02:47"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.2,
+      "timestamp": "2026-12-18T04:02:40",
+      "download_attempts": 0
+    },
+    "full_text": "失眠😢💔 https://t.co/1guQjPvGwZ",
+    "publish_time": "2026-12-18T03:09:51"
+  },
+  {
+    "tweet_id": "2133642174394933726",
+    "file_name": "HZw4PPtbEAAJTSk.jpg",
+    "user": {
+      "screen_name": "Mcsswest",
+      "name": "出门不带脑"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZw4PPtbEAAJTSk.jpg",
+    "read_time": "2026-12-18T04:02:14",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51884,
+      "timestamp": "2026-12-18T04:02:56"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-18T04:02:47",
+      "download_attempts": 0
+    },
+    "full_text": "这内裤跟不穿有区别？🥲 https://t.co/zr5bPr5cIB",
+    "publish_time": "2026-12-18T03:15:10"
+  },
+  {
+    "tweet_id": "2133642174394933726",
+    "file_name": "HZw4PPsaIAALftx.jpg",
+    "user": {
+      "screen_name": "Mcsswest",
+      "name": "出门不带脑"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZw4PPsaIAALftx.jpg",
+    "read_time": "2026-12-18T04:02:14",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51885,
+      "timestamp": "2026-12-18T04:02:56"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-18T04:02:47",
+      "download_attempts": 0
+    },
+    "full_text": "这内裤跟不穿有区别？🥲 https://t.co/zr5bPr5cIB",
+    "publish_time": "2026-12-18T03:15:10"
   }
 ]
