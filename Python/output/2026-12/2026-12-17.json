@@ -4231,7 +4231,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (112.62MB > 50.00MB)",
       "timestamp": "2026-12-17T22:02:46",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -4424,5 +4424,473 @@
     },
     "full_text": "可以用这个扇你脸嘛宝宝 https://t.co/VG5ioTGzgR",
     "publish_time": "2026-12-17T22:00:25"
+  },
+  {
+    "tweet_id": "2133563588753359116",
+    "file_name": "HZvwt_IaEAAoMJb.jpg",
+    "user": {
+      "screen_name": "kaka_lac",
+      "name": "kaka"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZvwt_IaEAAoMJb.jpg",
+    "read_time": "2026-12-17T23:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51840,
+      "timestamp": "2026-12-17T23:02:18"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-17T23:02:15",
+      "download_attempts": 0
+    },
+    "full_text": "侧面看好弯，想要上翘款的鸡 https://t.co/3zV2HyXgvt",
+    "publish_time": "2026-12-17T22:02:53"
+  },
+  {
+    "tweet_id": "2133563588753359116",
+    "file_name": "HZvwt_GaUAEz9Op.jpg",
+    "user": {
+      "screen_name": "kaka_lac",
+      "name": "kaka"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZvwt_GaUAEz9Op.jpg",
+    "read_time": "2026-12-17T23:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51841,
+      "timestamp": "2026-12-17T23:02:18"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-17T23:02:15",
+      "download_attempts": 0
+    },
+    "full_text": "侧面看好弯，想要上翘款的鸡 https://t.co/3zV2HyXgvt",
+    "publish_time": "2026-12-17T22:02:53"
+  },
+  {
+    "tweet_id": "2133563588753359116",
+    "file_name": "HZvwt_QaIAANpPE.jpg",
+    "user": {
+      "screen_name": "kaka_lac",
+      "name": "kaka"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZvwt_QaIAANpPE.jpg",
+    "read_time": "2026-12-17T23:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51842,
+      "timestamp": "2026-12-17T23:02:18"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.3,
+      "timestamp": "2026-12-17T23:02:15",
+      "download_attempts": 0
+    },
+    "full_text": "侧面看好弯，想要上翘款的鸡 https://t.co/3zV2HyXgvt",
+    "publish_time": "2026-12-17T22:02:53"
+  },
+  {
+    "tweet_id": "2133563588753359116",
+    "file_name": "HZvwt_MbkAIuyks.jpg",
+    "user": {
+      "screen_name": "kaka_lac",
+      "name": "kaka"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZvwt_MbkAIuyks.jpg",
+    "read_time": "2026-12-17T23:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51843,
+      "timestamp": "2026-12-17T23:02:18"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-17T23:02:15",
+      "download_attempts": 0
+    },
+    "full_text": "侧面看好弯，想要上翘款的鸡 https://t.co/3zV2HyXgvt",
+    "publish_time": "2026-12-17T22:02:53"
+  },
+  {
+    "tweet_id": "2133563588753359116",
+    "file_name": "HZvwt_Hb0AEuM9H.jpg",
+    "user": {
+      "screen_name": "kaka_lac",
+      "name": "kaka"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZvwt_Hb0AEuM9H.jpg",
+    "read_time": "2026-12-17T23:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51844,
+      "timestamp": "2026-12-17T23:02:18"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-17T23:02:15",
+      "download_attempts": 0
+    },
+    "full_text": "侧面看好弯，想要上翘款的鸡 https://t.co/3zV2HyXgvt",
+    "publish_time": "2026-12-17T22:02:53"
+  },
+  {
+    "tweet_id": "2133564661182382349",
+    "file_name": "HZvxvzva8AAx8ZB.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZvxvzva8AAx8ZB.jpg",
+    "read_time": "2026-12-17T23:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51845,
+      "timestamp": "2026-12-17T23:02:19"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-17T23:02:18",
+      "download_attempts": 0
+    },
+    "full_text": "juzconam https://t.co/34Bn11S5B7",
+    "publish_time": "2026-12-17T22:07:09"
+  },
+  {
+    "tweet_id": "2133564661182382349",
+    "file_name": "HZvxvzzacAACvdc.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZvxvzzacAACvdc.jpg",
+    "read_time": "2026-12-17T23:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51846,
+      "timestamp": "2026-12-17T23:02:19"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-17T23:02:18",
+      "download_attempts": 0
+    },
+    "full_text": "juzconam https://t.co/34Bn11S5B7",
+    "publish_time": "2026-12-17T22:07:09"
+  },
+  {
+    "tweet_id": "2133565228482965588",
+    "file_name": "0wn0lKiPQd2pbVN2.mp4",
+    "user": {
+      "screen_name": "hhouston850",
+      "name": "肉肉直男"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2133564842107875328/vid/avc1/720x1280/0wn0lKiPQd2pbVN2.mp4?tag=29",
+    "read_time": "2026-12-17T23:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51847,
+      "timestamp": "2026-12-17T23:02:25"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 22.08,
+      "timestamp": "2026-12-17T23:02:21",
+      "download_attempts": 0
+    },
+    "full_text": "#景德镇霸道人夫  骚m狂喜版 🤣\n\n感受反差霸道人夫的沉浸式粗口羞辱 🥰 \n\n表面斯斯文文，笑起来像大白\n\n鸡吧塞逼里后\n直接掐着脖子扇耳光打桩 🥵 https://t.co/UGLY0sM2A4",
+    "publish_time": "2026-12-17T22:09:24"
+  },
+  {
+    "tweet_id": "2133566538934583503",
+    "file_name": "oMnDL2pgxRMLd1ok.mp4",
+    "user": {
+      "screen_name": "muchuanze",
+      "name": "沐川泽"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2133566369551749120/vid/avc1/720x1280/oMnDL2pgxRMLd1ok.mp4?tag=29",
+    "read_time": "2026-12-17T23:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51848,
+      "timestamp": "2026-12-17T23:02:27"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 7.84,
+      "timestamp": "2026-12-17T23:02:25",
+      "download_attempts": 0
+    },
+    "full_text": "操个黑皮肌肉公0  没想到弟弟的外翻逼这么舒服  太好操了  操了一个小时还是操不够 https://t.co/AyVAx28xQ1",
+    "publish_time": "2026-12-17T22:14:37"
+  },
+  {
+    "tweet_id": "2133568465361617069",
+    "file_name": "d9yV2lI94ooqwrww.mp4",
+    "user": {
+      "screen_name": "Big_straight_H",
+      "name": "荒"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2133445779272740864/vid/avc1/854x480/d9yV2lI94ooqwrww.mp4?tag=29",
+    "read_time": "2026-12-17T23:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51849,
+      "timestamp": "2026-12-17T23:02:31"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 31.85,
+      "timestamp": "2026-12-17T23:02:27",
+      "download_attempts": 0
+    },
+    "full_text": "埼玉老師也有🤣🤣🤣🤣 https://t.co/YVFL2AxofV",
+    "publish_time": "2026-12-17T22:22:16"
+  },
+  {
+    "tweet_id": "2133568639521690060",
+    "file_name": "oSHupvL5uG8cxjpT.mp4",
+    "user": {
+      "screen_name": "rayon1369",
+      "name": "邹良军"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2129615299720982528/vid/avc1/720x1280/oSHupvL5uG8cxjpT.mp4?tag=29",
+    "read_time": "2026-12-17T23:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51850,
+      "timestamp": "2026-12-17T23:02:33"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 2.94,
+      "timestamp": "2026-12-17T23:02:31",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/woPtGXeEj6",
+    "publish_time": "2026-12-17T22:22:58"
+  },
+  {
+    "tweet_id": "2133569399126987181",
+    "file_name": "y7mRAp1YIEiI0b7-.mp4",
+    "user": {
+      "screen_name": "liuweikeee",
+      "name": "维克"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2133569335478415362/vid/avc1/1080x1920/y7mRAp1YIEiI0b7-.mp4?tag=29",
+    "read_time": "2026-12-17T23:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51851,
+      "timestamp": "2026-12-17T23:02:37"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 9.76,
+      "timestamp": "2026-12-17T23:02:33",
+      "download_attempts": 0
+    },
+    "full_text": "白天假正经👔晚上真反差🥵 https://t.co/Ma2MchmLba",
+    "publish_time": "2026-12-17T22:25:59"
+  },
+  {
+    "tweet_id": "2133570500093947996",
+    "file_name": "HZv3CnqbsAEKMLn.jpg",
+    "user": {
+      "screen_name": "Ykmkzq8",
+      "name": "ykm"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZv3CnqbsAEKMLn.jpg",
+    "read_time": "2026-12-17T23:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51852,
+      "timestamp": "2026-12-17T23:02:38"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-17T23:02:37",
+      "download_attempts": 0
+    },
+    "full_text": "这次是清晰版 https://t.co/kskHzR0JlA",
+    "publish_time": "2026-12-17T22:30:21"
+  },
+  {
+    "tweet_id": "2133570500093947996",
+    "file_name": "HZv3CneboAAkDgU.jpg",
+    "user": {
+      "screen_name": "Ykmkzq8",
+      "name": "ykm"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZv3CneboAAkDgU.jpg",
+    "read_time": "2026-12-17T23:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51853,
+      "timestamp": "2026-12-17T23:02:38"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-17T23:02:37",
+      "download_attempts": 0
+    },
+    "full_text": "这次是清晰版 https://t.co/kskHzR0JlA",
+    "publish_time": "2026-12-17T22:30:21"
+  },
+  {
+    "tweet_id": "2133570500093947996",
+    "file_name": "HZv3CnrbIAAV9j_.jpg",
+    "user": {
+      "screen_name": "Ykmkzq8",
+      "name": "ykm"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZv3CnrbIAAV9j_.jpg",
+    "read_time": "2026-12-17T23:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51854,
+      "timestamp": "2026-12-17T23:02:38"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-17T23:02:37",
+      "download_attempts": 0
+    },
+    "full_text": "这次是清晰版 https://t.co/kskHzR0JlA",
+    "publish_time": "2026-12-17T22:30:21"
+  },
+  {
+    "tweet_id": "2133570673364836612",
+    "file_name": "HZv3NScbYAATcMy.jpg",
+    "user": {
+      "screen_name": "tg1ctg",
+      "name": "一"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZv3NScbYAATcMy.jpg",
+    "read_time": "2026-12-17T23:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51855,
+      "timestamp": "2026-12-17T23:02:39"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-17T23:02:38",
+      "download_attempts": 0
+    },
+    "full_text": "Summer Garden of Whispering Leaves https://t.co/uJ9AZJf9dn",
+    "publish_time": "2026-12-17T22:31:03"
+  },
+  {
+    "tweet_id": "2133575993650712837",
+    "file_name": "HZv7vaYaUAAQC2h.jpg",
+    "user": {
+      "screen_name": "lchng1800061",
+      "name": "李bt"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZv7vaYaUAAQC2h.jpg",
+    "read_time": "2026-12-17T23:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51856,
+      "timestamp": "2026-12-17T23:02:40"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.17,
+      "timestamp": "2026-12-17T23:02:39",
+      "download_attempts": 0
+    },
+    "full_text": "怀念22年的自己 https://t.co/p7eeBZWxby",
+    "publish_time": "2026-12-17T22:52:11"
+  },
+  {
+    "tweet_id": "2133576255945765344",
+    "file_name": "HZv8S73aAAAgiIb.jpg",
+    "user": {
+      "screen_name": "jaecitoooo",
+      "name": "jae"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZv8S73aAAAgiIb.jpg",
+    "read_time": "2026-12-17T23:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51857,
+      "timestamp": "2026-12-17T23:02:41"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-17T23:02:40",
+      "download_attempts": 0
+    },
+    "full_text": "🤪 https://t.co/pHneMIzzzF",
+    "publish_time": "2026-12-17T22:53:14"
   }
 ]
