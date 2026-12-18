@@ -3475,7 +3475,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (138.30MB > 50.00MB)",
       "timestamp": "2026-12-18T19:02:25",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -3720,5 +3720,137 @@
     },
     "full_text": "https://t.co/FAbm5VimHu",
     "publish_time": "2026-12-18T18:56:31"
+  },
+  {
+    "tweet_id": "2133880772201443616",
+    "file_name": "HZ0RP7PbYAAOhpr.jpg",
+    "user": {
+      "screen_name": "Sebastian_lezai",
+      "name": "Sebastian.Lezai"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ0RP7PbYAAOhpr.jpg",
+    "read_time": "2026-12-18T20:02:32",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52014,
+      "timestamp": "2026-12-18T20:02:34"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.21,
+      "timestamp": "2026-12-18T20:02:32",
+      "download_attempts": 0
+    },
+    "full_text": "🫤🫤🫤 https://t.co/1ssU5qMBFH",
+    "publish_time": "2026-12-18T19:03:16"
+  },
+  {
+    "tweet_id": "2133883182806372363",
+    "file_name": "Wzvx_aqRSX3DjZcv.mp4",
+    "user": {
+      "screen_name": "chenbin3625",
+      "name": "冰太重（Shanghai）"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2133882979705622529/vid/avc1/1080x1920/Wzvx_aqRSX3DjZcv.mp4?tag=29",
+    "read_time": "2026-12-18T20:02:32",
+    "is_uploaded": false,
+    "upload_info": {
+      "success": false,
+      "error_type": "file_too_large",
+      "message": "videos大小超标 (71.99MB > 50.00MB)",
+      "timestamp": "2026-12-18T20:02:36",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
+    "download_info": {
+      "success": true,
+      "size_mb": 71.99,
+      "timestamp": "2026-12-18T20:02:36",
+      "download_attempts": 0
+    },
+    "full_text": "黑皮大战黑皮-03 https://t.co/22ReD1bCYG",
+    "publish_time": "2026-12-18T19:12:51"
+  },
+  {
+    "tweet_id": "2133886975656829241",
+    "file_name": "4vL4B6jUJj4G_obo.mp4",
+    "user": {
+      "screen_name": "peanuts9527",
+      "name": "花生没有米"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2133885568807485440/vid/avc1/720x1280/4vL4B6jUJj4G_obo.mp4?tag=29",
+    "read_time": "2026-12-18T20:02:32",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52015,
+      "timestamp": "2026-12-18T20:02:39"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 11.24,
+      "timestamp": "2026-12-18T20:02:36",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/ooo035vdNZ",
+    "publish_time": "2026-12-18T19:27:55"
+  },
+  {
+    "tweet_id": "2133888623099707810",
+    "file_name": "avu-wNX_KKj6-RzH.mp4",
+    "user": {
+      "screen_name": "cdlrte",
+      "name": "沈阳空少"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2133888059200712705/vid/avc1/720x762/avu-wNX_KKj6-RzH.mp4?tag=14",
+    "read_time": "2026-12-18T20:02:32",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52016,
+      "timestamp": "2026-12-18T20:02:43"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 9.0,
+      "timestamp": "2026-12-18T20:02:40",
+      "download_attempts": 0
+    },
+    "full_text": "直男消防队长，浴火难消，只能在浴室找女记者发泄，出出火气。 https://t.co/aUy7BSc4AU",
+    "publish_time": "2026-12-18T19:34:28"
+  },
+  {
+    "tweet_id": "2133890417678807543",
+    "file_name": "CoLYY7n-4LuhKXdO.mp4",
+    "user": {
+      "screen_name": "LiugangLogan",
+      "name": "刘刚Logan"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2133890387781746689/vid/avc1/1920x1080/CoLYY7n-4LuhKXdO.mp4?tag=29",
+    "read_time": "2026-12-18T20:02:32",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52017,
+      "timestamp": "2026-12-18T20:02:45"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 4.37,
+      "timestamp": "2026-12-18T20:02:43",
+      "download_attempts": 0
+    },
+    "full_text": "一想到某个人，就会秒硬。\n\n想抱住，想激吻，想爱抚，想狠狠插入🥰 https://t.co/rybAUD2IKq",
+    "publish_time": "2026-12-18T19:41:35"
   }
 ]
