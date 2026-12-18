@@ -3982,6 +3982,58 @@
     "publish_time": "2026-12-17T19:58:57"
   },
   {
+    "tweet_id": "2133534330777415795",
+    "file_name": "HZvWKDcXMAAKChi.jpg",
+    "user": {
+      "screen_name": "Mr_lurespace",
+      "name": "Jason Falon"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZvWKDcXMAAKChi.jpg",
+    "read_time": "2026-12-18T14:03:32",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51940,
+      "timestamp": "2026-12-18T14:03:35"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-18T14:03:33",
+      "download_attempts": 0
+    },
+    "full_text": "倒时差 https://t.co/SVyyPJ6kHW",
+    "publish_time": "2026-12-17T20:06:38"
+  },
+  {
+    "tweet_id": "2133534330777415795",
+    "file_name": "HZvWKf2WIAAJ-Rl.jpg",
+    "user": {
+      "screen_name": "Mr_lurespace",
+      "name": "Jason Falon"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZvWKf2WIAAJ-Rl.jpg",
+    "read_time": "2026-12-18T14:03:32",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51941,
+      "timestamp": "2026-12-18T14:03:35"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2026-12-18T14:03:33",
+      "download_attempts": 0
+    },
+    "full_text": "倒时差 https://t.co/SVyyPJ6kHW",
+    "publish_time": "2026-12-17T20:06:38"
+  },
+  {
     "tweet_id": "2133537802122035334",
     "file_name": "BkCIdPWFLgA6o5uW.mp4",
     "user": {
@@ -4424,6 +4476,32 @@
     },
     "full_text": "https://t.co/x6w5SPoD23",
     "publish_time": "2026-12-17T21:16:30"
+  },
+  {
+    "tweet_id": "2133557742543732806",
+    "file_name": "HZvrdK2bkAEDM4Y.jpg",
+    "user": {
+      "screen_name": "mulinsen1234567",
+      "name": "木木DD"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZvrdK2bkAEDM4Y.jpg",
+    "read_time": "2026-12-18T14:03:32",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 51942,
+      "timestamp": "2026-12-18T14:03:37"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2026-12-18T14:03:35",
+      "download_attempts": 0
+    },
+    "full_text": "健身打卡ing https://t.co/1loCZyVT0D",
+    "publish_time": "2026-12-17T21:39:40"
   },
   {
     "tweet_id": "2133558079904170124",
