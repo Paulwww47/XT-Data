@@ -4166,6 +4166,32 @@
     "publish_time": "2026-12-18T19:41:35"
   },
   {
+    "tweet_id": "2133893381373960411",
+    "file_name": "q1WKHM6CTieIIH6-.mp4",
+    "user": {
+      "screen_name": "behappymorezy",
+      "name": "Zeyu"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2133893347748270080/vid/avc1/1280x720/q1WKHM6CTieIIH6-.mp4?tag=29",
+    "read_time": "2026-12-19T19:03:46",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52211,
+      "timestamp": "2026-12-19T19:03:49"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.71,
+      "timestamp": "2026-12-19T19:03:46",
+      "download_attempts": 0
+    },
+    "full_text": "操 https://t.co/rfAIbYZrsZ",
+    "publish_time": "2026-12-18T19:53:22"
+  },
+  {
     "tweet_id": "2133896873618616695",
     "file_name": "mqlsB9XqWFo-aiu5.mp4",
     "user": {
