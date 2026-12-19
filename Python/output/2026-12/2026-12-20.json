@@ -440,5 +440,57 @@
     },
     "full_text": "追追這個狀態蠻可愛ㄉ https://t.co/A9oD2gw79u",
     "publish_time": "2026-12-20T02:01:05"
+  },
+  {
+    "tweet_id": "2134353505619943593",
+    "file_name": "HZ6_MMFXQAAN3z5.jpg",
+    "user": {
+      "screen_name": "haoyun9988",
+      "name": "三亚天蝎"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ6_MMFXQAAN3z5.jpg",
+    "read_time": "2026-12-20T03:02:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52318,
+      "timestamp": "2026-12-20T03:02:26"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-20T03:02:24",
+      "download_attempts": 0
+    },
+    "full_text": "三亚 https://t.co/DaGgfVLFdY",
+    "publish_time": "2026-12-20T02:21:44"
+  },
+  {
+    "tweet_id": "2134358375907672131",
+    "file_name": "Vu7OjHxWl-PHzYEm.mp4",
+    "user": {
+      "screen_name": "BritaBecker",
+      "name": "女记者77（采访直男版)"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2134358317711634432/vid/avc1/720x748/Vu7OjHxWl-PHzYEm.mp4?tag=29",
+    "read_time": "2026-12-20T03:02:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52319,
+      "timestamp": "2026-12-20T03:02:30"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 4.44,
+      "timestamp": "2026-12-20T03:02:27",
+      "download_attempts": 0
+    },
+    "full_text": "目前一群300部原创已经完成啦，入群价格给到大家优惠福利188 有300部77原创视频，欢迎大家进预览群观看\n现在开始更新二群，两个群一起进价格更划算 https://t.co/01BcUuTTGc",
+    "publish_time": "2026-12-20T02:41:05"
   }
 ]
