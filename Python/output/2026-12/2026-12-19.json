@@ -676,5 +676,139 @@
     },
     "full_text": "森への讃歌 https://t.co/gYJrfglKJX",
     "publish_time": "2026-12-19T07:01:26"
+  },
+  {
+    "tweet_id": "2134079804395892820",
+    "file_name": "HZ3GRFtbQAAdYFg.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ3GRFtbQAAdYFg.jpg",
+    "read_time": "2026-12-19T09:02:28",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52114,
+      "timestamp": "2026-12-19T09:02:37"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.18,
+      "timestamp": "2026-12-19T09:02:29",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/1ju6srhnqe",
+    "publish_time": "2026-12-19T08:14:09"
+  },
+  {
+    "tweet_id": "2134086879897337959",
+    "file_name": "HZ3MsTta0AAHKD-.jpg",
+    "user": {
+      "screen_name": "Finnrixzg",
+      "name": "Finn仔"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ3MsTta0AAHKD-.jpg",
+    "read_time": "2026-12-19T09:02:28",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52115,
+      "timestamp": "2026-12-19T09:02:51"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-19T09:02:37",
+      "download_attempts": 0
+    },
+    "full_text": "还可以再肥一点 https://t.co/8yJlaxh5i3",
+    "publish_time": "2026-12-19T08:42:16"
+  },
+  {
+    "tweet_id": "2134086879897337959",
+    "file_name": "HZ3MsTvaEAAU5B8.jpg",
+    "user": {
+      "screen_name": "Finnrixzg",
+      "name": "Finn仔"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ3MsTvaEAAU5B8.jpg",
+    "read_time": "2026-12-19T09:02:28",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52116,
+      "timestamp": "2026-12-19T09:02:51"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.19,
+      "timestamp": "2026-12-19T09:02:37",
+      "download_attempts": 0
+    },
+    "full_text": "还可以再肥一点 https://t.co/8yJlaxh5i3",
+    "publish_time": "2026-12-19T08:42:16"
+  },
+  {
+    "tweet_id": "2134086999959318739",
+    "file_name": "dS7Hu0zxpRec7emK.mp4",
+    "user": {
+      "screen_name": "zh60016245",
+      "name": "有包皮把半面遮"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2134086973161951232/vid/avc1/1280x720/dS7Hu0zxpRec7emK.mp4?tag=29",
+    "read_time": "2026-12-19T09:02:28",
+    "is_uploaded": false,
+    "upload_info": {
+      "success": false,
+      "error_type": "api_error",
+      "message": "urllib3 HTTPError ('Connection aborted.', TimeoutError('The write operation timed out'))",
+      "timestamp": "2026-12-19T09:03:12",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.71,
+      "timestamp": "2026-12-19T09:02:52",
+      "download_attempts": 0
+    },
+    "full_text": "粉丝福利 https://t.co/IbDhp5Clz7",
+    "publish_time": "2026-12-19T08:42:44"
+  },
+  {
+    "tweet_id": "2134089479673741547",
+    "file_name": "w2Ku-a0kxMktWWu4.mp4",
+    "user": {
+      "screen_name": "nlgzwmz0",
+      "name": "Vanda"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2134089455376146432/vid/avc1/720x1280/w2Ku-a0kxMktWWu4.mp4?tag=29",
+    "read_time": "2026-12-19T09:02:28",
+    "is_uploaded": false,
+    "upload_info": {
+      "success": false,
+      "error_type": "api_error",
+      "message": "urllib3 HTTPError ('Connection aborted.', TimeoutError('The write operation timed out'))",
+      "timestamp": "2026-12-19T09:03:32",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.58,
+      "timestamp": "2026-12-19T09:03:12",
+      "download_attempts": 0
+    },
+    "full_text": "想玩了 https://t.co/T6emFWqXWv",
+    "publish_time": "2026-12-19T08:52:36"
   }
 ]
