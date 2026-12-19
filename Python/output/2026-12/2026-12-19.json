@@ -1811,7 +1811,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (154.46MB > 50.00MB)",
       "timestamp": "2026-12-19T12:04:01",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -2030,5 +2030,83 @@
     },
     "full_text": "蒸氣裡，兩個人都安靜下來。\n冬天的水，泡的是時間。\n\n#溫泉 #泡湯 #陽明山 #hotspring #slowdown https://t.co/ArH2BSuuFG",
     "publish_time": "2026-12-19T12:00:19"
+  },
+  {
+    "tweet_id": "2134140815320776941",
+    "file_name": "HZ39vu3a0AAPFh_.jpg",
+    "user": {
+      "screen_name": "Domenico8820",
+      "name": "domenico"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ39vu3a0AAPFh_.jpg",
+    "read_time": "2026-12-19T13:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52165,
+      "timestamp": "2026-12-19T13:02:19"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.18,
+      "timestamp": "2026-12-19T13:02:17",
+      "download_attempts": 0
+    },
+    "full_text": "回北京登🥚岛 https://t.co/0YiDN4OBoG",
+    "publish_time": "2026-12-19T12:16:35"
+  },
+  {
+    "tweet_id": "2134145150192693709",
+    "file_name": "7GcNrxn6M51vealH.mp4",
+    "user": {
+      "screen_name": "liuweikeee",
+      "name": "维克"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2134145120354349056/vid/avc1/1080x1920/7GcNrxn6M51vealH.mp4?tag=29",
+    "read_time": "2026-12-19T13:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52166,
+      "timestamp": "2026-12-19T13:02:22"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.81,
+      "timestamp": "2026-12-19T13:02:19",
+      "download_attempts": 0
+    },
+    "full_text": "我当然知道你们想看什么，库存很多，兴致高的时候就发一个，比如现在。 https://t.co/uNaTGINmQW",
+    "publish_time": "2026-12-19T12:33:48"
+  },
+  {
+    "tweet_id": "2134147638941683908",
+    "file_name": "HZ4D9XtbMAAulB0.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ4D9XtbMAAulB0.jpg",
+    "read_time": "2026-12-19T13:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52167,
+      "timestamp": "2026-12-19T13:02:23"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-19T13:02:22",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/jdOXScv2D3",
+    "publish_time": "2026-12-19T12:43:42"
   }
 ]
