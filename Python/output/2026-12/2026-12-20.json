@@ -1965,7 +1965,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (92.30MB > 50.00MB)",
       "timestamp": "2026-12-20T13:02:15",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -2132,5 +2132,83 @@
     },
     "full_text": "两天不见吃成猪 https://t.co/LlO1PdAKYN",
     "publish_time": "2026-12-20T12:44:51"
+  },
+  {
+    "tweet_id": "2134523179146355020",
+    "file_name": "w9EI8bvAYgdLURVi.mp4",
+    "user": {
+      "screen_name": "bulibuli0077",
+      "name": "不哩不哩"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2134523089681825792/vid/avc1/720x1280/w9EI8bvAYgdLURVi.mp4?tag=29",
+    "read_time": "2026-12-20T14:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52382,
+      "timestamp": "2026-12-20T14:02:10"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 4.98,
+      "timestamp": "2026-12-20T14:02:05",
+      "download_attempts": 0
+    },
+    "full_text": "把玩一下~x. https://t.co/8MEkhyGWKy",
+    "publish_time": "2026-12-20T13:35:58"
+  },
+  {
+    "tweet_id": "2134523179146355020",
+    "file_name": "lDqE3VZglJ1K4IkP.mp4",
+    "user": {
+      "screen_name": "bulibuli0077",
+      "name": "不哩不哩"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2134523089690173440/vid/avc1/720x1280/lDqE3VZglJ1K4IkP.mp4?tag=29",
+    "read_time": "2026-12-20T14:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52383,
+      "timestamp": "2026-12-20T14:02:10"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 9.19,
+      "timestamp": "2026-12-20T14:02:05",
+      "download_attempts": 0
+    },
+    "full_text": "把玩一下~x. https://t.co/8MEkhyGWKy",
+    "publish_time": "2026-12-20T13:35:58"
+  },
+  {
+    "tweet_id": "2134524163058774314",
+    "file_name": "V1y4mUjMgcPydtJp.mp4",
+    "user": {
+      "screen_name": "Divo1765100",
+      "name": "Divo"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2134524133795098624/vid/avc1/720x1280/V1y4mUjMgcPydtJp.mp4?tag=29",
+    "read_time": "2026-12-20T14:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52384,
+      "timestamp": "2026-12-20T14:02:11"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.54,
+      "timestamp": "2026-12-20T14:02:10",
+      "download_attempts": 0
+    },
+    "full_text": "down https://t.co/XVOe7XdGGg",
+    "publish_time": "2026-12-20T13:39:52"
   }
 ]
