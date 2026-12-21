@@ -4587,19 +4587,17 @@
     "media_type": "images",
     "url": "https://pbs.twimg.com/media/HZ-zIXfaEAA678Q.jpg",
     "read_time": "2026-12-20T21:02:11",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "[Errno 2] No such file or directory: '../downloads/HZ-zIXfaEAA678Q.jpg'",
-      "timestamp": "2026-12-20T22:02:11",
-      "notification_sent": false
+      "success": true,
+      "message_id": 52492,
+      "timestamp": "2026-12-21T09:18:44"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.14,
-      "timestamp": "2026-12-20T21:02:12",
+      "timestamp": "2026-12-21T09:18:42",
       "download_attempts": 0
     },
     "full_text": "失败画面结算 https://t.co/0mAH4iyoj9",
@@ -4927,19 +4925,17 @@
     "media_type": "images",
     "url": "https://pbs.twimg.com/media/HZ-_fQAbwAA8LOe.jpg",
     "read_time": "2026-12-20T22:02:11",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "urllib3 HTTPError ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-      "timestamp": "2026-12-20T22:02:12",
-      "notification_sent": false
+      "success": true,
+      "message_id": 52493,
+      "timestamp": "2026-12-21T09:18:45"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.06,
-      "timestamp": "2026-12-20T22:02:12",
+      "timestamp": "2026-12-21T09:18:44",
       "download_attempts": 0
     },
     "full_text": "🥵💦 https://t.co/2nz4C4pHQh",
@@ -5039,7 +5035,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (109.54MB > 50.00MB)",
       "timestamp": "2026-12-20T22:02:20",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -5076,5 +5072,525 @@
     },
     "full_text": "Every inch of me has been measured.\nNow it's time for quality control 🤓\n@Xiaole0522 \n\nAfter all, numbers alone can't guarantee a perfect fit. 😍\n\n《One Size Doesn't Fit All》\n\n🎬 No.118 𝐅𝐔𝐋𝐋 𝐕𝗲𝗿.｜27 min\n▶️ https://t.co/bBxaQmATxN https://t.co/FF7XE4CfB5",
     "publish_time": "2026-12-20T21:58:52"
+  },
+  {
+    "tweet_id": "2134651517986893966",
+    "file_name": "HZ_OOziacAA68ky.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ_OOziacAA68ky.jpg",
+    "read_time": "2026-12-21T09:18:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52494,
+      "timestamp": "2026-12-21T09:18:46"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-21T09:18:45",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/HrhN2xWahs",
+    "publish_time": "2026-12-20T22:05:56"
+  },
+  {
+    "tweet_id": "2134651633799954584",
+    "file_name": "HZ_OV-cbkAAQsIA.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ_OV-cbkAAQsIA.jpg",
+    "read_time": "2026-12-21T09:18:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52495,
+      "timestamp": "2026-12-21T09:18:48"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-21T09:18:46",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/Av7Crg0GdB",
+    "publish_time": "2026-12-20T22:06:24"
+  },
+  {
+    "tweet_id": "2134651633799954584",
+    "file_name": "HZ_OV-hagAA2V05.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ_OV-hagAA2V05.jpg",
+    "read_time": "2026-12-21T09:18:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52496,
+      "timestamp": "2026-12-21T09:18:48"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-21T09:18:47",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/Av7Crg0GdB",
+    "publish_time": "2026-12-20T22:06:24"
+  },
+  {
+    "tweet_id": "2134655171317907811",
+    "file_name": "HZ_RjchakAIQs0r.jpg",
+    "user": {
+      "screen_name": "wngyngh44820470",
+      "name": "SJerry"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ_RjchakAIQs0r.jpg",
+    "read_time": "2026-12-21T09:18:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52497,
+      "timestamp": "2026-12-21T09:18:49"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-21T09:18:48",
+      "download_attempts": 0
+    },
+    "full_text": "从来没有试过晨勃的时候打炮\n感觉射了会困一天🥲 https://t.co/Va6FW9kIwQ",
+    "publish_time": "2026-12-20T22:20:27"
+  },
+  {
+    "tweet_id": "2134655226875724189",
+    "file_name": "EpsAht38ud4uF6ZF.mp4",
+    "user": {
+      "screen_name": "kaka_lac",
+      "name": "kaka"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2134654965272752128/vid/avc1/1080x1920/EpsAht38ud4uF6ZF.mp4?tag=29",
+    "read_time": "2026-12-21T09:18:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52498,
+      "timestamp": "2026-12-21T09:18:53"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 21.53,
+      "timestamp": "2026-12-21T09:18:50",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/nrQvy0Ba0U",
+    "publish_time": "2026-12-20T22:20:40"
+  },
+  {
+    "tweet_id": "2134658870119375307",
+    "file_name": "HZ_UzjvaUAAp5pK.jpg",
+    "user": {
+      "screen_name": "hairyman9988",
+      "name": "hairyman9527"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ_UzjvaUAAp5pK.jpg",
+    "read_time": "2026-12-21T09:18:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52499,
+      "timestamp": "2026-12-21T09:18:54"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2026-12-21T09:18:53",
+      "download_attempts": 0
+    },
+    "full_text": "update 135 videos...\nhttps://t.co/b4Bb3AAXRt https://t.co/UtR2ii9cJ3",
+    "publish_time": "2026-12-20T22:35:09"
+  },
+  {
+    "tweet_id": "2134660598449533042",
+    "file_name": "0V4n4T_No55ZzQFq.mp4",
+    "user": {
+      "screen_name": "KKolbcu",
+      "name": "KK -西安"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2134660457445380096/vid/avc1/720x1280/0V4n4T_No55ZzQFq.mp4?tag=29",
+    "read_time": "2026-12-21T09:18:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52500,
+      "timestamp": "2026-12-21T09:18:55"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 10.6,
+      "timestamp": "2026-12-21T09:18:54",
+      "download_attempts": 0
+    },
+    "full_text": "上床就开始🐑 https://t.co/rK4Ff1nS4C",
+    "publish_time": "2026-12-20T22:42:01"
+  },
+  {
+    "tweet_id": "2134660769660948604",
+    "file_name": "HZ_WpBCaoAARM8F.jpg",
+    "user": {
+      "screen_name": "Finnrixzg",
+      "name": "Finn仔"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ_WpBCaoAARM8F.jpg",
+    "read_time": "2026-12-21T09:18:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52501,
+      "timestamp": "2026-12-21T09:18:57"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-21T09:18:56",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/2sUaSlyaNm",
+    "publish_time": "2026-12-20T22:42:42"
+  },
+  {
+    "tweet_id": "2134660769660948604",
+    "file_name": "HZ_WpA8bkAATQBx.jpg",
+    "user": {
+      "screen_name": "Finnrixzg",
+      "name": "Finn仔"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ_WpA8bkAATQBx.jpg",
+    "read_time": "2026-12-21T09:18:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52502,
+      "timestamp": "2026-12-21T09:18:57"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-21T09:18:56",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/2sUaSlyaNm",
+    "publish_time": "2026-12-20T22:42:42"
+  },
+  {
+    "tweet_id": "2134660769660948604",
+    "file_name": "HZ_WpA6b0AEgYRw.jpg",
+    "user": {
+      "screen_name": "Finnrixzg",
+      "name": "Finn仔"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ_WpA6b0AEgYRw.jpg",
+    "read_time": "2026-12-21T09:18:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52503,
+      "timestamp": "2026-12-21T09:18:57"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-21T09:18:56",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/2sUaSlyaNm",
+    "publish_time": "2026-12-20T22:42:42"
+  },
+  {
+    "tweet_id": "2134665174938493370",
+    "file_name": "HZ_ap9SacAEWU4t.jpg",
+    "user": {
+      "screen_name": "liuweikeee",
+      "name": "维克"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ_ap9SacAEWU4t.jpg",
+    "read_time": "2026-12-21T09:18:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52504,
+      "timestamp": "2026-12-21T09:18:57"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.17,
+      "timestamp": "2026-12-21T09:18:57",
+      "download_attempts": 0
+    },
+    "full_text": "恢复假正经的一面嘻嘻🤪 https://t.co/ic6N7LOlhv",
+    "publish_time": "2026-12-20T23:00:12"
+  },
+  {
+    "tweet_id": "2134666259308622080",
+    "file_name": "HZ_bpa3aQAA5wlT.jpg",
+    "user": {
+      "screen_name": "s22676470",
+      "name": "Vid"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ_bpa3aQAA5wlT.jpg",
+    "read_time": "2026-12-21T09:18:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52505,
+      "timestamp": "2026-12-21T09:18:58"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.05,
+      "timestamp": "2026-12-21T09:18:57",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/IstO5Fk2tG",
+    "publish_time": "2026-12-20T23:04:31"
+  },
+  {
+    "tweet_id": "2134670986066956457",
+    "file_name": "HZ_f8jwbUAAqR3E.jpg",
+    "user": {
+      "screen_name": "Guo53267074Guo",
+      "name": "开心最大"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ_f8jwbUAAqR3E.jpg",
+    "read_time": "2026-12-21T09:18:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52506,
+      "timestamp": "2026-12-21T09:18:59"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-21T09:18:58",
+      "download_attempts": 0
+    },
+    "full_text": "穿or不穿？ https://t.co/BtEb3djQl0",
+    "publish_time": "2026-12-20T23:23:18"
+  },
+  {
+    "tweet_id": "2134670986066956457",
+    "file_name": "HZ_f8jzbwAAZVwf.jpg",
+    "user": {
+      "screen_name": "Guo53267074Guo",
+      "name": "开心最大"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ_f8jzbwAAZVwf.jpg",
+    "read_time": "2026-12-21T09:18:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52507,
+      "timestamp": "2026-12-21T09:18:59"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-21T09:18:58",
+      "download_attempts": 0
+    },
+    "full_text": "穿or不穿？ https://t.co/BtEb3djQl0",
+    "publish_time": "2026-12-20T23:23:18"
+  },
+  {
+    "tweet_id": "2134671654647451663",
+    "file_name": "HZ_gjEJaUAANRgs.jpg",
+    "user": {
+      "screen_name": "runlielie",
+      "name": "迷路员"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ_gjEJaUAANRgs.jpg",
+    "read_time": "2026-12-21T09:18:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52508,
+      "timestamp": "2026-12-21T09:19:00"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.2,
+      "timestamp": "2026-12-21T09:18:59",
+      "download_attempts": 0
+    },
+    "full_text": "❄️ https://t.co/XIcLMk14be",
+    "publish_time": "2026-12-20T23:25:57"
+  },
+  {
+    "tweet_id": "2134673151196102714",
+    "file_name": "HZ_h6KQakAAFZjm.jpg",
+    "user": {
+      "screen_name": "cimujun1010",
+      "name": "此木君"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ_h6KQakAAFZjm.jpg",
+    "read_time": "2026-12-21T09:18:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52509,
+      "timestamp": "2026-12-21T09:19:01"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-21T09:19:00",
+      "download_attempts": 0
+    },
+    "full_text": "两个小时射两次…真的忍不住🥵💦 https://t.co/F9xLZ32Pwy",
+    "publish_time": "2026-12-20T23:31:54"
+  },
+  {
+    "tweet_id": "2134673151196102714",
+    "file_name": "HZ_h6KTa8AAIEU-.jpg",
+    "user": {
+      "screen_name": "cimujun1010",
+      "name": "此木君"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ_h6KTa8AAIEU-.jpg",
+    "read_time": "2026-12-21T09:18:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52510,
+      "timestamp": "2026-12-21T09:19:01"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-21T09:19:00",
+      "download_attempts": 0
+    },
+    "full_text": "两个小时射两次…真的忍不住🥵💦 https://t.co/F9xLZ32Pwy",
+    "publish_time": "2026-12-20T23:31:54"
+  },
+  {
+    "tweet_id": "2134677119934546276",
+    "file_name": "NGRB2vqLzdmfUtoK.mp4",
+    "user": {
+      "screen_name": "Lsa00oz",
+      "name": "Lsa"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2134674809699364865/vid/avc1/720x404/NGRB2vqLzdmfUtoK.mp4?tag=29",
+    "read_time": "2026-12-21T09:18:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52511,
+      "timestamp": "2026-12-21T09:19:05"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 36.21,
+      "timestamp": "2026-12-21T09:19:01",
+      "download_attempts": 0
+    },
+    "full_text": "#13\n古早资源\n已婚肌肉足球教练穿上实战长筒白袜和骚气的双丁，和熟男独有的淫荡气质碰撞在一起\n加上骚臭茂密的体毛，自信地展示自己的雄性魅力：粗壮有力的大腿、肥厚的臀肌，最后掰开黑色毛穴让你一览无余…… https://t.co/JfIaazCa99",
+    "publish_time": "2026-12-20T23:47:40"
+  },
+  {
+    "tweet_id": "2134677611649630251",
+    "file_name": "HZ_l-KhbsAA9sKr.jpg",
+    "user": {
+      "screen_name": "lancelin1120",
+      "name": "lancelin"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ_l-KhbsAA9sKr.jpg",
+    "read_time": "2026-12-21T09:18:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52512,
+      "timestamp": "2026-12-21T09:19:06"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-21T09:19:05",
+      "download_attempts": 0
+    },
+    "full_text": "胖了 https://t.co/5LGPui8fVb",
+    "publish_time": "2026-12-20T23:49:37"
+  },
+  {
+    "tweet_id": "2134677611649630251",
+    "file_name": "HZ_l-KfbEAE83QA.jpg",
+    "user": {
+      "screen_name": "lancelin1120",
+      "name": "lancelin"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HZ_l-KfbEAE83QA.jpg",
+    "read_time": "2026-12-21T09:18:41",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52513,
+      "timestamp": "2026-12-21T09:19:06"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.15,
+      "timestamp": "2026-12-21T09:19:05",
+      "download_attempts": 0
+    },
+    "full_text": "胖了 https://t.co/5LGPui8fVb",
+    "publish_time": "2026-12-20T23:49:37"
   }
 ]
