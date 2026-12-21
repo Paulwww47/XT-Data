@@ -494,5 +494,31 @@
     },
     "full_text": "角度找得好 https://t.co/Jq6JNKw02B",
     "publish_time": "2026-12-22T04:26:05"
+  },
+  {
+    "tweet_id": "2135145675537228062",
+    "file_name": "HaGPrKcbYAAgA3Q.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaGPrKcbYAAgA3Q.jpg",
+    "read_time": "2026-12-22T07:02:08",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52744,
+      "timestamp": "2026-12-22T07:02:10"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-22T07:02:08",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/s9PAwD1X7j",
+    "publish_time": "2026-12-22T06:49:32"
   }
 ]
