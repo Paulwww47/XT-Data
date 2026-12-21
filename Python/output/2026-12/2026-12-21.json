@@ -4695,7 +4695,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (82.87MB > 50.00MB)",
       "timestamp": "2026-12-21T22:02:47",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -4810,5 +4810,213 @@
     },
     "full_text": "https://t.co/gn8ZlyRKL6",
     "publish_time": "2026-12-21T21:59:08"
+  },
+  {
+    "tweet_id": "2135016177890193670",
+    "file_name": "HaEZ4qNbIAAjwas.jpg",
+    "user": {
+      "screen_name": "huohuo0707330",
+      "name": "嚯"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaEZ4qNbIAAjwas.jpg",
+    "read_time": "2026-12-21T23:03:59",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52701,
+      "timestamp": "2026-12-21T23:04:01"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-21T23:03:59",
+      "download_attempts": 0
+    },
+    "full_text": "W1D1  冬训目标增到93kg  然而一天7节课早晨一个面包顶到6点  好崩溃 https://t.co/fFVd3R37W0",
+    "publish_time": "2026-12-21T22:14:58"
+  },
+  {
+    "tweet_id": "2135016177890193670",
+    "file_name": "HaEZ4qUasAImHpx.jpg",
+    "user": {
+      "screen_name": "huohuo0707330",
+      "name": "嚯"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaEZ4qUasAImHpx.jpg",
+    "read_time": "2026-12-21T23:03:59",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52702,
+      "timestamp": "2026-12-21T23:04:01"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2026-12-21T23:03:59",
+      "download_attempts": 0
+    },
+    "full_text": "W1D1  冬训目标增到93kg  然而一天7节课早晨一个面包顶到6点  好崩溃 https://t.co/fFVd3R37W0",
+    "publish_time": "2026-12-21T22:14:58"
+  },
+  {
+    "tweet_id": "2135018260701782210",
+    "file_name": "HaEbyWQa4AExAGP.jpg",
+    "user": {
+      "screen_name": "Jack21069",
+      "name": "Dababa"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaEbyWQa4AExAGP.jpg",
+    "read_time": "2026-12-21T23:03:59",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52703,
+      "timestamp": "2026-12-21T23:04:03"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2026-12-21T23:04:01",
+      "download_attempts": 0
+    },
+    "full_text": "鸡鸡大的不适合穿三角😂 https://t.co/a2Rxh4lrXw",
+    "publish_time": "2026-12-21T22:23:14"
+  },
+  {
+    "tweet_id": "2135018803465777220",
+    "file_name": "HaEcSF6bIAAFC70.jpg",
+    "user": {
+      "screen_name": "wazn1314",
+      "name": "Dr.十五五"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaEcSF6bIAAFC70.jpg",
+    "read_time": "2026-12-21T23:03:59",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52704,
+      "timestamp": "2026-12-21T23:04:04"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-21T23:04:03",
+      "download_attempts": 0
+    },
+    "full_text": "圣诞前夕，十五五教授向全世界的直男们致以最美好的祝福！\n点击主页🔗，查看更多直男科学院基础科学研究局信息。\n点赞转发收藏，评论区撰写学习感悟，抽一人送最新学术成果。 https://t.co/kzBKawOtoB",
+    "publish_time": "2026-12-21T22:25:24"
+  },
+  {
+    "tweet_id": "2135021510117212604",
+    "file_name": "J8YnJlHYwgXlMALx.mp4",
+    "user": {
+      "screen_name": "rayon1369",
+      "name": "邹良军"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/ext_tw_video/1985966273893974018/pu/vid/avc1/720x1280/J8YnJlHYwgXlMALx.mp4?tag=12",
+    "read_time": "2026-12-21T23:03:59",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52705,
+      "timestamp": "2026-12-21T23:04:07"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 7.85,
+      "timestamp": "2026-12-21T23:04:04",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/vZ3AOGcEh4",
+    "publish_time": "2026-12-21T22:36:09"
+  },
+  {
+    "tweet_id": "2135022248289616117",
+    "file_name": "HaEfaX9bwAA49fN.jpg",
+    "user": {
+      "screen_name": "tg1ctg",
+      "name": "一"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaEfaX9bwAA49fN.jpg",
+    "read_time": "2026-12-21T23:03:59",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52706,
+      "timestamp": "2026-12-21T23:04:08"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.18,
+      "timestamp": "2026-12-21T23:04:07",
+      "download_attempts": 0
+    },
+    "full_text": "Summer in a Winter day https://t.co/7xfMydlYeV",
+    "publish_time": "2026-12-21T22:39:05"
+  },
+  {
+    "tweet_id": "2135026528643948762",
+    "file_name": "HaEjT6baIAAoLM-.jpg",
+    "user": {
+      "screen_name": "Big_straight_H",
+      "name": "荒"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaEjT6baIAAoLM-.jpg",
+    "read_time": "2026-12-21T23:03:59",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52707,
+      "timestamp": "2026-12-21T23:04:09"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-21T23:04:08",
+      "download_attempts": 0
+    },
+    "full_text": "約到大正妹貓ㄠㄠ @Qmeowyuan00 \n本人超可愛🧡🧡🧡\n\n今天拍的主題我很喜歡🥵🥵😈🫪 https://t.co/i3MjEa5Psc",
+    "publish_time": "2026-12-21T22:56:05"
+  },
+  {
+    "tweet_id": "2135027477995233400",
+    "file_name": "w8INJ1kv38lbhrVI.mp4",
+    "user": {
+      "screen_name": "rayon1369",
+      "name": "邹良军"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2134069522898227201/vid/avc1/480x854/w8INJ1kv38lbhrVI.mp4?tag=14",
+    "read_time": "2026-12-21T23:03:59",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52708,
+      "timestamp": "2026-12-21T23:04:11"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 6.31,
+      "timestamp": "2026-12-21T23:04:09",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/0mv1IAAM99",
+    "publish_time": "2026-12-21T22:59:52"
   }
 ]
