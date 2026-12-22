@@ -2394,6 +2394,121 @@
     "publish_time": "2026-12-22T13:44:24"
   },
   {
+    "tweet_id": "2135250472244256897",
+    "file_name": "HaHu-qXa4AA0_9o.jpg",
+    "user": {
+      "screen_name": "xiaogou427",
+      "name": "不高兴"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaHu-qXa4AA0_9o.jpg",
+    "read_time": "2026-12-23T03:03:53",
+    "is_uploaded": false,
+    "upload_info": {},
+    "is_downloaded": false,
+    "download_info": {
+      "success": false,
+      "error_type": "download_error",
+      "message": "HTTPSConnectionPool(host='pbs.twimg.com', port=443): Max retries exceeded with url: /media/HaHu-qXa4AA0_9o.jpg (Caused by NameResolutionError(\"HTTPSConnection(host='pbs.twimg.com', port=443): Failed to resolve 'pbs.twimg.com' ([Errno -2] Name or service not known)\"))",
+      "timestamp": "2026-12-23T03:03:53",
+      "download_attempts": 1
+    },
+    "full_text": "周二 / 🧩 \n两个人狗狗祟祟的摸鱼中 https://t.co/56LDNv5MOC",
+    "publish_time": "2026-12-22T13:45:58"
+  },
+  {
+    "tweet_id": "2135250472244256897",
+    "file_name": "HaHu-pdawAA9kIs.jpg",
+    "user": {
+      "screen_name": "xiaogou427",
+      "name": "不高兴"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaHu-pdawAA9kIs.jpg",
+    "read_time": "2026-12-23T03:03:53",
+    "is_uploaded": false,
+    "upload_info": {},
+    "is_downloaded": false,
+    "download_info": {
+      "success": false,
+      "error_type": "download_error",
+      "message": "HTTPSConnectionPool(host='pbs.twimg.com', port=443): Max retries exceeded with url: /media/HaHu-pdawAA9kIs.jpg (Caused by NameResolutionError(\"HTTPSConnection(host='pbs.twimg.com', port=443): Failed to resolve 'pbs.twimg.com' ([Errno -2] Name or service not known)\"))",
+      "timestamp": "2026-12-23T03:03:53",
+      "download_attempts": 1
+    },
+    "full_text": "周二 / 🧩 \n两个人狗狗祟祟的摸鱼中 https://t.co/56LDNv5MOC",
+    "publish_time": "2026-12-22T13:45:58"
+  },
+  {
+    "tweet_id": "2135250472244256897",
+    "file_name": "HaHu-pcb0AA_iM2.jpg",
+    "user": {
+      "screen_name": "xiaogou427",
+      "name": "不高兴"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaHu-pcb0AA_iM2.jpg",
+    "read_time": "2026-12-23T03:03:53",
+    "is_uploaded": false,
+    "upload_info": {},
+    "is_downloaded": false,
+    "download_info": {
+      "success": false,
+      "error_type": "download_error",
+      "message": "HTTPSConnectionPool(host='pbs.twimg.com', port=443): Max retries exceeded with url: /media/HaHu-pcb0AA_iM2.jpg (Caused by NameResolutionError(\"HTTPSConnection(host='pbs.twimg.com', port=443): Failed to resolve 'pbs.twimg.com' ([Errno -2] Name or service not known)\"))",
+      "timestamp": "2026-12-23T03:03:53",
+      "download_attempts": 1
+    },
+    "full_text": "周二 / 🧩 \n两个人狗狗祟祟的摸鱼中 https://t.co/56LDNv5MOC",
+    "publish_time": "2026-12-22T13:45:58"
+  },
+  {
+    "tweet_id": "2135250472244256897",
+    "file_name": "HaHu-peawAA7sqw.jpg",
+    "user": {
+      "screen_name": "xiaogou427",
+      "name": "不高兴"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaHu-peawAA7sqw.jpg",
+    "read_time": "2026-12-23T03:03:53",
+    "is_uploaded": false,
+    "upload_info": {},
+    "is_downloaded": false,
+    "download_info": {
+      "success": false,
+      "error_type": "download_error",
+      "message": "HTTPSConnectionPool(host='pbs.twimg.com', port=443): Max retries exceeded with url: /media/HaHu-peawAA7sqw.jpg (Caused by NameResolutionError(\"HTTPSConnection(host='pbs.twimg.com', port=443): Failed to resolve 'pbs.twimg.com' ([Errno -2] Name or service not known)\"))",
+      "timestamp": "2026-12-23T03:03:53",
+      "download_attempts": 1
+    },
+    "full_text": "周二 / 🧩 \n两个人狗狗祟祟的摸鱼中 https://t.co/56LDNv5MOC",
+    "publish_time": "2026-12-22T13:45:58"
+  },
+  {
+    "tweet_id": "2135250472244256897",
+    "file_name": "HaHu-pkaMAAF6_q.jpg",
+    "user": {
+      "screen_name": "xiaogou427",
+      "name": "不高兴"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaHu-pkaMAAF6_q.jpg",
+    "read_time": "2026-12-23T03:03:53",
+    "is_uploaded": false,
+    "upload_info": {},
+    "is_downloaded": false,
+    "download_info": {
+      "success": false,
+      "error_type": "download_error",
+      "message": "HTTPSConnectionPool(host='pbs.twimg.com', port=443): Max retries exceeded with url: /media/HaHu-pkaMAAF6_q.jpg (Caused by NameResolutionError(\"HTTPSConnection(host='pbs.twimg.com', port=443): Failed to resolve 'pbs.twimg.com' ([Errno -2] Name or service not known)\"))",
+      "timestamp": "2026-12-23T03:03:53",
+      "download_attempts": 1
+    },
+    "full_text": "周二 / 🧩 \n两个人狗狗祟祟的摸鱼中 https://t.co/56LDNv5MOC",
+    "publish_time": "2026-12-22T13:45:58"
+  },
+  {
     "tweet_id": "2135251039880421670",
     "file_name": "HaHve85bQAE_TsT.jpg",
     "user": {
@@ -3720,6 +3835,29 @@
     },
     "full_text": "Shower time 🚿😜 https://t.co/bFLp0ZsLV7",
     "publish_time": "2026-12-22T18:52:40"
+  },
+  {
+    "tweet_id": "2135328723809526137",
+    "file_name": "HaI2J17boAEUf11.jpg",
+    "user": {
+      "screen_name": "kai_kkkkkai",
+      "name": "KAI_"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaI2J17boAEUf11.jpg",
+    "read_time": "2026-12-23T03:03:53",
+    "is_uploaded": false,
+    "upload_info": {},
+    "is_downloaded": false,
+    "download_info": {
+      "success": false,
+      "error_type": "download_error",
+      "message": "HTTPSConnectionPool(host='pbs.twimg.com', port=443): Max retries exceeded with url: /media/HaI2J17boAEUf11.jpg (Caused by NameResolutionError(\"HTTPSConnection(host='pbs.twimg.com', port=443): Failed to resolve 'pbs.twimg.com' ([Errno -2] Name or service not known)\"))",
+      "timestamp": "2026-12-23T03:03:53",
+      "download_attempts": 1
+    },
+    "full_text": "对是我，别再问“看看你”了\n老婆们 https://t.co/mzsjsem24N",
+    "publish_time": "2026-12-22T18:56:54"
   },
   {
     "tweet_id": "2135328887295160671",
