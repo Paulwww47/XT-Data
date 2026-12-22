@@ -3345,7 +3345,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (103.30MB > 50.00MB)",
       "timestamp": "2026-12-22T18:02:21",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -3408,5 +3408,343 @@
     },
     "full_text": "Am I allowed to  cry https://t.co/h1QNfEwWl1",
     "publish_time": "2026-12-22T17:54:44"
+  },
+  {
+    "tweet_id": "2135315654182047886",
+    "file_name": "HaIqPL4bMAAYHwI.jpg",
+    "user": {
+      "screen_name": "showdown5763",
+      "name": "小蔣"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaIqPL4bMAAYHwI.jpg",
+    "read_time": "2026-12-22T19:02:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52855,
+      "timestamp": "2026-12-22T19:02:03"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-22T19:02:01",
+      "download_attempts": 0
+    },
+    "full_text": "冬至，圓滾滾的湯圓（？ https://t.co/OUEOjFOT7B",
+    "publish_time": "2026-12-22T18:04:58"
+  },
+  {
+    "tweet_id": "2135321620868972754",
+    "file_name": "HaIvr3-bAAAoVpP.jpg",
+    "user": {
+      "screen_name": "Xushizier",
+      "name": "徐柿子"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaIvr3-bAAAoVpP.jpg",
+    "read_time": "2026-12-22T19:02:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52856,
+      "timestamp": "2026-12-22T19:02:05"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2026-12-22T19:02:03",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/GmTbAbY3jR",
+    "publish_time": "2026-12-22T18:28:41"
+  },
+  {
+    "tweet_id": "2135321620868972754",
+    "file_name": "HaIvr31asAAWxu5.jpg",
+    "user": {
+      "screen_name": "Xushizier",
+      "name": "徐柿子"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaIvr31asAAWxu5.jpg",
+    "read_time": "2026-12-22T19:02:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52857,
+      "timestamp": "2026-12-22T19:02:05"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.15,
+      "timestamp": "2026-12-22T19:02:03",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/GmTbAbY3jR",
+    "publish_time": "2026-12-22T18:28:41"
+  },
+  {
+    "tweet_id": "2135321620868972754",
+    "file_name": "HaIvr35a0AAp3mB.jpg",
+    "user": {
+      "screen_name": "Xushizier",
+      "name": "徐柿子"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaIvr35a0AAp3mB.jpg",
+    "read_time": "2026-12-22T19:02:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52858,
+      "timestamp": "2026-12-22T19:02:05"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-22T19:02:03",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/GmTbAbY3jR",
+    "publish_time": "2026-12-22T18:28:41"
+  },
+  {
+    "tweet_id": "2135322444647006439",
+    "file_name": "HaIwcZOasAErs4A.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaIwcZOasAErs4A.jpg",
+    "read_time": "2026-12-22T19:02:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52859,
+      "timestamp": "2026-12-22T19:02:06"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-22T19:02:05",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/GyMS7y647D",
+    "publish_time": "2026-12-22T18:31:57"
+  },
+  {
+    "tweet_id": "2135322654051885243",
+    "file_name": "BIi-aC5Se8mgG6NH.mp4",
+    "user": {
+      "screen_name": "MarcMa1991",
+      "name": "MMarc"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2135322582283087872/vid/avc1/1440x2560/BIi-aC5Se8mgG6NH.mp4?tag=29",
+    "read_time": "2026-12-22T19:02:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52860,
+      "timestamp": "2026-12-22T19:02:11"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 15.32,
+      "timestamp": "2026-12-22T19:02:08",
+      "download_attempts": 0
+    },
+    "full_text": "love how the body look like https://t.co/LEU8BTbUnM",
+    "publish_time": "2026-12-22T18:32:47"
+  },
+  {
+    "tweet_id": "2135322867525103914",
+    "file_name": "HaIw05caEAALZuT.jpg",
+    "user": {
+      "screen_name": "MarcMa1991",
+      "name": "MMarc"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaIw05caEAALZuT.jpg",
+    "read_time": "2026-12-22T19:02:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52861,
+      "timestamp": "2026-12-22T19:02:12"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-22T19:02:11",
+      "download_attempts": 0
+    },
+    "full_text": "#fitnessmodel https://t.co/XxcsQWvmzI",
+    "publish_time": "2026-12-22T18:33:38"
+  },
+  {
+    "tweet_id": "2135323688719532415",
+    "file_name": "BugtgSrfhpFekhQR.mp4",
+    "user": {
+      "screen_name": "SEYIPHOTOMAN",
+      "name": "SEYIPHOTOMAN"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2135323633014992896/vid/avc1/720x1280/BugtgSrfhpFekhQR.mp4?tag=29",
+    "read_time": "2026-12-22T19:02:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52862,
+      "timestamp": "2026-12-22T19:02:14"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 8.64,
+      "timestamp": "2026-12-22T19:02:12",
+      "download_attempts": 0
+    },
+    "full_text": "林屿辰18CM超长超粗大阴茎❗️❗️❗️\n\n直男弟弟👦🏻强忍生理不适被榨干精子\n\n📸：@SEYIPHOTOMAN https://t.co/DPDCHxe7L9",
+    "publish_time": "2026-12-22T18:36:54"
+  },
+  {
+    "tweet_id": "2135323807573541021",
+    "file_name": "HaIxqe2aQAAIouY.jpg",
+    "user": {
+      "screen_name": "Richaaard777",
+      "name": "Richaaard-"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaIxqe2aQAAIouY.jpg",
+    "read_time": "2026-12-22T19:02:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52863,
+      "timestamp": "2026-12-22T19:02:16"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-22T19:02:14",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/zRM5zHkB4d",
+    "publish_time": "2026-12-22T18:37:22"
+  },
+  {
+    "tweet_id": "2135323807573541021",
+    "file_name": "HaIxqiLboAAZQpz.jpg",
+    "user": {
+      "screen_name": "Richaaard777",
+      "name": "Richaaard-"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaIxqiLboAAZQpz.jpg",
+    "read_time": "2026-12-22T19:02:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52864,
+      "timestamp": "2026-12-22T19:02:16"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.15,
+      "timestamp": "2026-12-22T19:02:14",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/zRM5zHkB4d",
+    "publish_time": "2026-12-22T18:37:22"
+  },
+  {
+    "tweet_id": "2135326535393685883",
+    "file_name": "HaI0KGMbIAAIZLK.jpg",
+    "user": {
+      "screen_name": "Hesinnng",
+      "name": "和大人"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaI0KGMbIAAIZLK.jpg",
+    "read_time": "2026-12-22T19:02:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52865,
+      "timestamp": "2026-12-22T19:02:16"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-22T19:02:16",
+      "download_attempts": 0
+    },
+    "full_text": "通讯录周二小游戏 https://t.co/qQPKNDdM6i",
+    "publish_time": "2026-12-22T18:48:13"
+  },
+  {
+    "tweet_id": "2135327654694056206",
+    "file_name": "HaI1LtiacAADcK5.jpg",
+    "user": {
+      "screen_name": "Dodgypirate1",
+      "name": "Dodgypirate"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaI1LtiacAADcK5.jpg",
+    "read_time": "2026-12-22T19:02:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52866,
+      "timestamp": "2026-12-22T19:02:17"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.17,
+      "timestamp": "2026-12-22T19:02:16",
+      "download_attempts": 0
+    },
+    "full_text": "Shower time 🚿😜 https://t.co/bFLp0ZsLV7",
+    "publish_time": "2026-12-22T18:52:40"
+  },
+  {
+    "tweet_id": "2135328887295160671",
+    "file_name": "HaI2TDbbAAAqU8U.jpg",
+    "user": {
+      "screen_name": "km139139",
+      "name": "貘"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaI2TDbbAAAqU8U.jpg",
+    "read_time": "2026-12-22T19:02:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52867,
+      "timestamp": "2026-12-22T19:02:18"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-22T19:02:17",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/3RgnDOGG06",
+    "publish_time": "2026-12-22T18:57:33"
   }
 ]
