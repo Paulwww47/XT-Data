@@ -406,14 +406,14 @@
       "success": false,
       "error_type": "api_error",
       "message": "urllib3 HTTPError ('Connection aborted.', TimeoutError('The write operation timed out'))",
-      "timestamp": "2026-12-23T03:04:16",
+      "timestamp": "2026-12-23T04:03:06",
       "notification_sent": false
     },
     "is_downloaded": false,
     "download_info": {
       "success": true,
       "size_mb": 29.44,
-      "timestamp": "2026-12-23T03:03:56",
+      "timestamp": "2026-12-23T04:02:46",
       "download_attempts": 0
     },
     "full_text": "https://t.co/hXAFNFNUVR",
@@ -429,15 +429,18 @@
     "media_type": "images",
     "url": "https://pbs.twimg.com/media/HaKeZnIa8AAX4Bi.jpg",
     "read_time": "2026-12-23T03:03:53",
-    "is_uploaded": false,
-    "upload_info": {},
-    "is_downloaded": false,
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52968,
+      "timestamp": "2026-12-23T04:03:08"
+    },
+    "is_downloaded": true,
     "download_info": {
-      "success": false,
-      "error_type": "download_error",
-      "message": "HTTPSConnectionPool(host='pbs.twimg.com', port=443): Max retries exceeded with url: /media/HaKeZnIa8AAX4Bi.jpg (Caused by NameResolutionError(\"HTTPSConnection(host='pbs.twimg.com', port=443): Failed to resolve 'pbs.twimg.com' ([Errno -2] Name or service not known)\"))",
-      "timestamp": "2026-12-23T03:04:16",
-      "download_attempts": 1
+      "success": true,
+      "size_mb": 0.19,
+      "timestamp": "2026-12-23T04:03:06",
+      "download_attempts": 0
     },
     "full_text": "【西装人夫-12号】\n\n以为是个被榨干的废物屌，结果猛猛的喷射浓精~ 已婚骚男还是储备粮够多\n\n私密号已更新~ 速速观赏\n获取名额先阅读置顶推文，然后私信留言❤️ https://t.co/Ku19PeXtRe",
     "publish_time": "2026-12-23T02:32:26"
@@ -478,15 +481,18 @@
     "media_type": "images",
     "url": "https://pbs.twimg.com/media/HaKk4fHbYAEk2wd.jpg",
     "read_time": "2026-12-23T03:03:53",
-    "is_uploaded": false,
-    "upload_info": {},
-    "is_downloaded": false,
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 52969,
+      "timestamp": "2026-12-23T04:03:09"
+    },
+    "is_downloaded": true,
     "download_info": {
-      "success": false,
-      "error_type": "download_error",
-      "message": "HTTPSConnectionPool(host='pbs.twimg.com', port=443): Max retries exceeded with url: /media/HaKk4fHbYAEk2wd.jpg (Caused by NameResolutionError(\"HTTPSConnection(host='pbs.twimg.com', port=443): Failed to resolve 'pbs.twimg.com' ([Errno -2] Name or service not known)\"))",
-      "timestamp": "2026-12-23T03:04:21",
-      "download_attempts": 1
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-23T04:03:08",
+      "download_attempts": 0
     },
     "full_text": "https://t.co/8QLO2cBUEc",
     "publish_time": "2026-12-23T03:00:41"
