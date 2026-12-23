@@ -262,6 +262,32 @@
     "publish_time": "2026-12-23T00:41:03"
   },
   {
+    "tweet_id": "2135415961994080761",
+    "file_name": "2ve8ywuMyEmkab7c.mp4",
+    "user": {
+      "screen_name": "anthonylin79",
+      "name": "Anthony"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2135415930822012929/vid/avc1/1080x1920/2ve8ywuMyEmkab7c.mp4?tag=29",
+    "read_time": "2026-12-23T17:04:08",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53049,
+      "timestamp": "2026-12-23T17:04:16"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 4.06,
+      "timestamp": "2026-12-23T17:04:13",
+      "download_attempts": 0
+    },
+    "full_text": "今天應該是不用開暖氣睡覺了 https://t.co/LWnEfL59nu",
+    "publish_time": "2026-12-23T00:43:34"
+  },
+  {
     "tweet_id": "2135416081091342476",
     "file_name": "HaKFmNcbQAAMCDz.jpg",
     "user": {
@@ -392,6 +418,58 @@
     "publish_time": "2026-12-23T01:01:06"
   },
   {
+    "tweet_id": "2135427157086413041",
+    "file_name": "6GEobCfhMH4E8qQJ.mp4",
+    "user": {
+      "screen_name": "erginbayi6sm",
+      "name": "王大汉儿"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2135427045337473024/vid/avc1/576x1024/6GEobCfhMH4E8qQJ.mp4?tag=14",
+    "read_time": "2026-12-23T17:04:08",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53050,
+      "timestamp": "2026-12-23T17:04:18"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.37,
+      "timestamp": "2026-12-23T17:04:16",
+      "download_attempts": 0
+    },
+    "full_text": "#健身 #自律 https://t.co/P9Yibu6aJO",
+    "publish_time": "2026-12-23T01:28:03"
+  },
+  {
+    "tweet_id": "2135431103146229801",
+    "file_name": "_5A59SyWDAAfM4eI.mp4",
+    "user": {
+      "screen_name": "erginbayi6sm",
+      "name": "王大汉儿"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2135431031222386688/vid/avc1/720x1280/_5A59SyWDAAfM4eI.mp4?tag=14",
+    "read_time": "2026-12-23T17:04:08",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53051,
+      "timestamp": "2026-12-23T17:04:19"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 2.0,
+      "timestamp": "2026-12-23T17:04:18",
+      "download_attempts": 0
+    },
+    "full_text": "OK了 #健身 #腹肌 #肌肉男 https://t.co/OYgb4eSMZm",
+    "publish_time": "2026-12-23T01:43:44"
+  },
+  {
     "tweet_id": "2135438170267488275",
     "file_name": "zzERwxKHd3c-R6Y1.mp4",
     "user": {
@@ -416,6 +494,58 @@
     },
     "full_text": "https://t.co/hXAFNFNUVR",
     "publish_time": "2026-12-23T02:11:48"
+  },
+  {
+    "tweet_id": "2135438553719193812",
+    "file_name": "zU4oGPoEc5mU3J9K.mp4",
+    "user": {
+      "screen_name": "erginbayi6sm",
+      "name": "王大汉儿"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2135438492947955712/vid/avc1/720x1280/zU4oGPoEc5mU3J9K.mp4?tag=14",
+    "read_time": "2026-12-23T17:04:08",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53052,
+      "timestamp": "2026-12-23T17:04:21"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 2.94,
+      "timestamp": "2026-12-23T17:04:19",
+      "download_attempts": 0
+    },
+    "full_text": "直接开摆 #健身 https://t.co/qrfKPPl6MD",
+    "publish_time": "2026-12-23T02:13:20"
+  },
+  {
+    "tweet_id": "2135438764621373869",
+    "file_name": "YWcEvl9Btsns3DOL.mp4",
+    "user": {
+      "screen_name": "erginbayi6sm",
+      "name": "王大汉儿"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2135438600053600256/vid/avc1/576x1024/YWcEvl9Btsns3DOL.mp4?tag=14",
+    "read_time": "2026-12-23T17:04:08",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53053,
+      "timestamp": "2026-12-23T17:04:22"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.41,
+      "timestamp": "2026-12-23T17:04:21",
+      "download_attempts": 0
+    },
+    "full_text": "这衣服真难脱  #健身 #日常分享 #肌肉男 https://t.co/vEF3IJGCm0",
+    "publish_time": "2026-12-23T02:14:10"
   },
   {
     "tweet_id": "2135443359124836723",
@@ -494,6 +624,58 @@
     },
     "full_text": "https://t.co/8QLO2cBUEc",
     "publish_time": "2026-12-23T03:00:41"
+  },
+  {
+    "tweet_id": "2135465206398820725",
+    "file_name": "4iFy8yj1OoHyQULi.mp4",
+    "user": {
+      "screen_name": "erginbayi6sm",
+      "name": "王大汉儿"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2135465167450431488/vid/avc1/720x1280/4iFy8yj1OoHyQULi.mp4?tag=14",
+    "read_time": "2026-12-23T17:04:08",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53054,
+      "timestamp": "2026-12-23T17:04:24"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.95,
+      "timestamp": "2026-12-23T17:04:22",
+      "download_attempts": 0
+    },
+    "full_text": "现拍个视频给这个音乐配了 #健身 #薄肌进化史 https://t.co/GWa4Jep9V1",
+    "publish_time": "2026-12-23T03:59:14"
+  },
+  {
+    "tweet_id": "2135465460300931477",
+    "file_name": "W4csSBX0WCa1zA46.mp4",
+    "user": {
+      "screen_name": "erginbayi6sm",
+      "name": "王大汉儿"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2135465421075787776/vid/avc1/720x1280/W4csSBX0WCa1zA46.mp4?tag=14",
+    "read_time": "2026-12-23T17:04:08",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53055,
+      "timestamp": "2026-12-23T17:04:25"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.84,
+      "timestamp": "2026-12-23T17:04:24",
+      "download_attempts": 0
+    },
+    "full_text": "#肌肉男 #健身 #肌肉 https://t.co/NCNBC3AKQr",
+    "publish_time": "2026-12-23T04:00:15"
   },
   {
     "tweet_id": "2135473747180339636",
@@ -1224,6 +1406,32 @@
     "publish_time": "2026-12-23T08:53:20"
   },
   {
+    "tweet_id": "2135550309418365240",
+    "file_name": "HaL_myzbkAAVtCk.jpg",
+    "user": {
+      "screen_name": "csh7364",
+      "name": "叉烧有力气"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaL_myzbkAAVtCk.jpg",
+    "read_time": "2026-12-23T17:04:08",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53056,
+      "timestamp": "2026-12-23T17:04:26"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-23T17:04:25",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/9mFVmAYn6Z",
+    "publish_time": "2026-12-23T09:37:25"
+  },
+  {
     "tweet_id": "2135551247268888577",
     "file_name": "DeDZ-P5eIDim2NoP.mp4",
     "user": {
@@ -1534,6 +1742,32 @@
     },
     "full_text": "https://t.co/zMuCp4WDWy",
     "publish_time": "2026-12-23T12:10:34"
+  },
+  {
+    "tweet_id": "2135589817513857450",
+    "file_name": "f2Nf9OX-_Xo4nY2b.mp4",
+    "user": {
+      "screen_name": "erginbayi6sm",
+      "name": "王大汉儿"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2135589187458109440/vid/avc1/720x1280/f2Nf9OX-_Xo4nY2b.mp4?tag=14",
+    "read_time": "2026-12-23T17:04:08",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53057,
+      "timestamp": "2026-12-23T17:04:28"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 2.68,
+      "timestamp": "2026-12-23T17:04:26",
+      "download_attempts": 0
+    },
+    "full_text": "我回来了😭#腹肌 #健身成果展示 #健身 https://t.co/7UMzwj8ZX5",
+    "publish_time": "2026-12-23T12:14:24"
   },
   {
     "tweet_id": "2135591554102550970",
@@ -2212,6 +2446,32 @@
     "publish_time": "2026-12-23T14:32:10"
   },
   {
+    "tweet_id": "2135625962943607014",
+    "file_name": "HaNEbCWagAARTMI.jpg",
+    "user": {
+      "screen_name": "csh7364",
+      "name": "叉烧有力气"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaNEbCWagAARTMI.jpg",
+    "read_time": "2026-12-23T17:04:08",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53058,
+      "timestamp": "2026-12-23T17:04:28"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.15,
+      "timestamp": "2026-12-23T17:04:28",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/GvXLwE9lL6",
+    "publish_time": "2026-12-23T14:38:02"
+  },
+  {
     "tweet_id": "2135627720218525961",
     "file_name": "XmgVSeMnipaDVWAH.mp4",
     "user": {
@@ -2331,7 +2591,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (65.86MB > 50.00MB)",
       "timestamp": "2026-12-23T16:02:22",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -2368,6 +2628,58 @@
     },
     "full_text": "记者采访186正装帅哥\n#记者采访 #正装 #皮鞋 #性张力 https://t.co/xU3Bp8c5IV",
     "publish_time": "2026-12-23T15:23:05"
+  },
+  {
+    "tweet_id": "2135638001418158521",
+    "file_name": "HaNPb91bMAArrdH.jpg",
+    "user": {
+      "screen_name": "Willlttw",
+      "name": "未删减版"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaNPb91bMAArrdH.jpg",
+    "read_time": "2026-12-23T17:04:08",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53059,
+      "timestamp": "2026-12-23T17:04:30"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-23T17:04:29",
+      "download_attempts": 0
+    },
+    "full_text": "恋爱要选我这种可爱小狗1️⃣ https://t.co/LYkKL8Y02d",
+    "publish_time": "2026-12-23T15:25:52"
+  },
+  {
+    "tweet_id": "2135638001418158521",
+    "file_name": "HaNPb_TakAAf3M8.jpg",
+    "user": {
+      "screen_name": "Willlttw",
+      "name": "未删减版"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaNPb_TakAAf3M8.jpg",
+    "read_time": "2026-12-23T17:04:08",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53060,
+      "timestamp": "2026-12-23T17:04:30"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-23T17:04:29",
+      "download_attempts": 0
+    },
+    "full_text": "恋爱要选我这种可爱小狗1️⃣ https://t.co/LYkKL8Y02d",
+    "publish_time": "2026-12-23T15:25:52"
   },
   {
     "tweet_id": "2135644279607583032",
@@ -2446,5 +2758,213 @@
     },
     "full_text": "https://t.co/rf4J0QByzq",
     "publish_time": "2026-12-23T15:51:01"
+  },
+  {
+    "tweet_id": "2135654809822769638",
+    "file_name": "HaNetVLWwAI6bxQ.jpg",
+    "user": {
+      "screen_name": "Gaiwodefkpb",
+      "name": "Gaiwode该我的"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaNetVLWwAI6bxQ.jpg",
+    "read_time": "2026-12-23T17:04:08",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53061,
+      "timestamp": "2026-12-23T17:04:31"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-23T17:04:30",
+      "download_attempts": 0
+    },
+    "full_text": "采访肌肉眼镜男\n#记者采访 #帅哥 #型男 #高颜值 https://t.co/lxyalSqlw4",
+    "publish_time": "2026-12-23T16:32:39"
+  },
+  {
+    "tweet_id": "2135654892211773803",
+    "file_name": "HaNezWbakAEOgKV.jpg",
+    "user": {
+      "screen_name": "Zhx99762",
+      "name": "张鸿鑫"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaNezWbakAEOgKV.jpg",
+    "read_time": "2026-12-23T17:04:08",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53062,
+      "timestamp": "2026-12-23T17:04:32"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-23T17:04:31",
+      "download_attempts": 0
+    },
+    "full_text": "假如cosplay迷彩\n会不会有人喜欢🤤 https://t.co/vxQdiX08O0",
+    "publish_time": "2026-12-23T16:32:59"
+  },
+  {
+    "tweet_id": "2135657088046989581",
+    "file_name": "HaNgxKbacAEipDM.jpg",
+    "user": {
+      "screen_name": "WulilASn",
+      "name": "Married man"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaNgxKbacAEipDM.jpg",
+    "read_time": "2026-12-23T17:04:08",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53063,
+      "timestamp": "2026-12-23T17:04:33"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-23T17:04:32",
+      "download_attempts": 0
+    },
+    "full_text": "健身后 https://t.co/y1BLUWUBBR",
+    "publish_time": "2026-12-23T16:41:43"
+  },
+  {
+    "tweet_id": "2135657088046989581",
+    "file_name": "HaNgx3ga4AE9nzW.jpg",
+    "user": {
+      "screen_name": "WulilASn",
+      "name": "Married man"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaNgx3ga4AE9nzW.jpg",
+    "read_time": "2026-12-23T17:04:08",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53064,
+      "timestamp": "2026-12-23T17:04:33"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-23T17:04:32",
+      "download_attempts": 0
+    },
+    "full_text": "健身后 https://t.co/y1BLUWUBBR",
+    "publish_time": "2026-12-23T16:41:43"
+  },
+  {
+    "tweet_id": "2135657088046989581",
+    "file_name": "HaNgyrPbUAAOdVf.jpg",
+    "user": {
+      "screen_name": "WulilASn",
+      "name": "Married man"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaNgyrPbUAAOdVf.jpg",
+    "read_time": "2026-12-23T17:04:08",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53065,
+      "timestamp": "2026-12-23T17:04:33"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-23T17:04:32",
+      "download_attempts": 0
+    },
+    "full_text": "健身后 https://t.co/y1BLUWUBBR",
+    "publish_time": "2026-12-23T16:41:43"
+  },
+  {
+    "tweet_id": "2135657088046989581",
+    "file_name": "HaNgzNMawAAqnmX.jpg",
+    "user": {
+      "screen_name": "WulilASn",
+      "name": "Married man"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaNgzNMawAAqnmX.jpg",
+    "read_time": "2026-12-23T17:04:08",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53066,
+      "timestamp": "2026-12-23T17:04:33"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-23T17:04:32",
+      "download_attempts": 0
+    },
+    "full_text": "健身后 https://t.co/y1BLUWUBBR",
+    "publish_time": "2026-12-23T16:41:43"
+  },
+  {
+    "tweet_id": "2135661535066570814",
+    "file_name": "HaNk1-UasAEt1Qo.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaNk1-UasAEt1Qo.jpg",
+    "read_time": "2026-12-23T17:04:08",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53067,
+      "timestamp": "2026-12-23T17:04:34"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-23T17:04:33",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/mh0yjZinvY",
+    "publish_time": "2026-12-23T16:59:23"
+  },
+  {
+    "tweet_id": "2135661626661667001",
+    "file_name": "HaNk7NGaoAANP-c.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaNk7NGaoAANP-c.jpg",
+    "read_time": "2026-12-23T17:04:08",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53068,
+      "timestamp": "2026-12-23T17:04:35"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-23T17:04:34",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/OUWO75hsh5",
+    "publish_time": "2026-12-23T16:59:45"
   }
 ]
