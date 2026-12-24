@@ -834,5 +834,31 @@
     },
     "full_text": "平安液已送达 https://t.co/h5IxWGtUG1",
     "publish_time": "2026-12-25T04:37:51"
+  },
+  {
+    "tweet_id": "2136209299487764564",
+    "file_name": "CIwCGag4AqgVC5jD.mp4",
+    "user": {
+      "screen_name": "erginbayi6sm",
+      "name": "王大汉儿"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136209196366671872/vid/avc1/720x1016/CIwCGag4AqgVC5jD.mp4?tag=14",
+    "read_time": "2026-12-25T06:02:12",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53441,
+      "timestamp": "2026-12-25T06:02:16"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.44,
+      "timestamp": "2026-12-25T06:02:13",
+      "download_attempts": 0
+    },
+    "full_text": "#肌肉男 早说健身多了影响睡觉，那我就不睡了 #健身 #随拍 https://t.co/GxexKUVVVr",
+    "publish_time": "2026-12-25T05:16:00"
   }
 ]
