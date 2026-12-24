@@ -3051,19 +3051,17 @@
     "media_type": "images",
     "url": "https://pbs.twimg.com/media/HaSloyDaAAAeRpF.jpg",
     "read_time": "2026-12-24T17:02:14",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "urllib3 HTTPError ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-      "timestamp": "2026-12-24T17:02:16",
-      "notification_sent": false
+      "success": true,
+      "message_id": 53295,
+      "timestamp": "2026-12-24T18:02:18"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.13,
-      "timestamp": "2026-12-24T17:02:14",
+      "timestamp": "2026-12-24T18:02:16",
       "download_attempts": 0
     },
     "full_text": "https://t.co/lDaSlHjns6",
@@ -3250,5 +3248,499 @@
     },
     "full_text": "发点🍠发不了的📷 https://t.co/QSjbXIYtiZ",
     "publish_time": "2026-12-24T16:49:05"
+  },
+  {
+    "tweet_id": "2136027909559300436",
+    "file_name": "HaSyDvsbYAAayl4.jpg",
+    "user": {
+      "screen_name": "PTXCmilker",
+      "name": "屁桃小川milker"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaSyDvsbYAAayl4.jpg",
+    "read_time": "2026-12-24T18:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53296,
+      "timestamp": "2026-12-24T18:02:20"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.06,
+      "timestamp": "2026-12-24T18:02:18",
+      "download_attempts": 0
+    },
+    "full_text": "超爱的内裤品牌，性感又舒服，淘宝搜【Gvzpea工作室】，有活动，快去加购～ https://t.co/CP4IskkzLF",
+    "publish_time": "2026-12-24T17:15:13"
+  },
+  {
+    "tweet_id": "2136027909559300436",
+    "file_name": "HaSyDvrbsAAcd--.jpg",
+    "user": {
+      "screen_name": "PTXCmilker",
+      "name": "屁桃小川milker"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaSyDvrbsAAcd--.jpg",
+    "read_time": "2026-12-24T18:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53297,
+      "timestamp": "2026-12-24T18:02:20"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-24T18:02:18",
+      "download_attempts": 0
+    },
+    "full_text": "超爱的内裤品牌，性感又舒服，淘宝搜【Gvzpea工作室】，有活动，快去加购～ https://t.co/CP4IskkzLF",
+    "publish_time": "2026-12-24T17:15:13"
+  },
+  {
+    "tweet_id": "2136027909559300436",
+    "file_name": "HaSyDvqb0AEebLj.jpg",
+    "user": {
+      "screen_name": "PTXCmilker",
+      "name": "屁桃小川milker"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaSyDvqb0AEebLj.jpg",
+    "read_time": "2026-12-24T18:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53298,
+      "timestamp": "2026-12-24T18:02:20"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-24T18:02:18",
+      "download_attempts": 0
+    },
+    "full_text": "超爱的内裤品牌，性感又舒服，淘宝搜【Gvzpea工作室】，有活动，快去加购～ https://t.co/CP4IskkzLF",
+    "publish_time": "2026-12-24T17:15:13"
+  },
+  {
+    "tweet_id": "2136028713506734160",
+    "file_name": "HaSyykKagAA_7Jw.jpg",
+    "user": {
+      "screen_name": "quebaner16598",
+      "name": "quebaner"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaSyykKagAA_7Jw.jpg",
+    "read_time": "2026-12-24T18:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53299,
+      "timestamp": "2026-12-24T18:02:22"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.15,
+      "timestamp": "2026-12-24T18:02:20",
+      "download_attempts": 0
+    },
+    "full_text": "🩲 @bszn_official\n\nGet 10% OFF all BSZN products with my exclusive discount code: “quebaner”. This offer can only be used once per account.\n\nShop here:\nhttps://t.co/9K4UyD0KB1 https://t.co/cYkmVKRlgF",
+    "publish_time": "2026-12-24T17:18:25"
+  },
+  {
+    "tweet_id": "2136028713506734160",
+    "file_name": "HaSyykUaEAAr_4F.jpg",
+    "user": {
+      "screen_name": "quebaner16598",
+      "name": "quebaner"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaSyykUaEAAr_4F.jpg",
+    "read_time": "2026-12-24T18:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53300,
+      "timestamp": "2026-12-24T18:02:22"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-24T18:02:20",
+      "download_attempts": 0
+    },
+    "full_text": "🩲 @bszn_official\n\nGet 10% OFF all BSZN products with my exclusive discount code: “quebaner”. This offer can only be used once per account.\n\nShop here:\nhttps://t.co/9K4UyD0KB1 https://t.co/cYkmVKRlgF",
+    "publish_time": "2026-12-24T17:18:25"
+  },
+  {
+    "tweet_id": "2136028713506734160",
+    "file_name": "HaSyykJaoAAjcg-.jpg",
+    "user": {
+      "screen_name": "quebaner16598",
+      "name": "quebaner"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaSyykJaoAAjcg-.jpg",
+    "read_time": "2026-12-24T18:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53301,
+      "timestamp": "2026-12-24T18:02:22"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-24T18:02:20",
+      "download_attempts": 0
+    },
+    "full_text": "🩲 @bszn_official\n\nGet 10% OFF all BSZN products with my exclusive discount code: “quebaner”. This offer can only be used once per account.\n\nShop here:\nhttps://t.co/9K4UyD0KB1 https://t.co/cYkmVKRlgF",
+    "publish_time": "2026-12-24T17:18:25"
+  },
+  {
+    "tweet_id": "2136028782276579409",
+    "file_name": "HaSy2ebboAA7jJH.jpg",
+    "user": {
+      "screen_name": "rebreb9494",
+      "name": "rebreb9494"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaSy2ebboAA7jJH.jpg",
+    "read_time": "2026-12-24T18:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53302,
+      "timestamp": "2026-12-24T18:02:24"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-24T18:02:23",
+      "download_attempts": 0
+    },
+    "full_text": "🎄快乐🎉 https://t.co/oNgdyrP6sZ",
+    "publish_time": "2026-12-24T17:18:41"
+  },
+  {
+    "tweet_id": "2136030211712151878",
+    "file_name": "HaS0JtnboAA_19K.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaS0JtnboAA_19K.jpg",
+    "read_time": "2026-12-24T18:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53303,
+      "timestamp": "2026-12-24T18:02:25"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.15,
+      "timestamp": "2026-12-24T18:02:24",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/8ioq4wc1w1",
+    "publish_time": "2026-12-24T17:24:22"
+  },
+  {
+    "tweet_id": "2136030757412016143",
+    "file_name": "HaS0pa7aUAEdkJ-.jpg",
+    "user": {
+      "screen_name": "JackieGong3",
+      "name": "阿勇要增肌"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaS0pa7aUAEdkJ-.jpg",
+    "read_time": "2026-12-24T18:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53304,
+      "timestamp": "2026-12-24T18:02:26"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-24T18:02:25",
+      "download_attempts": 0
+    },
+    "full_text": "平安夜🎅#top #肌肉 https://t.co/kOiSLS3jkQ",
+    "publish_time": "2026-12-24T17:26:32"
+  },
+  {
+    "tweet_id": "2136030949959987242",
+    "file_name": "HaS00v5bMAAkLA1.jpg",
+    "user": {
+      "screen_name": "Sebastian_lezai",
+      "name": "Sebastian.Lezai"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaS00v5bMAAkLA1.jpg",
+    "read_time": "2026-12-24T18:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53305,
+      "timestamp": "2026-12-24T18:02:27"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.2,
+      "timestamp": "2026-12-24T18:02:26",
+      "download_attempts": 0
+    },
+    "full_text": "Frohe Hirten, eilt, ach eilet. https://t.co/hDrLTX5X6b",
+    "publish_time": "2026-12-24T17:27:18"
+  },
+  {
+    "tweet_id": "2136030949959987242",
+    "file_name": "HaS00v1bEAAPr8L.jpg",
+    "user": {
+      "screen_name": "Sebastian_lezai",
+      "name": "Sebastian.Lezai"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaS00v1bEAAPr8L.jpg",
+    "read_time": "2026-12-24T18:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53306,
+      "timestamp": "2026-12-24T18:02:27"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.26,
+      "timestamp": "2026-12-24T18:02:26",
+      "download_attempts": 0
+    },
+    "full_text": "Frohe Hirten, eilt, ach eilet. https://t.co/hDrLTX5X6b",
+    "publish_time": "2026-12-24T17:27:18"
+  },
+  {
+    "tweet_id": "2136035000101544203",
+    "file_name": "HaS4fNpakAAfwWC.jpg",
+    "user": {
+      "screen_name": "tylerleeeeee94",
+      "name": "Tyler"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaS4fNpakAAfwWC.jpg",
+    "read_time": "2026-12-24T18:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53307,
+      "timestamp": "2026-12-24T18:02:30"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.24,
+      "timestamp": "2026-12-24T18:02:27",
+      "download_attempts": 0
+    },
+    "full_text": "AI 生成 和 原照对比 （原照前阵子在巴厘岛拍的） https://t.co/Fqvf2UsbHb",
+    "publish_time": "2026-12-24T17:43:24"
+  },
+  {
+    "tweet_id": "2136035000101544203",
+    "file_name": "gekk-POQG5HtNby3.mp4",
+    "user": {
+      "screen_name": "tylerleeeeee94",
+      "name": "Tyler"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136034969692815360/vid/avc1/720x1280/gekk-POQG5HtNby3.mp4?tag=29",
+    "read_time": "2026-12-24T18:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53308,
+      "timestamp": "2026-12-24T18:02:30"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.26,
+      "timestamp": "2026-12-24T18:02:28",
+      "download_attempts": 0
+    },
+    "full_text": "AI 生成 和 原照对比 （原照前阵子在巴厘岛拍的） https://t.co/Fqvf2UsbHb",
+    "publish_time": "2026-12-24T17:43:24"
+  },
+  {
+    "tweet_id": "2136037519863284208",
+    "file_name": "HaS6yPYbUAAM_Gd.jpg",
+    "user": {
+      "screen_name": "MarioRobles57",
+      "name": "战地女记者1号"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaS6yPYbUAAM_Gd.jpg",
+    "read_time": "2026-12-24T18:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53309,
+      "timestamp": "2026-12-24T18:02:32"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-24T18:02:30",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/W14PV3x64m",
+    "publish_time": "2026-12-24T17:53:25"
+  },
+  {
+    "tweet_id": "2136037519863284208",
+    "file_name": "H9Oewgc1UZJTFZsL.mp4",
+    "user": {
+      "screen_name": "MarioRobles57",
+      "name": "战地女记者1号"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136037495586648064/vid/avc1/720x1280/H9Oewgc1UZJTFZsL.mp4?tag=29",
+    "read_time": "2026-12-24T18:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53310,
+      "timestamp": "2026-12-24T18:02:32"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.77,
+      "timestamp": "2026-12-24T18:02:30",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/W14PV3x64m",
+    "publish_time": "2026-12-24T17:53:25"
+  },
+  {
+    "tweet_id": "2136039194070057398",
+    "file_name": "HaS8QJZawAEdw7L.jpg",
+    "user": {
+      "screen_name": "OT_SITH",
+      "name": "奥特西斯"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaS8QJZawAEdw7L.jpg",
+    "read_time": "2026-12-24T18:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53311,
+      "timestamp": "2026-12-24T18:02:33"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-24T18:02:32",
+      "download_attempts": 0
+    },
+    "full_text": "Parallel Seasons. \n​INTERRUPT ＆ SITH https://t.co/oHqbWZhYZP",
+    "publish_time": "2026-12-24T18:00:04"
+  },
+  {
+    "tweet_id": "2136039194070057398",
+    "file_name": "HaS8RXeacAAI5VI.jpg",
+    "user": {
+      "screen_name": "OT_SITH",
+      "name": "奥特西斯"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaS8RXeacAAI5VI.jpg",
+    "read_time": "2026-12-24T18:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53312,
+      "timestamp": "2026-12-24T18:02:33"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-24T18:02:32",
+      "download_attempts": 0
+    },
+    "full_text": "Parallel Seasons. \n​INTERRUPT ＆ SITH https://t.co/oHqbWZhYZP",
+    "publish_time": "2026-12-24T18:00:04"
+  },
+  {
+    "tweet_id": "2136039194070057398",
+    "file_name": "HaS8S1NaEAAbTgz.jpg",
+    "user": {
+      "screen_name": "OT_SITH",
+      "name": "奥特西斯"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaS8S1NaEAAbTgz.jpg",
+    "read_time": "2026-12-24T18:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53313,
+      "timestamp": "2026-12-24T18:02:33"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-24T18:02:32",
+      "download_attempts": 0
+    },
+    "full_text": "Parallel Seasons. \n​INTERRUPT ＆ SITH https://t.co/oHqbWZhYZP",
+    "publish_time": "2026-12-24T18:00:04"
+  },
+  {
+    "tweet_id": "2136039194070057398",
+    "file_name": "HaS8T0HbYAAHwnv.jpg",
+    "user": {
+      "screen_name": "OT_SITH",
+      "name": "奥特西斯"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaS8T0HbYAAHwnv.jpg",
+    "read_time": "2026-12-24T18:02:15",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53314,
+      "timestamp": "2026-12-24T18:02:33"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-24T18:02:32",
+      "download_attempts": 0
+    },
+    "full_text": "Parallel Seasons. \n​INTERRUPT ＆ SITH https://t.co/oHqbWZhYZP",
+    "publish_time": "2026-12-24T18:00:04"
   }
 ]
