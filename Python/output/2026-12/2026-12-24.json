@@ -1638,6 +1638,32 @@
     "publish_time": "2026-12-24T10:03:20"
   },
   {
+    "tweet_id": "2135922592678895682",
+    "file_name": "HaRSRe1akAAPzox.jpg",
+    "user": {
+      "screen_name": "jinmiao819",
+      "name": "凤梨罐tou"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaRSRe1akAAPzox.jpg",
+    "read_time": "2026-12-25T04:03:54",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53437,
+      "timestamp": "2026-12-25T04:03:57"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-25T04:03:55",
+      "download_attempts": 0
+    },
+    "full_text": "抖音 https://t.co/FVa4LNN7Hh",
+    "publish_time": "2026-12-24T10:16:44"
+  },
+  {
     "tweet_id": "2135928575874535664",
     "file_name": "XqwN8oNrVu6mL_2u.mp4",
     "user": {
