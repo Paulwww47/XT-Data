@@ -5594,6 +5594,32 @@
     "publish_time": "2026-12-23T23:19:53"
   },
   {
+    "tweet_id": "2135758783053963628",
+    "file_name": "FGIqnfwsIAWGxlKg.mp4",
+    "user": {
+      "screen_name": "Lukeyns",
+      "name": "熊z"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2135758663415730176/vid/avc1/2160x3840/FGIqnfwsIAWGxlKg.mp4?tag=29",
+    "read_time": "2026-12-24T21:03:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53340,
+      "timestamp": "2026-12-24T21:04:02"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 34.54,
+      "timestamp": "2026-12-24T21:03:56",
+      "download_attempts": 0
+    },
+    "full_text": "保持干燥吧 https://t.co/e9AG3pJ4oz",
+    "publish_time": "2026-12-23T23:25:49"
+  },
+  {
     "tweet_id": "2135760973252419862",
     "file_name": "HaO_R-QbQAABUny.jpg",
     "user": {
