@@ -1,0 +1,422 @@
+[
+  {
+    "tweet_id": "2136130497818595412",
+    "file_name": "McCUUnqmmkchuPDA.mp4",
+    "user": {
+      "screen_name": "rayon1369",
+      "name": "邹良军"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2128362222388940800/vid/avc1/720x1082/McCUUnqmmkchuPDA.mp4?tag=29",
+    "read_time": "2026-12-25T01:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53410,
+      "timestamp": "2026-12-25T01:02:19"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 8.13,
+      "timestamp": "2026-12-25T01:02:14",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/VxgIk9wv2E",
+    "publish_time": "2026-12-25T00:02:52"
+  },
+  {
+    "tweet_id": "2136130942075109570",
+    "file_name": "CPUTCNZLfVHjdoIL.mp4",
+    "user": {
+      "screen_name": "rayon1369",
+      "name": "邹良军"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2126885222683987968/vid/avc1/720x1280/CPUTCNZLfVHjdoIL.mp4?tag=29",
+    "read_time": "2026-12-25T01:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53411,
+      "timestamp": "2026-12-25T01:02:22"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 6.55,
+      "timestamp": "2026-12-25T01:02:20",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/Wzz4AmPKlW",
+    "publish_time": "2026-12-25T00:04:38"
+  },
+  {
+    "tweet_id": "2136132436874731880",
+    "file_name": "HaURHWBbMAA1luN.jpg",
+    "user": {
+      "screen_name": "Eric16Sn",
+      "name": "只想练背（北京版）"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaURHWBbMAA1luN.jpg",
+    "read_time": "2026-12-25T01:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53412,
+      "timestamp": "2026-12-25T01:02:23"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-25T01:02:22",
+      "download_attempts": 0
+    },
+    "full_text": "圣诞🦌 https://t.co/qkeWBnhufd",
+    "publish_time": "2026-12-25T00:10:35"
+  },
+  {
+    "tweet_id": "2136132853784256701",
+    "file_name": "HaURfbWbQAAVEf-.jpg",
+    "user": {
+      "screen_name": "Baolupidan",
+      "name": "皮蛋"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaURfbWbQAAVEf-.jpg",
+    "read_time": "2026-12-25T01:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53413,
+      "timestamp": "2026-12-25T01:02:25"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-25T01:02:23",
+      "download_attempts": 0
+    },
+    "full_text": "问就是游戏输了，给你看看圣诞 https://t.co/zJREqOIsJ8",
+    "publish_time": "2026-12-25T00:12:14"
+  },
+  {
+    "tweet_id": "2136132853784256701",
+    "file_name": "HaURf9ZaIAAtWLa.jpg",
+    "user": {
+      "screen_name": "Baolupidan",
+      "name": "皮蛋"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaURf9ZaIAAtWLa.jpg",
+    "read_time": "2026-12-25T01:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53414,
+      "timestamp": "2026-12-25T01:02:25"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-25T01:02:23",
+      "download_attempts": 0
+    },
+    "full_text": "问就是游戏输了，给你看看圣诞 https://t.co/zJREqOIsJ8",
+    "publish_time": "2026-12-25T00:12:14"
+  },
+  {
+    "tweet_id": "2136135473877979470",
+    "file_name": "9xRksqxU8rpkp8it.mp4",
+    "user": {
+      "screen_name": "LiugangLogan",
+      "name": "刘刚Logan"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136135072189431808/vid/avc1/1906x1080/9xRksqxU8rpkp8it.mp4?tag=29",
+    "read_time": "2026-12-25T01:02:13",
+    "is_uploaded": false,
+    "upload_info": {
+      "success": false,
+      "error_type": "file_too_large",
+      "message": "videos大小超标 (118.80MB > 50.00MB)",
+      "timestamp": "2026-12-25T01:02:27",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
+    "download_info": {
+      "success": true,
+      "size_mb": 118.8,
+      "timestamp": "2026-12-25T01:02:27",
+      "download_attempts": 0
+    },
+    "full_text": "27岁的回忆⬇️\n\n现在28岁了🎂 https://t.co/lZw9NHNkwK",
+    "publish_time": "2026-12-25T00:22:39"
+  },
+  {
+    "tweet_id": "2136136102537011428",
+    "file_name": "HaUUdeJbIAQAZ1H.jpg",
+    "user": {
+      "screen_name": "xiaofeilius",
+      "name": "小肥刘"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaUUdeJbIAQAZ1H.jpg",
+    "read_time": "2026-12-25T01:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53415,
+      "timestamp": "2026-12-25T01:02:29"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.06,
+      "timestamp": "2026-12-25T01:02:27",
+      "download_attempts": 0
+    },
+    "full_text": "可以帮我止痒吗？ https://t.co/nuzFWn7DCA",
+    "publish_time": "2026-12-25T00:25:08"
+  },
+  {
+    "tweet_id": "2136136102537011428",
+    "file_name": "HaUUdeUbIAI9vYb.jpg",
+    "user": {
+      "screen_name": "xiaofeilius",
+      "name": "小肥刘"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaUUdeUbIAI9vYb.jpg",
+    "read_time": "2026-12-25T01:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53416,
+      "timestamp": "2026-12-25T01:02:29"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-25T01:02:27",
+      "download_attempts": 0
+    },
+    "full_text": "可以帮我止痒吗？ https://t.co/nuzFWn7DCA",
+    "publish_time": "2026-12-25T00:25:08"
+  },
+  {
+    "tweet_id": "2136136102537011428",
+    "file_name": "HaUUdeHbYAARAh0.jpg",
+    "user": {
+      "screen_name": "xiaofeilius",
+      "name": "小肥刘"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaUUdeHbYAARAh0.jpg",
+    "read_time": "2026-12-25T01:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53417,
+      "timestamp": "2026-12-25T01:02:29"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.06,
+      "timestamp": "2026-12-25T01:02:28",
+      "download_attempts": 0
+    },
+    "full_text": "可以帮我止痒吗？ https://t.co/nuzFWn7DCA",
+    "publish_time": "2026-12-25T00:25:08"
+  },
+  {
+    "tweet_id": "2136137725241938282",
+    "file_name": "HaUV7ygaQAAPWIV.jpg",
+    "user": {
+      "screen_name": "17723966wer1",
+      "name": "jasper ✨"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaUV7ygaQAAPWIV.jpg",
+    "read_time": "2026-12-25T01:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53418,
+      "timestamp": "2026-12-25T01:02:30"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.15,
+      "timestamp": "2026-12-25T01:02:29",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/a7hLS55peQ",
+    "publish_time": "2026-12-25T00:31:35"
+  },
+  {
+    "tweet_id": "2136142039997948082",
+    "file_name": "7-gNFzyAST3V72Jb.mp4",
+    "user": {
+      "screen_name": "jhong_eli",
+      "name": "大😈粒"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136140608628793345/vid/avc1/1080x1920/7-gNFzyAST3V72Jb.mp4?tag=29",
+    "read_time": "2026-12-25T01:02:13",
+    "is_uploaded": false,
+    "upload_info": {
+      "success": false,
+      "error_type": "file_too_large",
+      "message": "videos大小超标 (81.03MB > 50.00MB)",
+      "timestamp": "2026-12-25T01:02:32",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
+    "download_info": {
+      "success": true,
+      "size_mb": 81.03,
+      "timestamp": "2026-12-25T01:02:32",
+      "download_attempts": 0
+    },
+    "full_text": "v0.76平安液\n很臨時的拍，很臨時的剪🤣\n很辛苦的英文老師，嘴巴很酸🥵\n拍完要禁慾了，後天有大場的🥵🥵\nFull Video:\nhttps://t.co/BbAEBi0zDm\n※本帳號拍攝參與者已滿18歲，\n並且自願同意內容拍攝、製作、公開發布及分享。 https://t.co/8Z6BCS3Uw9",
+    "publish_time": "2026-12-25T00:48:44"
+  },
+  {
+    "tweet_id": "2136142433138454628",
+    "file_name": "afkgBqPIYKYYh5pE.mp4",
+    "user": {
+      "screen_name": "Fufufo2w",
+      "name": "Fufu"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136140468627054592/vid/avc1/720x1280/afkgBqPIYKYYh5pE.mp4?tag=29",
+    "read_time": "2026-12-25T01:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53419,
+      "timestamp": "2026-12-25T01:02:36"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 6.58,
+      "timestamp": "2026-12-25T01:02:32",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/wL8osxpem6",
+    "publish_time": "2026-12-25T00:50:18"
+  },
+  {
+    "tweet_id": "2136142433138454628",
+    "file_name": "nGNMiVzSQC-jix8L.mp4",
+    "user": {
+      "screen_name": "Fufufo2w",
+      "name": "Fufu"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136141702566191104/vid/avc1/1280x720/nGNMiVzSQC-jix8L.mp4?tag=29",
+    "read_time": "2026-12-25T01:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53420,
+      "timestamp": "2026-12-25T01:02:36"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.91,
+      "timestamp": "2026-12-25T01:02:33",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/wL8osxpem6",
+    "publish_time": "2026-12-25T00:50:18"
+  },
+  {
+    "tweet_id": "2136142910831972455",
+    "file_name": "HaUapUtagAEngIZ.jpg",
+    "user": {
+      "screen_name": "ibysun_",
+      "name": "土土土土土土"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaUapUtagAEngIZ.jpg",
+    "read_time": "2026-12-25T01:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53421,
+      "timestamp": "2026-12-25T01:02:37"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-25T01:02:36",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/nEXoGAjbJs",
+    "publish_time": "2026-12-25T00:52:12"
+  },
+  {
+    "tweet_id": "2136143735050371249",
+    "file_name": "HaUbYJPaIAAL_WK.jpg",
+    "user": {
+      "screen_name": "JknHaoyun",
+      "name": "Hanyun"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaUbYJPaIAAL_WK.jpg",
+    "read_time": "2026-12-25T01:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53422,
+      "timestamp": "2026-12-25T01:02:38"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-25T01:02:37",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/8UR6EKQDcd",
+    "publish_time": "2026-12-25T00:55:28"
+  },
+  {
+    "tweet_id": "2136143755300478977",
+    "file_name": "Iv3CRUuxMgVOgc7e.mp4",
+    "user": {
+      "screen_name": "SKXilanJ0220",
+      "name": "京东"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136143492175015936/vid/avc1/720x960/Iv3CRUuxMgVOgc7e.mp4?tag=29",
+    "read_time": "2026-12-25T01:02:13",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53423,
+      "timestamp": "2026-12-25T01:02:40"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.03,
+      "timestamp": "2026-12-25T01:02:38",
+      "download_attempts": 0
+    },
+    "full_text": "好好听 睡咯 https://t.co/haEOXmEkrQ",
+    "publish_time": "2026-12-25T00:55:33"
+  }
+]
