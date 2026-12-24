@@ -145,7 +145,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (118.80MB > 50.00MB)",
       "timestamp": "2026-12-25T01:02:27",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -277,7 +277,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (81.03MB > 50.00MB)",
       "timestamp": "2026-12-25T01:02:32",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -418,5 +418,213 @@
     },
     "full_text": "好好听 睡咯 https://t.co/haEOXmEkrQ",
     "publish_time": "2026-12-25T00:55:33"
+  },
+  {
+    "tweet_id": "2136145364839542876",
+    "file_name": "HaUc4aVbwAA85qB.jpg",
+    "user": {
+      "screen_name": "tgg145510",
+      "name": "tgg"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaUc4aVbwAA85qB.jpg",
+    "read_time": "2026-12-25T02:02:26",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53424,
+      "timestamp": "2026-12-25T02:02:28"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2026-12-25T02:02:26",
+      "download_attempts": 0
+    },
+    "full_text": "3.5cm粗的塞了一个小时没塞进去，连夜下单2.5cm的。。。。 https://t.co/DTRea5GEeF",
+    "publish_time": "2026-12-25T01:01:57"
+  },
+  {
+    "tweet_id": "2136150975195095245",
+    "file_name": "HaUh-_KbYAAVPaK.jpg",
+    "user": {
+      "screen_name": "Jetmvp",
+      "name": "暴走的豌豆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaUh-_KbYAAVPaK.jpg",
+    "read_time": "2026-12-25T02:02:26",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53425,
+      "timestamp": "2026-12-25T02:02:30"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-25T02:02:29",
+      "download_attempts": 0
+    },
+    "full_text": "想被摄入平安液🍎 https://t.co/SE3DROFEMz",
+    "publish_time": "2026-12-25T01:24:14"
+  },
+  {
+    "tweet_id": "2136154176103371223",
+    "file_name": "HaUk5LUboAAtBW_.jpg",
+    "user": {
+      "screen_name": "52778zhinan",
+      "name": "有求必硬"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaUk5LUboAAtBW_.jpg",
+    "read_time": "2026-12-25T02:02:26",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53426,
+      "timestamp": "2026-12-25T02:02:32"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-25T02:02:30",
+      "download_attempts": 0
+    },
+    "full_text": "绝对控制，好大的一根巨蟒，来回摩擦\n\nhttps://t.co/VlQAjzLG5U完整影片欢迎订阅\n#制服\n#喷射\n#现役\n#内消 https://t.co/mzyNdaKt3F",
+    "publish_time": "2026-12-25T01:36:58"
+  },
+  {
+    "tweet_id": "2136154445067239714",
+    "file_name": "HaUlJCpawAAhkNm.jpg",
+    "user": {
+      "screen_name": "huohuo0707330",
+      "name": "嚯"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaUlJCpawAAhkNm.jpg",
+    "read_time": "2026-12-25T02:02:26",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53427,
+      "timestamp": "2026-12-25T02:02:33"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-25T02:02:32",
+      "download_attempts": 0
+    },
+    "full_text": "又来新的5年 新的烦恼🫯🎄 https://t.co/2vPZCwH5J5",
+    "publish_time": "2026-12-25T01:38:02"
+  },
+  {
+    "tweet_id": "2136154672914481229",
+    "file_name": "E5xvn0DukHh8drSF.mp4",
+    "user": {
+      "screen_name": "XiaoshengwudiS",
+      "name": "陈大圣"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136154619424473088/vid/avc1/1280x720/E5xvn0DukHh8drSF.mp4?tag=29",
+    "read_time": "2026-12-25T02:02:26",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53428,
+      "timestamp": "2026-12-25T02:02:37"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.75,
+      "timestamp": "2026-12-25T02:02:33",
+      "download_attempts": 0
+    },
+    "full_text": "即兴发挥。建构爽了吗 https://t.co/1UhSFsgnQs",
+    "publish_time": "2026-12-25T01:38:56"
+  },
+  {
+    "tweet_id": "2136156286031171746",
+    "file_name": "HaUm0TnasAAIk5c.jpg",
+    "user": {
+      "screen_name": "Big_straight_H",
+      "name": "荒"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaUm0TnasAAIk5c.jpg",
+    "read_time": "2026-12-25T02:02:26",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53429,
+      "timestamp": "2026-12-25T02:02:37"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-25T02:02:37",
+      "download_attempts": 0
+    },
+    "full_text": "被19/6當狗操🥵 https://t.co/DanHJDfy9H",
+    "publish_time": "2026-12-25T01:45:21"
+  },
+  {
+    "tweet_id": "2136157891925057671",
+    "file_name": "HaUoRY0XMAAJSyI.jpg",
+    "user": {
+      "screen_name": "chen986903",
+      "name": "chen"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaUoRY0XMAAJSyI.jpg",
+    "read_time": "2026-12-25T02:02:26",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53430,
+      "timestamp": "2026-12-25T02:02:39"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-25T02:02:38",
+      "download_attempts": 0
+    },
+    "full_text": "小狗跪着接爹给你的圣诞节礼物\n #健身男 #S #主人爹 #小狗 https://t.co/m4ajMMmYJe",
+    "publish_time": "2026-12-25T01:51:43"
+  },
+  {
+    "tweet_id": "2136157891925057671",
+    "file_name": "HaUoRY1WEAA3K5x.jpg",
+    "user": {
+      "screen_name": "chen986903",
+      "name": "chen"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaUoRY1WEAA3K5x.jpg",
+    "read_time": "2026-12-25T02:02:26",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53431,
+      "timestamp": "2026-12-25T02:02:39"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-25T02:02:38",
+      "download_attempts": 0
+    },
+    "full_text": "小狗跪着接爹给你的圣诞节礼物\n #健身男 #S #主人爹 #小狗 https://t.co/m4ajMMmYJe",
+    "publish_time": "2026-12-25T01:51:43"
   }
 ]
