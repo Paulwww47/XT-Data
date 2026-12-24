@@ -2635,19 +2635,17 @@
     "media_type": "videos",
     "url": "https://video.twimg.com/amplify_video/2135988189945049088/vid/avc1/720x1280/7XhhY7XWFygWJHWf.mp4?tag=14",
     "read_time": "2026-12-24T15:02:36",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "urllib3 HTTPError ('Connection aborted.', TimeoutError('The write operation timed out'))",
-      "timestamp": "2026-12-24T15:03:11",
-      "notification_sent": false
+      "success": true,
+      "message_id": 53275,
+      "timestamp": "2026-12-24T16:02:37"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 2.12,
-      "timestamp": "2026-12-24T15:02:51",
+      "timestamp": "2026-12-24T16:02:33",
       "download_attempts": 0
     },
     "full_text": "昨晚没忍住，炫了牛肉包、菠萝鸡腿堡、炸鸡汉堡、四个烤串、老麻抄手、四个坚果桃酥早。 #猪瘾 #熊猴 https://t.co/Swga9IlgYq",
@@ -2730,5 +2728,317 @@
     },
     "full_text": "平安夜怎么过？ https://t.co/i2d25LcGxf",
     "publish_time": "2026-12-24T14:51:24"
+  },
+  {
+    "tweet_id": "2135994701203546548",
+    "file_name": "kxKwHyKanNmREEh3.mp4",
+    "user": {
+      "screen_name": "Dx200311",
+      "name": "Dx"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2135994677744799744/vid/avc1/960x720/kxKwHyKanNmREEh3.mp4?tag=29",
+    "read_time": "2026-12-24T16:02:33",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53276,
+      "timestamp": "2026-12-24T16:02:39"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.1,
+      "timestamp": "2026-12-24T16:02:37",
+      "download_attempts": 0
+    },
+    "full_text": "我是碳水大王🍺（同款衣服👕在橱窗，深圳） https://t.co/p4eEJKh2bI",
+    "publish_time": "2026-12-24T15:03:16"
+  },
+  {
+    "tweet_id": "2135998873885876496",
+    "file_name": "HaSXpqLaMAAAmFu.jpg",
+    "user": {
+      "screen_name": "Finnrixzg",
+      "name": "Finn仔"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaSXpqLaMAAAmFu.jpg",
+    "read_time": "2026-12-24T16:02:33",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53277,
+      "timestamp": "2026-12-24T16:02:40"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-24T16:02:39",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/Zhd0nRPeOs",
+    "publish_time": "2026-12-24T15:19:51"
+  },
+  {
+    "tweet_id": "2136001405211283868",
+    "file_name": "HaSZ9A2bYAAOasT.jpg",
+    "user": {
+      "screen_name": "Big_straight_H",
+      "name": "荒"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaSZ9A2bYAAOasT.jpg",
+    "read_time": "2026-12-24T16:02:33",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53278,
+      "timestamp": "2026-12-24T16:02:41"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.21,
+      "timestamp": "2026-12-24T16:02:40",
+      "download_attempts": 0
+    },
+    "full_text": "阿公是時間管理大師？ https://t.co/K9jMpNKREl",
+    "publish_time": "2026-12-24T15:29:54"
+  },
+  {
+    "tweet_id": "2136004048142901594",
+    "file_name": "HaScVqZbsAAop3k.jpg",
+    "user": {
+      "screen_name": "Domenico8820",
+      "name": "domenico"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaScVqZbsAAop3k.jpg",
+    "read_time": "2026-12-24T16:02:33",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53279,
+      "timestamp": "2026-12-24T16:02:43"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.24,
+      "timestamp": "2026-12-24T16:02:41",
+      "download_attempts": 0
+    },
+    "full_text": "喜欢闲逛 https://t.co/1uvJCvQakH",
+    "publish_time": "2026-12-24T15:40:24"
+  },
+  {
+    "tweet_id": "2136004048142901594",
+    "file_name": "HaScVqWa4AAApuK.jpg",
+    "user": {
+      "screen_name": "Domenico8820",
+      "name": "domenico"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaScVqWa4AAApuK.jpg",
+    "read_time": "2026-12-24T16:02:33",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53280,
+      "timestamp": "2026-12-24T16:02:43"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.29,
+      "timestamp": "2026-12-24T16:02:41",
+      "download_attempts": 0
+    },
+    "full_text": "喜欢闲逛 https://t.co/1uvJCvQakH",
+    "publish_time": "2026-12-24T15:40:24"
+  },
+  {
+    "tweet_id": "2136004048142901594",
+    "file_name": "HaScVnIbYAAuoEf.jpg",
+    "user": {
+      "screen_name": "Domenico8820",
+      "name": "domenico"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaScVnIbYAAuoEf.jpg",
+    "read_time": "2026-12-24T16:02:33",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53281,
+      "timestamp": "2026-12-24T16:02:43"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.19,
+      "timestamp": "2026-12-24T16:02:42",
+      "download_attempts": 0
+    },
+    "full_text": "喜欢闲逛 https://t.co/1uvJCvQakH",
+    "publish_time": "2026-12-24T15:40:24"
+  },
+  {
+    "tweet_id": "2136004048142901594",
+    "file_name": "HaScVqXbQAAQJqG.jpg",
+    "user": {
+      "screen_name": "Domenico8820",
+      "name": "domenico"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaScVqXbQAAQJqG.jpg",
+    "read_time": "2026-12-24T16:02:33",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53282,
+      "timestamp": "2026-12-24T16:02:43"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-24T16:02:42",
+      "download_attempts": 0
+    },
+    "full_text": "喜欢闲逛 https://t.co/1uvJCvQakH",
+    "publish_time": "2026-12-24T15:40:24"
+  },
+  {
+    "tweet_id": "2136004398027595793",
+    "file_name": "HaScq6XbIAAmehm.jpg",
+    "user": {
+      "screen_name": "yi_cheng116688",
+      "name": "小一丞"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaScq6XbIAAmehm.jpg",
+    "read_time": "2026-12-24T16:02:33",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53283,
+      "timestamp": "2026-12-24T16:02:45"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.25,
+      "timestamp": "2026-12-24T16:02:43",
+      "download_attempts": 0
+    },
+    "full_text": "10 https://t.co/QckEQ9uJvI",
+    "publish_time": "2026-12-24T15:41:48"
+  },
+  {
+    "tweet_id": "2136004398027595793",
+    "file_name": "HaScq6caEAAaT_Q.jpg",
+    "user": {
+      "screen_name": "yi_cheng116688",
+      "name": "小一丞"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaScq6caEAAaT_Q.jpg",
+    "read_time": "2026-12-24T16:02:33",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53284,
+      "timestamp": "2026-12-24T16:02:45"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.23,
+      "timestamp": "2026-12-24T16:02:44",
+      "download_attempts": 0
+    },
+    "full_text": "10 https://t.co/QckEQ9uJvI",
+    "publish_time": "2026-12-24T15:41:48"
+  },
+  {
+    "tweet_id": "2136004398027595793",
+    "file_name": "HaScq7AaoAAKfQ9.jpg",
+    "user": {
+      "screen_name": "yi_cheng116688",
+      "name": "小一丞"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaScq7AaoAAKfQ9.jpg",
+    "read_time": "2026-12-24T16:02:33",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53285,
+      "timestamp": "2026-12-24T16:02:45"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2026-12-24T16:02:44",
+      "download_attempts": 0
+    },
+    "full_text": "10 https://t.co/QckEQ9uJvI",
+    "publish_time": "2026-12-24T15:41:48"
+  },
+  {
+    "tweet_id": "2136004398027595793",
+    "file_name": "HaScq6bbUAAzEy-.jpg",
+    "user": {
+      "screen_name": "yi_cheng116688",
+      "name": "小一丞"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaScq6bbUAAzEy-.jpg",
+    "read_time": "2026-12-24T16:02:33",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53286,
+      "timestamp": "2026-12-24T16:02:45"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.22,
+      "timestamp": "2026-12-24T16:02:44",
+      "download_attempts": 0
+    },
+    "full_text": "10 https://t.co/QckEQ9uJvI",
+    "publish_time": "2026-12-24T15:41:48"
+  },
+  {
+    "tweet_id": "2136008404036432330",
+    "file_name": "HaSgTvDW8AAAj--.jpg",
+    "user": {
+      "screen_name": "Gaiwodefkpb",
+      "name": "Gaiwode该我的"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaSgTvDW8AAAj--.jpg",
+    "read_time": "2026-12-24T16:02:33",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53287,
+      "timestamp": "2026-12-24T16:02:46"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.06,
+      "timestamp": "2026-12-24T16:02:45",
+      "download_attempts": 0
+    },
+    "full_text": "记者采访190模特帅哥\n#记者采访 #温柔眼神 #帅哥 https://t.co/2CyDYHUvYL",
+    "publish_time": "2026-12-24T15:57:43"
   }
 ]
