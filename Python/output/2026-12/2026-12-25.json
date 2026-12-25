@@ -3072,6 +3072,32 @@
     "publish_time": "2026-12-25T17:02:53"
   },
   {
+    "tweet_id": "2136387228117135428",
+    "file_name": "f3qg5z0f2cv3oruf.mp4",
+    "user": {
+      "screen_name": "riandimoch5",
+      "name": "黑布溜丘"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136387195565182977/vid/avc1/720x720/f3qg5z0f2cv3oruf.mp4?tag=29",
+    "read_time": "2026-12-26T01:03:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53597,
+      "timestamp": "2026-12-26T01:03:57"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 2.24,
+      "timestamp": "2026-12-26T01:03:53",
+      "download_attempts": 0
+    },
+    "full_text": "硬凹出来1️⃣下腹肌 https://t.co/xrKlRaZ8wG",
+    "publish_time": "2026-12-25T17:03:01"
+  },
+  {
     "tweet_id": "2136392404882386999",
     "file_name": "HaX9jJ3aMAADOCl.jpg",
     "user": {
@@ -4673,7 +4699,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (104.95MB > 50.00MB)",
       "timestamp": "2026-12-26T00:02:26",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
