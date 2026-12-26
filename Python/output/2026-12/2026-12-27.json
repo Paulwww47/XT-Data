@@ -700,5 +700,219 @@
     },
     "full_text": "冬天就得把自己包裹起来 https://t.co/kBt4fIcCYw",
     "publish_time": "2026-12-27T02:10:23"
+  },
+  {
+    "tweet_id": "2136905514374328600",
+    "file_name": "pdWXXYKqEjXA4Skk.mp4",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136905271524167680/vid/avc1/720x1280/pdWXXYKqEjXA4Skk.mp4?tag=29",
+    "read_time": "2026-12-27T04:02:24",
+    "is_uploaded": false,
+    "upload_info": {
+      "success": false,
+      "error_type": "file_too_large",
+      "message": "videos大小超标 (53.58MB > 50.00MB)",
+      "timestamp": "2026-12-27T04:02:29",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
+    "download_info": {
+      "success": true,
+      "size_mb": 53.58,
+      "timestamp": "2026-12-27T04:02:29",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/mrNkrZWca0",
+    "publish_time": "2026-12-27T03:22:31"
+  },
+  {
+    "tweet_id": "2136906244934000678",
+    "file_name": "4nkNvkeHi4V0HkFb.mp4",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136905782964977666/vid/avc1/720x1280/4nkNvkeHi4V0HkFb.mp4?tag=29",
+    "read_time": "2026-12-27T04:02:24",
+    "is_uploaded": false,
+    "upload_info": {
+      "success": false,
+      "error_type": "file_too_large",
+      "message": "videos大小超标 (101.79MB > 50.00MB)",
+      "timestamp": "2026-12-27T04:02:38",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
+    "download_info": {
+      "success": true,
+      "size_mb": 101.79,
+      "timestamp": "2026-12-27T04:02:38",
+      "download_attempts": 0
+    },
+    "full_text": "骚熊历险记 https://t.co/pM8sno2E0t",
+    "publish_time": "2026-12-27T03:25:25"
+  },
+  {
+    "tweet_id": "2136906703140798503",
+    "file_name": "Xffa-nr1bYkvfSIS.mp4",
+    "user": {
+      "screen_name": "XiaoshengwudiS",
+      "name": "陈大圣"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136906635423674368/vid/avc1/720x1280/Xffa-nr1bYkvfSIS.mp4?tag=29",
+    "read_time": "2026-12-27T04:02:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53854,
+      "timestamp": "2026-12-27T04:02:42"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 2.46,
+      "timestamp": "2026-12-27T04:02:38",
+      "download_attempts": 0
+    },
+    "full_text": "刚设完 还是这么硬 是不是还可以继续来一发 https://t.co/uAI0nSQiF8",
+    "publish_time": "2026-12-27T03:27:14"
+  },
+  {
+    "tweet_id": "2136906703140798503",
+    "file_name": "JaGW5NVGz4eSLFj8.mp4",
+    "user": {
+      "screen_name": "XiaoshengwudiS",
+      "name": "陈大圣"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136906635474071552/vid/avc1/720x1280/JaGW5NVGz4eSLFj8.mp4?tag=29",
+    "read_time": "2026-12-27T04:02:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53855,
+      "timestamp": "2026-12-27T04:02:42"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 2.37,
+      "timestamp": "2026-12-27T04:02:38",
+      "download_attempts": 0
+    },
+    "full_text": "刚设完 还是这么硬 是不是还可以继续来一发 https://t.co/uAI0nSQiF8",
+    "publish_time": "2026-12-27T03:27:14"
+  },
+  {
+    "tweet_id": "2136907085489324522",
+    "file_name": "HafRpolXgAA_dTW.jpg",
+    "user": {
+      "screen_name": "Mr_lurespace",
+      "name": "Jason Falon"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HafRpolXgAA_dTW.jpg",
+    "read_time": "2026-12-27T04:02:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53856,
+      "timestamp": "2026-12-27T04:02:45"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-27T04:02:43",
+      "download_attempts": 0
+    },
+    "full_text": "痒 wanna https://t.co/SIENHel60U",
+    "publish_time": "2026-12-27T03:28:45"
+  },
+  {
+    "tweet_id": "2136907085489324522",
+    "file_name": "HafRp_KXYAI_DN1.jpg",
+    "user": {
+      "screen_name": "Mr_lurespace",
+      "name": "Jason Falon"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HafRp_KXYAI_DN1.jpg",
+    "read_time": "2026-12-27T04:02:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53857,
+      "timestamp": "2026-12-27T04:02:45"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-27T04:02:43",
+      "download_attempts": 0
+    },
+    "full_text": "痒 wanna https://t.co/SIENHel60U",
+    "publish_time": "2026-12-27T03:28:45"
+  },
+  {
+    "tweet_id": "2136907085489324522",
+    "file_name": "HafRqe9XMAA4YSK.jpg",
+    "user": {
+      "screen_name": "Mr_lurespace",
+      "name": "Jason Falon"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HafRqe9XMAA4YSK.jpg",
+    "read_time": "2026-12-27T04:02:24",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53858,
+      "timestamp": "2026-12-27T04:02:45"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-27T04:02:43",
+      "download_attempts": 0
+    },
+    "full_text": "痒 wanna https://t.co/SIENHel60U",
+    "publish_time": "2026-12-27T03:28:45"
+  },
+  {
+    "tweet_id": "2136907185292706003",
+    "file_name": "h8_eSSev_VplH7TI.mp4",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136906631061671936/vid/avc1/720x1280/h8_eSSev_VplH7TI.mp4?tag=29",
+    "read_time": "2026-12-27T04:02:24",
+    "is_uploaded": false,
+    "upload_info": {
+      "success": false,
+      "error_type": "file_too_large",
+      "message": "videos大小超标 (146.58MB > 50.00MB)",
+      "timestamp": "2026-12-27T04:02:57",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
+    "download_info": {
+      "success": true,
+      "size_mb": 146.58,
+      "timestamp": "2026-12-27T04:02:57",
+      "download_attempts": 0
+    },
+    "full_text": "骚🐶很配合 https://t.co/QBveVnJR2D",
+    "publish_time": "2026-12-27T03:29:09"
   }
 ]
