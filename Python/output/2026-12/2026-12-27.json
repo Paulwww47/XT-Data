@@ -674,5 +674,31 @@
     },
     "full_text": "这两年总有种强迫外向的不正常感… https://t.co/GufgJmO3Br",
     "publish_time": "2026-12-27T01:56:15"
+  },
+  {
+    "tweet_id": "2136887361242112201",
+    "file_name": "0qEmvzp2A7mkWcjC.mp4",
+    "user": {
+      "screen_name": "Lukeyns",
+      "name": "熊z"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136887199568453632/vid/avc1/720x1280/0qEmvzp2A7mkWcjC.mp4?tag=29",
+    "read_time": "2026-12-27T03:02:38",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53853,
+      "timestamp": "2026-12-27T03:02:42"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 2.25,
+      "timestamp": "2026-12-27T03:02:39",
+      "download_attempts": 0
+    },
+    "full_text": "冬天就得把自己包裹起来 https://t.co/kBt4fIcCYw",
+    "publish_time": "2026-12-27T02:10:23"
   }
 ]
