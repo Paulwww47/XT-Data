@@ -717,7 +717,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (53.58MB > 50.00MB)",
       "timestamp": "2026-12-27T04:02:29",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -745,7 +745,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (101.79MB > 50.00MB)",
       "timestamp": "2026-12-27T04:02:38",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -903,7 +903,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (146.58MB > 50.00MB)",
       "timestamp": "2026-12-27T04:02:57",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -914,5 +914,577 @@
     },
     "full_text": "骚🐶很配合 https://t.co/QBveVnJR2D",
     "publish_time": "2026-12-27T03:29:09"
+  },
+  {
+    "tweet_id": "2136920591798239548",
+    "file_name": "Hafd66-bQAAbjON.jpg",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Hafd66-bQAAbjON.jpg",
+    "read_time": "2026-12-27T05:04:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53869,
+      "timestamp": "2026-12-27T05:04:12"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.06,
+      "timestamp": "2026-12-27T05:04:08",
+      "download_attempts": 0
+    },
+    "full_text": "时长2:07 https://t.co/L3HDSl5AcA",
+    "publish_time": "2026-12-27T04:22:25"
+  },
+  {
+    "tweet_id": "2136920591798239548",
+    "file_name": "6Ngl1uyI3X0P-fWC.mp4",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136920552535420928/vid/avc1/720x1280/6Ngl1uyI3X0P-fWC.mp4?tag=29",
+    "read_time": "2026-12-27T05:04:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53870,
+      "timestamp": "2026-12-27T05:04:12"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.2,
+      "timestamp": "2026-12-27T05:04:09",
+      "download_attempts": 0
+    },
+    "full_text": "时长2:07 https://t.co/L3HDSl5AcA",
+    "publish_time": "2026-12-27T04:22:25"
+  },
+  {
+    "tweet_id": "2136921018191229304",
+    "file_name": "HafePhEaMAAUqDz.jpg",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HafePhEaMAAUqDz.jpg",
+    "read_time": "2026-12-27T05:04:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53871,
+      "timestamp": "2026-12-27T05:04:16"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-27T05:04:12",
+      "download_attempts": 0
+    },
+    "full_text": "时长7:50 https://t.co/YoTeurVNJl",
+    "publish_time": "2026-12-27T04:24:07"
+  },
+  {
+    "tweet_id": "2136921018191229304",
+    "file_name": "e8JpgvsL9nEKroju.mp4",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136920906392096768/vid/avc1/720x1280/e8JpgvsL9nEKroju.mp4?tag=29",
+    "read_time": "2026-12-27T05:04:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53872,
+      "timestamp": "2026-12-27T05:04:16"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 16.8,
+      "timestamp": "2026-12-27T05:04:14",
+      "download_attempts": 0
+    },
+    "full_text": "时长7:50 https://t.co/YoTeurVNJl",
+    "publish_time": "2026-12-27T04:24:07"
+  },
+  {
+    "tweet_id": "2136921279873929620",
+    "file_name": "HafehYeaUAAVyZa.jpg",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HafehYeaUAAVyZa.jpg",
+    "read_time": "2026-12-27T05:04:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53873,
+      "timestamp": "2026-12-27T05:04:20"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-27T05:04:16",
+      "download_attempts": 0
+    },
+    "full_text": "时长17:26 https://t.co/aO6Y63o93Z",
+    "publish_time": "2026-12-27T04:25:09"
+  },
+  {
+    "tweet_id": "2136921279873929620",
+    "file_name": "7KErd3T8Tmu1B2I8.mp4",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136921213318619136/vid/avc1/720x1280/7KErd3T8Tmu1B2I8.mp4?tag=29",
+    "read_time": "2026-12-27T05:04:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53874,
+      "timestamp": "2026-12-27T05:04:20"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 9.53,
+      "timestamp": "2026-12-27T05:04:17",
+      "download_attempts": 0
+    },
+    "full_text": "时长17:26 https://t.co/aO6Y63o93Z",
+    "publish_time": "2026-12-27T04:25:09"
+  },
+  {
+    "tweet_id": "2136921624054247443",
+    "file_name": "Hafe1Hka4AA_Bh0.jpg",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Hafe1Hka4AA_Bh0.jpg",
+    "read_time": "2026-12-27T05:04:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53875,
+      "timestamp": "2026-12-27T05:04:23"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.05,
+      "timestamp": "2026-12-27T05:04:20",
+      "download_attempts": 0
+    },
+    "full_text": "时长6:51 https://t.co/jQRz1RXgZ3",
+    "publish_time": "2026-12-27T04:26:31"
+  },
+  {
+    "tweet_id": "2136921624054247443",
+    "file_name": "1u-Yg1-V25RPOGQQ.mp4",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136921552390397952/vid/avc1/720x1280/1u-Yg1-V25RPOGQQ.mp4?tag=29",
+    "read_time": "2026-12-27T05:04:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53876,
+      "timestamp": "2026-12-27T05:04:23"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 9.9,
+      "timestamp": "2026-12-27T05:04:21",
+      "download_attempts": 0
+    },
+    "full_text": "时长6:51 https://t.co/jQRz1RXgZ3",
+    "publish_time": "2026-12-27T04:26:31"
+  },
+  {
+    "tweet_id": "2136921996911141166",
+    "file_name": "HaffK5zbEAAo1nM.jpg",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaffK5zbEAAo1nM.jpg",
+    "read_time": "2026-12-27T05:04:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53877,
+      "timestamp": "2026-12-27T05:04:27"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.05,
+      "timestamp": "2026-12-27T05:04:23",
+      "download_attempts": 0
+    },
+    "full_text": "时长8:04 https://t.co/EpSOpjv62m",
+    "publish_time": "2026-12-27T04:28:00"
+  },
+  {
+    "tweet_id": "2136921996911141166",
+    "file_name": "goY7sDvz30QFwo2e.mp4",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136921926627184640/vid/avc1/720x1280/goY7sDvz30QFwo2e.mp4?tag=29",
+    "read_time": "2026-12-27T05:04:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53878,
+      "timestamp": "2026-12-27T05:04:27"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 9.05,
+      "timestamp": "2026-12-27T05:04:24",
+      "download_attempts": 0
+    },
+    "full_text": "时长8:04 https://t.co/EpSOpjv62m",
+    "publish_time": "2026-12-27T04:28:00"
+  },
+  {
+    "tweet_id": "2136922313484542091",
+    "file_name": "Haffd_HbwAAGlPR.jpg",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Haffd_HbwAAGlPR.jpg",
+    "read_time": "2026-12-27T05:04:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53879,
+      "timestamp": "2026-12-27T05:04:30"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.03,
+      "timestamp": "2026-12-27T05:04:27",
+      "download_attempts": 0
+    },
+    "full_text": "时长：7:41 https://t.co/bmM3WGVGqg",
+    "publish_time": "2026-12-27T04:29:16"
+  },
+  {
+    "tweet_id": "2136922313484542091",
+    "file_name": "Dvlq4P_3fWLkNye9.mp4",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136922254479126528/vid/avc1/1280x720/Dvlq4P_3fWLkNye9.mp4?tag=29",
+    "read_time": "2026-12-27T05:04:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53880,
+      "timestamp": "2026-12-27T05:04:30"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 9.62,
+      "timestamp": "2026-12-27T05:04:28",
+      "download_attempts": 0
+    },
+    "full_text": "时长：7:41 https://t.co/bmM3WGVGqg",
+    "publish_time": "2026-12-27T04:29:16"
+  },
+  {
+    "tweet_id": "2136924051759390855",
+    "file_name": "HafhAqOawAEY1zz.jpg",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HafhAqOawAEY1zz.jpg",
+    "read_time": "2026-12-27T05:04:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53881,
+      "timestamp": "2026-12-27T05:04:34"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.05,
+      "timestamp": "2026-12-27T05:04:30",
+      "download_attempts": 0
+    },
+    "full_text": "时长14:49 https://t.co/hkoeVZt1Az",
+    "publish_time": "2026-12-27T04:36:10"
+  },
+  {
+    "tweet_id": "2136924051759390855",
+    "file_name": "PXeORPlnjaBTS18V.mp4",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136923949720289280/vid/avc1/720x1280/PXeORPlnjaBTS18V.mp4?tag=29",
+    "read_time": "2026-12-27T05:04:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53882,
+      "timestamp": "2026-12-27T05:04:34"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 16.17,
+      "timestamp": "2026-12-27T05:04:31",
+      "download_attempts": 0
+    },
+    "full_text": "时长14:49 https://t.co/hkoeVZt1Az",
+    "publish_time": "2026-12-27T04:36:10"
+  },
+  {
+    "tweet_id": "2136924936677855692",
+    "file_name": "HafhqFbbUAAtagp.jpg",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HafhqFbbUAAtagp.jpg",
+    "read_time": "2026-12-27T05:04:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53883,
+      "timestamp": "2026-12-27T05:04:37"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.04,
+      "timestamp": "2026-12-27T05:04:34",
+      "download_attempts": 0
+    },
+    "full_text": "时长6:01 https://t.co/1XJbP1ne8F",
+    "publish_time": "2026-12-27T04:39:41"
+  },
+  {
+    "tweet_id": "2136924936677855692",
+    "file_name": "0WLZUbCL_OBOgmje.mp4",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136924661351153664/vid/avc1/720x1280/0WLZUbCL_OBOgmje.mp4?tag=29",
+    "read_time": "2026-12-27T05:04:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53884,
+      "timestamp": "2026-12-27T05:04:37"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 11.34,
+      "timestamp": "2026-12-27T05:04:35",
+      "download_attempts": 0
+    },
+    "full_text": "时长6:01 https://t.co/1XJbP1ne8F",
+    "publish_time": "2026-12-27T04:39:41"
+  },
+  {
+    "tweet_id": "2136925684597653615",
+    "file_name": "HaficOVaQAAL9uz.jpg",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaficOVaQAAL9uz.jpg",
+    "read_time": "2026-12-27T05:04:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53885,
+      "timestamp": "2026-12-27T05:04:41"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.06,
+      "timestamp": "2026-12-27T05:04:37",
+      "download_attempts": 0
+    },
+    "full_text": "时长9:06 https://t.co/a9ILtkin32",
+    "publish_time": "2026-12-27T04:42:40"
+  },
+  {
+    "tweet_id": "2136925684597653615",
+    "file_name": "1BpBkjqQli6Uxjt3.mp4",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136925522722770944/vid/avc1/720x1280/1BpBkjqQli6Uxjt3.mp4?tag=29",
+    "read_time": "2026-12-27T05:04:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53886,
+      "timestamp": "2026-12-27T05:04:41"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 16.81,
+      "timestamp": "2026-12-27T05:04:38",
+      "download_attempts": 0
+    },
+    "full_text": "时长9:06 https://t.co/a9ILtkin32",
+    "publish_time": "2026-12-27T04:42:40"
+  },
+  {
+    "tweet_id": "2136926728820047884",
+    "file_name": "HafjdjSbUAAHeU1.jpg",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HafjdjSbUAAHeU1.jpg",
+    "read_time": "2026-12-27T05:04:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53887,
+      "timestamp": "2026-12-27T05:04:44"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.05,
+      "timestamp": "2026-12-27T05:04:41",
+      "download_attempts": 0
+    },
+    "full_text": "时长4:09 https://t.co/F6AJuJda5x",
+    "publish_time": "2026-12-27T04:46:48"
+  },
+  {
+    "tweet_id": "2136926728820047884",
+    "file_name": "EmAvPHwLRDdBrtd8.mp4",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136926645055528961/vid/avc1/720x1270/EmAvPHwLRDdBrtd8.mp4?tag=29",
+    "read_time": "2026-12-27T05:04:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53888,
+      "timestamp": "2026-12-27T05:04:44"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 9.04,
+      "timestamp": "2026-12-27T05:04:42",
+      "download_attempts": 0
+    },
+    "full_text": "时长4:09 https://t.co/F6AJuJda5x",
+    "publish_time": "2026-12-27T04:46:48"
+  },
+  {
+    "tweet_id": "2136927259839852989",
+    "file_name": "Hafj9glaYAAnfYW.jpg",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Hafj9glaYAAnfYW.jpg",
+    "read_time": "2026-12-27T05:04:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53889,
+      "timestamp": "2026-12-27T05:04:49"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.03,
+      "timestamp": "2026-12-27T05:04:44",
+      "download_attempts": 0
+    },
+    "full_text": "时长8:14 https://t.co/rlpBvvVxJ6",
+    "publish_time": "2026-12-27T04:48:55"
+  },
+  {
+    "tweet_id": "2136927259839852989",
+    "file_name": "qlEMJPiRto31vFKT.mp4",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136927194069037056/vid/avc1/788x720/qlEMJPiRto31vFKT.mp4?tag=29",
+    "read_time": "2026-12-27T05:04:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53890,
+      "timestamp": "2026-12-27T05:04:49"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 7.53,
+      "timestamp": "2026-12-27T05:04:45",
+      "download_attempts": 0
+    },
+    "full_text": "时长8:14 https://t.co/rlpBvvVxJ6",
+    "publish_time": "2026-12-27T04:48:55"
   }
 ]
