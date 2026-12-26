@@ -966,5 +966,45 @@
     "tweetUrl": "https://x.com/eric_kk97/status/2136670249005330479",
     "fullText": "https://t.co/6qB27owxiN",
     "publishTime": "2026-12-26T11:47:39"
+  },
+  {
+    "user": {
+      "screenName": "_woshijiangouy",
+      "name": "."
+    },
+    "images": [],
+    "videos": [],
+    "expandUrls": [],
+    "tweetUrl": "https://x.com/_woshijiangouy/status/2136681163939053738",
+    "fullText": "\"在书店发现了一本好书，打算拿回家慢慢阅读。\"",
+    "publishTime": "2026-12-26T12:31:01"
+  },
+  {
+    "user": {
+      "screenName": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "images": [
+      "https://pbs.twimg.com/media/HacHSNsakAAijNc.jpg"
+    ],
+    "videos": [],
+    "expandUrls": [],
+    "tweetUrl": "https://x.com/eric_kk97/status/2136684564223549528",
+    "fullText": "dongwonbin https://t.co/MOdMw3Psfi",
+    "publishTime": "2026-12-26T12:44:32"
+  },
+  {
+    "user": {
+      "screenName": "sx84604818",
+      "name": "Rexsonic Man+ suits & socks"
+    },
+    "images": [],
+    "videos": [
+      "https://video.twimg.com/amplify_video/2136686147237720064/vid/avc1/1280x610/IucdGNPImnOVmveU.mp4?tag=29"
+    ],
+    "expandUrls": [],
+    "tweetUrl": "https://x.com/sx84604818/status/2136686174572077531",
+    "fullText": "👔西裝愛好者👔 https://t.co/uH7mZ5kODn",
+    "publishTime": "2026-12-26T12:50:56"
   }
 ]
