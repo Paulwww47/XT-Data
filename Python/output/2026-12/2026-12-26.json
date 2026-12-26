@@ -5085,7 +5085,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (78.82MB > 50.00MB)",
       "timestamp": "2026-12-26T22:04:27",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -5408,5 +5408,395 @@
     },
     "full_text": "早起洗脸 https://t.co/Eg9MGmY0cb",
     "publish_time": "2026-12-26T21:55:15"
+  },
+  {
+    "tweet_id": "2136826148088910111",
+    "file_name": "HaeIDaNaIAA_sev.jpg",
+    "user": {
+      "screen_name": "Big_straight_H",
+      "name": "荒"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaeIDaNaIAA_sev.jpg",
+    "read_time": "2026-12-26T23:02:57",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53807,
+      "timestamp": "2026-12-26T23:03:01"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-26T23:02:58",
+      "download_attempts": 0
+    },
+    "full_text": "X vs  Instagram\n\nPS. 拍完片怎麼還那麼硬🥵 https://t.co/bpw1zjeVKF",
+    "publish_time": "2026-12-26T22:07:08"
+  },
+  {
+    "tweet_id": "2136826148088910111",
+    "file_name": "HaeIDaMbMAArklP.jpg",
+    "user": {
+      "screen_name": "Big_straight_H",
+      "name": "荒"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaeIDaMbMAArklP.jpg",
+    "read_time": "2026-12-26T23:02:57",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53808,
+      "timestamp": "2026-12-26T23:03:01"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.18,
+      "timestamp": "2026-12-26T23:02:58",
+      "download_attempts": 0
+    },
+    "full_text": "X vs  Instagram\n\nPS. 拍完片怎麼還那麼硬🥵 https://t.co/bpw1zjeVKF",
+    "publish_time": "2026-12-26T22:07:08"
+  },
+  {
+    "tweet_id": "2136828163355554154",
+    "file_name": "HaeJ4N6bYAAcZid.jpg",
+    "user": {
+      "screen_name": "Yeah__0304",
+      "name": "🥥Yeah."
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaeJ4N6bYAAcZid.jpg",
+    "read_time": "2026-12-26T23:02:57",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53809,
+      "timestamp": "2026-12-26T23:03:04"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2026-12-26T23:03:01",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/iYytpXj6qF",
+    "publish_time": "2026-12-26T22:15:09"
+  },
+  {
+    "tweet_id": "2136828163355554154",
+    "file_name": "HaeJ4N-bwAAzd4R.jpg",
+    "user": {
+      "screen_name": "Yeah__0304",
+      "name": "🥥Yeah."
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaeJ4N-bwAAzd4R.jpg",
+    "read_time": "2026-12-26T23:02:57",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53810,
+      "timestamp": "2026-12-26T23:03:04"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-26T23:03:01",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/iYytpXj6qF",
+    "publish_time": "2026-12-26T22:15:09"
+  },
+  {
+    "tweet_id": "2136831757567856760",
+    "file_name": "HaeNJh3bYAAtn0r.jpg",
+    "user": {
+      "screen_name": "richy135355",
+      "name": "小黑"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaeNJh3bYAAtn0r.jpg",
+    "read_time": "2026-12-26T23:02:57",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53811,
+      "timestamp": "2026-12-26T23:03:06"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-26T23:03:04",
+      "download_attempts": 0
+    },
+    "full_text": "跨年和对象去大连有什么推荐的（正经的） https://t.co/DEmbzn7VD4",
+    "publish_time": "2026-12-26T22:29:26"
+  },
+  {
+    "tweet_id": "2136831757567856760",
+    "file_name": "HaeNJh1akAA0vGl.jpg",
+    "user": {
+      "screen_name": "richy135355",
+      "name": "小黑"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaeNJh1akAA0vGl.jpg",
+    "read_time": "2026-12-26T23:02:57",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53812,
+      "timestamp": "2026-12-26T23:03:06"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-26T23:03:04",
+      "download_attempts": 0
+    },
+    "full_text": "跨年和对象去大连有什么推荐的（正经的） https://t.co/DEmbzn7VD4",
+    "publish_time": "2026-12-26T22:29:26"
+  },
+  {
+    "tweet_id": "2136833529707430127",
+    "file_name": "HaeOw4LaIAAdjxM.jpg",
+    "user": {
+      "screen_name": "SKXilanJ0220",
+      "name": "京东"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaeOw4LaIAAdjxM.jpg",
+    "read_time": "2026-12-26T23:02:57",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53813,
+      "timestamp": "2026-12-26T23:03:07"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-26T23:03:06",
+      "download_attempts": 0
+    },
+    "full_text": "啊 喂我 https://t.co/viNOVLnLHc",
+    "publish_time": "2026-12-26T22:36:28"
+  },
+  {
+    "tweet_id": "2136834803475652931",
+    "file_name": "HaeP7H6boAEiIZc.jpg",
+    "user": {
+      "screen_name": "Finnrixzg",
+      "name": "Finn仔"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaeP7H6boAEiIZc.jpg",
+    "read_time": "2026-12-26T23:02:57",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53814,
+      "timestamp": "2026-12-26T23:03:10"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-26T23:03:08",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/i81IqkdLl3",
+    "publish_time": "2026-12-26T22:41:32"
+  },
+  {
+    "tweet_id": "2136834803475652931",
+    "file_name": "HaeP7H3b0AAhTIW.jpg",
+    "user": {
+      "screen_name": "Finnrixzg",
+      "name": "Finn仔"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaeP7H3b0AAhTIW.jpg",
+    "read_time": "2026-12-26T23:02:57",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53815,
+      "timestamp": "2026-12-26T23:03:10"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.17,
+      "timestamp": "2026-12-26T23:03:08",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/i81IqkdLl3",
+    "publish_time": "2026-12-26T22:41:32"
+  },
+  {
+    "tweet_id": "2136836894285877417",
+    "file_name": "HaeR00vb0AAyIYT.jpg",
+    "user": {
+      "screen_name": "ZZZoshey",
+      "name": "小渡"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaeR00vb0AAyIYT.jpg",
+    "read_time": "2026-12-26T23:02:57",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53816,
+      "timestamp": "2026-12-26T23:03:11"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-26T23:03:10",
+      "download_attempts": 0
+    },
+    "full_text": "藏好了礼物 https://t.co/ciBYtfMioi",
+    "publish_time": "2026-12-26T22:49:50"
+  },
+  {
+    "tweet_id": "2136836971964350723",
+    "file_name": "HKylbauJJIl0X6wp.mp4",
+    "user": {
+      "screen_name": "FOXBLACKTOP",
+      "name": "茄野"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2136836839151669248/vid/avc1/590x1280/HKylbauJJIl0X6wp.mp4?tag=29",
+    "read_time": "2026-12-26T23:02:57",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53817,
+      "timestamp": "2026-12-26T23:03:18"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 27.69,
+      "timestamp": "2026-12-26T23:03:13",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/aFPtIEH8Kn",
+    "publish_time": "2026-12-26T22:50:09"
+  },
+  {
+    "tweet_id": "2136839355323035994",
+    "file_name": "HaeUD9GagAAliYK.jpg",
+    "user": {
+      "screen_name": "zuoximuhao1111S",
+      "name": "佐夕木豪"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaeUD9GagAAliYK.jpg",
+    "read_time": "2026-12-26T23:02:57",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53818,
+      "timestamp": "2026-12-26T23:03:20"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-26T23:03:18",
+      "download_attempts": 0
+    },
+    "full_text": "深拥我暖🫂 https://t.co/LwQR0q0Ndg",
+    "publish_time": "2026-12-26T22:59:37"
+  },
+  {
+    "tweet_id": "2136839355323035994",
+    "file_name": "HaeUD9IbEAAP4nm.jpg",
+    "user": {
+      "screen_name": "zuoximuhao1111S",
+      "name": "佐夕木豪"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaeUD9IbEAAP4nm.jpg",
+    "read_time": "2026-12-26T23:02:57",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53819,
+      "timestamp": "2026-12-26T23:03:20"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-26T23:03:18",
+      "download_attempts": 0
+    },
+    "full_text": "深拥我暖🫂 https://t.co/LwQR0q0Ndg",
+    "publish_time": "2026-12-26T22:59:37"
+  },
+  {
+    "tweet_id": "2136839355323035994",
+    "file_name": "HaeUD9IaoAAwCe8.jpg",
+    "user": {
+      "screen_name": "zuoximuhao1111S",
+      "name": "佐夕木豪"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaeUD9IaoAAwCe8.jpg",
+    "read_time": "2026-12-26T23:02:57",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53820,
+      "timestamp": "2026-12-26T23:03:20"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-26T23:03:18",
+      "download_attempts": 0
+    },
+    "full_text": "深拥我暖🫂 https://t.co/LwQR0q0Ndg",
+    "publish_time": "2026-12-26T22:59:37"
+  },
+  {
+    "tweet_id": "2136839508419309713",
+    "file_name": "HaeUM0HbUAAf7Bw.jpg",
+    "user": {
+      "screen_name": "gagagalalalago",
+      "name": "嘎嘎嘎拉拉"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaeUM0HbUAAf7Bw.jpg",
+    "read_time": "2026-12-26T23:02:57",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53821,
+      "timestamp": "2026-12-26T23:03:21"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-26T23:03:20",
+      "download_attempts": 0
+    },
+    "full_text": "聖誕快樂哇哇哇 https://t.co/Z6EtYDhami",
+    "publish_time": "2026-12-26T23:00:14"
   }
 ]
