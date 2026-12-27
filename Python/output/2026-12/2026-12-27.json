@@ -3473,19 +3473,17 @@
     "media_type": "images",
     "url": "https://pbs.twimg.com/media/HahlObzbsAAQnEK.jpg",
     "read_time": "2026-12-27T15:01:48",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "[Errno 2] No such file or directory: '../downloads/HahlObzbsAAQnEK.jpg'",
-      "timestamp": "2026-12-27T16:01:53",
-      "notification_sent": false
+      "success": true,
+      "message_id": 53981,
+      "timestamp": "2026-12-27T17:02:06"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.21,
-      "timestamp": "2026-12-27T15:01:52",
+      "timestamp": "2026-12-27T17:02:03",
       "download_attempts": 0
     },
     "full_text": "上周末打卡北京东直门新 JW 万豪。\n硬件全新，大理石卫浴和室内泳池的灯光氛围都很戳审美，标志性的狮鹫雕塑配着圣诞花艺也很出片。周末 Staycation 又多了一个高分去处。\n#JWMarriott #MarriottBonvoy #酒店打卡 https://t.co/JKyB0b00sR",
@@ -3501,19 +3499,17 @@
     "media_type": "images",
     "url": "https://pbs.twimg.com/media/HahlOb2bYAARosN.jpg",
     "read_time": "2026-12-27T15:01:48",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "[Errno 2] No such file or directory: '../downloads/HahlOb2bYAARosN.jpg'",
-      "timestamp": "2026-12-27T16:01:53",
-      "notification_sent": false
+      "success": true,
+      "message_id": 53982,
+      "timestamp": "2026-12-27T17:02:06"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.17,
-      "timestamp": "2026-12-27T15:01:52",
+      "timestamp": "2026-12-27T17:02:03",
       "download_attempts": 0
     },
     "full_text": "上周末打卡北京东直门新 JW 万豪。\n硬件全新，大理石卫浴和室内泳池的灯光氛围都很戳审美，标志性的狮鹫雕塑配着圣诞花艺也很出片。周末 Staycation 又多了一个高分去处。\n#JWMarriott #MarriottBonvoy #酒店打卡 https://t.co/JKyB0b00sR",
@@ -3882,5 +3878,317 @@
     },
     "full_text": "三亚有一起跨年的吗 https://t.co/cXpFOqs6rv",
     "publish_time": "2026-12-27T15:38:43"
+  },
+  {
+    "tweet_id": "2137098224104018342",
+    "file_name": "Hah_fi3WQAA4Gt4.jpg",
+    "user": {
+      "screen_name": "wsq1998",
+      "name": "/"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Hah_fi3WQAA4Gt4.jpg",
+    "read_time": "2026-12-27T17:02:03",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53983,
+      "timestamp": "2026-12-27T17:02:07"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-27T17:02:06",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/46T7IQrysb",
+    "publish_time": "2026-12-27T16:08:16"
+  },
+  {
+    "tweet_id": "2137098266903040407",
+    "file_name": "Hah_ikMa8AAW9YK.jpg",
+    "user": {
+      "screen_name": "markma58304799",
+      "name": "MARK.xiaohui"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Hah_ikMa8AAW9YK.jpg",
+    "read_time": "2026-12-27T17:02:03",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53984,
+      "timestamp": "2026-12-27T17:02:08"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-27T17:02:07",
+      "download_attempts": 0
+    },
+    "full_text": "【双改单案例反馈】\n咱们院长做的眼睛，术后第二天也完全看得出形态\n轻微红肿技术真的太棒啦👏\n（双改单 咨询 私我） https://t.co/xeskSA59Rh",
+    "publish_time": "2026-12-27T16:08:26"
+  },
+  {
+    "tweet_id": "2137100163370103009",
+    "file_name": "HMgVQFqV3gBVH5AY.mp4",
+    "user": {
+      "screen_name": "hkm1682320",
+      "name": "修勾小柴"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2137100049071099904/vid/avc1/720x960/HMgVQFqV3gBVH5AY.mp4?tag=29",
+    "read_time": "2026-12-27T17:02:03",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53985,
+      "timestamp": "2026-12-27T17:02:12"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 4.14,
+      "timestamp": "2026-12-27T17:02:09",
+      "download_attempts": 0
+    },
+    "full_text": "🥵 https://t.co/DEZCU7iQ4w",
+    "publish_time": "2026-12-27T16:15:59"
+  },
+  {
+    "tweet_id": "2137101029921710470",
+    "file_name": "HaiCDLKbAAAFZv5.jpg",
+    "user": {
+      "screen_name": "6x3oo",
+      "name": "六六"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaiCDLKbAAAFZv5.jpg",
+    "read_time": "2026-12-27T17:02:03",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53986,
+      "timestamp": "2026-12-27T17:02:13"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.03,
+      "timestamp": "2026-12-27T17:02:12",
+      "download_attempts": 0
+    },
+    "full_text": "勇敢牛牛 https://t.co/miD81FY0o0",
+    "publish_time": "2026-12-27T16:19:25"
+  },
+  {
+    "tweet_id": "2137103882727870571",
+    "file_name": "HaiEpobagAAsurw.jpg",
+    "user": {
+      "screen_name": "Robin0227_",
+      "name": "咬彬"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaiEpobagAAsurw.jpg",
+    "read_time": "2026-12-27T17:02:03",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53987,
+      "timestamp": "2026-12-27T17:02:14"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.05,
+      "timestamp": "2026-12-27T17:02:13",
+      "download_attempts": 0
+    },
+    "full_text": "甲骨文云 4+24 真的很香，搭配 R76S 软路由延迟 170-200ms 左右，还有办法再优化一下吗？ https://t.co/rGGosQDoCL",
+    "publish_time": "2026-12-27T16:30:45"
+  },
+  {
+    "tweet_id": "2137104917613719556",
+    "file_name": "HaiFjU0akAAYTIu.jpg",
+    "user": {
+      "screen_name": "OT_SITH",
+      "name": "奥特西斯"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaiFjU0akAAYTIu.jpg",
+    "read_time": "2026-12-27T17:02:03",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53988,
+      "timestamp": "2026-12-27T17:02:16"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.15,
+      "timestamp": "2026-12-27T17:02:14",
+      "download_attempts": 0
+    },
+    "full_text": "Summer is a season that breathes heat, 🔥\n​Especially after leg training. 🦵 https://t.co/PwUZHd0hoL",
+    "publish_time": "2026-12-27T16:34:52"
+  },
+  {
+    "tweet_id": "2137104917613719556",
+    "file_name": "HaiFjuuaoAA9k7V.jpg",
+    "user": {
+      "screen_name": "OT_SITH",
+      "name": "奥特西斯"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaiFjuuaoAA9k7V.jpg",
+    "read_time": "2026-12-27T17:02:03",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53989,
+      "timestamp": "2026-12-27T17:02:16"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.24,
+      "timestamp": "2026-12-27T17:02:14",
+      "download_attempts": 0
+    },
+    "full_text": "Summer is a season that breathes heat, 🔥\n​Especially after leg training. 🦵 https://t.co/PwUZHd0hoL",
+    "publish_time": "2026-12-27T16:34:52"
+  },
+  {
+    "tweet_id": "2137104917613719556",
+    "file_name": "HaiFkiKagAAj_wU.jpg",
+    "user": {
+      "screen_name": "OT_SITH",
+      "name": "奥特西斯"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaiFkiKagAAj_wU.jpg",
+    "read_time": "2026-12-27T17:02:03",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53990,
+      "timestamp": "2026-12-27T17:02:16"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.25,
+      "timestamp": "2026-12-27T17:02:14",
+      "download_attempts": 0
+    },
+    "full_text": "Summer is a season that breathes heat, 🔥\n​Especially after leg training. 🦵 https://t.co/PwUZHd0hoL",
+    "publish_time": "2026-12-27T16:34:52"
+  },
+  {
+    "tweet_id": "2137104917613719556",
+    "file_name": "HaiFldCboAAgnaD.jpg",
+    "user": {
+      "screen_name": "OT_SITH",
+      "name": "奥特西斯"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaiFldCboAAgnaD.jpg",
+    "read_time": "2026-12-27T17:02:03",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53991,
+      "timestamp": "2026-12-27T17:02:16"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.26,
+      "timestamp": "2026-12-27T17:02:14",
+      "download_attempts": 0
+    },
+    "full_text": "Summer is a season that breathes heat, 🔥\n​Especially after leg training. 🦵 https://t.co/PwUZHd0hoL",
+    "publish_time": "2026-12-27T16:34:52"
+  },
+  {
+    "tweet_id": "2137105299937124550",
+    "file_name": "sb_hgrGKsdmFFZwZ.mp4",
+    "user": {
+      "screen_name": "Robin0227_",
+      "name": "咬彬"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2137105267775217664/vid/avc1/720x1280/sb_hgrGKsdmFFZwZ.mp4?tag=29",
+    "read_time": "2026-12-27T17:02:03",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53992,
+      "timestamp": "2026-12-27T17:02:17"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.72,
+      "timestamp": "2026-12-27T17:02:16",
+      "download_attempts": 0
+    },
+    "full_text": "GPT 6.3 Astra 帮我用 Blender 渲染了 复仇者联盟 6 毁灭博士的电影海报 https://t.co/A7vQLfuWSO",
+    "publish_time": "2026-12-27T16:36:23"
+  },
+  {
+    "tweet_id": "2137105509463609817",
+    "file_name": "HaiGId4aYAADcsM.jpg",
+    "user": {
+      "screen_name": "Big_straight_H",
+      "name": "荒"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaiGId4aYAADcsM.jpg",
+    "read_time": "2026-12-27T17:02:03",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53993,
+      "timestamp": "2026-12-27T17:02:19"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-27T17:02:18",
+      "download_attempts": 0
+    },
+    "full_text": "其實我是大I人 你信嗎？\nActually, I’m a big \"I\" (Introvert)—would you believe it? https://t.co/MFmqIRgr4R",
+    "publish_time": "2026-12-27T16:37:13"
+  },
+  {
+    "tweet_id": "2137106192606597559",
+    "file_name": "HaiGv6ra4AIROo0.jpg",
+    "user": {
+      "screen_name": "rstovey0260",
+      "name": "tutu"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaiGv6ra4AIROo0.jpg",
+    "read_time": "2026-12-27T17:02:03",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53994,
+      "timestamp": "2026-12-27T17:02:20"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.19,
+      "timestamp": "2026-12-27T17:02:19",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/7qcSCYzJNq",
+    "publish_time": "2026-12-27T16:39:56"
   }
 ]
