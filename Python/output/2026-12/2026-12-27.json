@@ -3620,6 +3620,58 @@
     "publish_time": "2026-12-27T14:13:43"
   },
   {
+    "tweet_id": "2137075160381591578",
+    "file_name": "HahqhthbUAAHVHS.jpg",
+    "user": {
+      "screen_name": "Kasper_1S",
+      "name": "Kasper"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HahqhthbUAAHVHS.jpg",
+    "read_time": "2026-12-28T03:03:40",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54104,
+      "timestamp": "2026-12-28T03:03:44"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.04,
+      "timestamp": "2026-12-28T03:03:41",
+      "download_attempts": 0
+    },
+    "full_text": "以后在这👇 https://t.co/vUQxue7RUG",
+    "publish_time": "2026-12-27T14:36:37"
+  },
+  {
+    "tweet_id": "2137075160381591578",
+    "file_name": "Hahqhu5a0AAnJha.jpg",
+    "user": {
+      "screen_name": "Kasper_1S",
+      "name": "Kasper"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Hahqhu5a0AAnJha.jpg",
+    "read_time": "2026-12-28T03:03:40",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54105,
+      "timestamp": "2026-12-28T03:03:44"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.35,
+      "timestamp": "2026-12-28T03:03:41",
+      "download_attempts": 0
+    },
+    "full_text": "以后在这👇 https://t.co/vUQxue7RUG",
+    "publish_time": "2026-12-27T14:36:37"
+  },
+  {
     "tweet_id": "2137076133191639394",
     "file_name": "HahrZtDbgAA7w8B.jpg",
     "user": {
@@ -4556,6 +4608,32 @@
     "publish_time": "2026-12-27T17:43:00"
   },
   {
+    "tweet_id": "2137124667463000366",
+    "file_name": "HaiXjphbEAAGwa7.jpg",
+    "user": {
+      "screen_name": "HayakuL7",
+      "name": "豆包是小狗"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaiXjphbEAAGwa7.jpg",
+    "read_time": "2026-12-28T03:03:40",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54106,
+      "timestamp": "2026-12-28T03:03:45"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.03,
+      "timestamp": "2026-12-28T03:03:44",
+      "download_attempts": 0
+    },
+    "full_text": "一个午觉睡醒，天都黑了🤦🏻 https://t.co/R4KTLADuHH",
+    "publish_time": "2026-12-27T17:53:21"
+  },
+  {
     "tweet_id": "2137125885333631099",
     "file_name": "HaiYqgtaMAAqbIh.jpg",
     "user": {
@@ -4658,6 +4736,32 @@
     },
     "full_text": "可以不 https://t.co/pdhcYAD9vK",
     "publish_time": "2026-12-27T18:23:13"
+  },
+  {
+    "tweet_id": "2137147041117843681",
+    "file_name": "HairhK4bUAAJY0o.jpg",
+    "user": {
+      "screen_name": "kayda_953",
+      "name": "非fei"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HairhK4bUAAJY0o.jpg",
+    "read_time": "2026-12-28T03:03:40",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54107,
+      "timestamp": "2026-12-28T03:03:47"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-28T03:03:45",
+      "download_attempts": 0
+    },
+    "full_text": "嗯，我喜欢，就是每天难求得刮 https://t.co/pmlfGRDvEv",
+    "publish_time": "2026-12-27T19:22:15"
   },
   {
     "tweet_id": "2137155399522689131",
@@ -6523,7 +6627,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (61.71MB > 50.00MB)",
       "timestamp": "2026-12-28T01:02:09",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -6681,7 +6785,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (125.61MB > 50.00MB)",
       "timestamp": "2026-12-28T01:02:22",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
