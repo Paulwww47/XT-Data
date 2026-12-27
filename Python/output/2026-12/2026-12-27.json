@@ -3474,8 +3474,14 @@
     "url": "https://pbs.twimg.com/media/HahlObzbsAAQnEK.jpg",
     "read_time": "2026-12-27T15:01:48",
     "is_uploaded": false,
-    "upload_info": {},
-    "is_downloaded": true,
+    "upload_info": {
+      "success": false,
+      "error_type": "api_error",
+      "message": "[Errno 2] No such file or directory: '../downloads/HahlObzbsAAQnEK.jpg'",
+      "timestamp": "2026-12-27T16:01:53",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
     "download_info": {
       "success": true,
       "size_mb": 0.21,
@@ -3496,8 +3502,14 @@
     "url": "https://pbs.twimg.com/media/HahlOb2bYAARosN.jpg",
     "read_time": "2026-12-27T15:01:48",
     "is_uploaded": false,
-    "upload_info": {},
-    "is_downloaded": true,
+    "upload_info": {
+      "success": false,
+      "error_type": "api_error",
+      "message": "[Errno 2] No such file or directory: '../downloads/HahlOb2bYAARosN.jpg'",
+      "timestamp": "2026-12-27T16:01:53",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
     "download_info": {
       "success": true,
       "size_mb": 0.17,
@@ -3688,5 +3700,187 @@
     },
     "full_text": "https://t.co/creFnxQ4yl",
     "publish_time": "2026-12-27T14:55:53"
+  },
+  {
+    "tweet_id": "2137087020183040304",
+    "file_name": "Hah1UIobgAAoFys.jpg",
+    "user": {
+      "screen_name": "MingZ902",
+      "name": "Rolex"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Hah1UIobgAAoFys.jpg",
+    "read_time": "2026-12-27T16:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53974,
+      "timestamp": "2026-12-27T16:01:55"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-27T16:01:53",
+      "download_attempts": 0
+    },
+    "full_text": "还是想谈恋爱 不想毫无感情的约炮做爱 https://t.co/XZ8yRxONjO",
+    "publish_time": "2026-12-27T15:23:45"
+  },
+  {
+    "tweet_id": "2137087975532167259",
+    "file_name": "VSjdTx8oEIVukZsq.mp4",
+    "user": {
+      "screen_name": "sx84604818",
+      "name": "Rexsonic Man+ suits & socks"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2137087950773174272/vid/avc1/720x1280/VSjdTx8oEIVukZsq.mp4?tag=29",
+    "read_time": "2026-12-27T16:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53975,
+      "timestamp": "2026-12-27T16:01:57"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.24,
+      "timestamp": "2026-12-27T16:01:55",
+      "download_attempts": 0
+    },
+    "full_text": "👔西裝愛好者👔 https://t.co/pZ2jTYGScP",
+    "publish_time": "2026-12-27T15:27:33"
+  },
+  {
+    "tweet_id": "2137088139818844503",
+    "file_name": "QzYHBnKoh7epHOEs.mp4",
+    "user": {
+      "screen_name": "sx84604818",
+      "name": "Rexsonic Man+ suits & socks"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2137088104456650753/vid/avc1/720x1280/QzYHBnKoh7epHOEs.mp4?tag=29",
+    "read_time": "2026-12-27T16:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53976,
+      "timestamp": "2026-12-27T16:01:59"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.82,
+      "timestamp": "2026-12-27T16:01:58",
+      "download_attempts": 0
+    },
+    "full_text": "👔西裝愛好者👔 https://t.co/QnJZUwVkI7",
+    "publish_time": "2026-12-27T15:28:12"
+  },
+  {
+    "tweet_id": "2137088277161390552",
+    "file_name": "7eSHIZAuRMBPT1-l.mp4",
+    "user": {
+      "screen_name": "sx84604818",
+      "name": "Rexsonic Man+ suits & socks"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2137088253404823552/vid/avc1/720x1280/7eSHIZAuRMBPT1-l.mp4?tag=29",
+    "read_time": "2026-12-27T16:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53977,
+      "timestamp": "2026-12-27T16:02:01"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.65,
+      "timestamp": "2026-12-27T16:02:00",
+      "download_attempts": 0
+    },
+    "full_text": "👔西裝愛好者👔 https://t.co/pZFR2zbaZq",
+    "publish_time": "2026-12-27T15:28:45"
+  },
+  {
+    "tweet_id": "2137089212075942395",
+    "file_name": "Hah3T4CaMAAj_jx.jpg",
+    "user": {
+      "screen_name": "piliboy746060",
+      "name": "西裝健身主管"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Hah3T4CaMAAj_jx.jpg",
+    "read_time": "2026-12-27T16:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53978,
+      "timestamp": "2026-12-27T16:02:02"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-27T16:02:01",
+      "download_attempts": 0
+    },
+    "full_text": "Sunday\n健身房獵奇記\nOne&amp;Two\n\nhttps://t.co/IwVpRnAJBu\n\nhttps://t.co/eNyIRMU3n8 https://t.co/FjhPTDvtZL",
+    "publish_time": "2026-12-27T15:32:28"
+  },
+  {
+    "tweet_id": "2137089212075942395",
+    "file_name": "Hah3T38a0AAcxeX.jpg",
+    "user": {
+      "screen_name": "piliboy746060",
+      "name": "西裝健身主管"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Hah3T38a0AAcxeX.jpg",
+    "read_time": "2026-12-27T16:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53979,
+      "timestamp": "2026-12-27T16:02:02"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-27T16:02:01",
+      "download_attempts": 0
+    },
+    "full_text": "Sunday\n健身房獵奇記\nOne&amp;Two\n\nhttps://t.co/IwVpRnAJBu\n\nhttps://t.co/eNyIRMU3n8 https://t.co/FjhPTDvtZL",
+    "publish_time": "2026-12-27T15:32:28"
+  },
+  {
+    "tweet_id": "2137090786735091796",
+    "file_name": "tqTTMNgtbU3prNgH.mp4",
+    "user": {
+      "screen_name": "haoyun9988",
+      "name": "三亚天蝎"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2137090717298180096/vid/avc1/720x1280/tqTTMNgtbU3prNgH.mp4?tag=29",
+    "read_time": "2026-12-27T16:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 53980,
+      "timestamp": "2026-12-27T16:02:03"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.55,
+      "timestamp": "2026-12-27T16:02:02",
+      "download_attempts": 0
+    },
+    "full_text": "三亚有一起跨年的吗 https://t.co/cXpFOqs6rv",
+    "publish_time": "2026-12-27T15:38:43"
   }
 ]
