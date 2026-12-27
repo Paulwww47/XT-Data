@@ -5247,7 +5247,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (87.92MB > 50.00MB)",
       "timestamp": "2026-12-27T21:02:16",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -5336,5 +5336,551 @@
     },
     "full_text": "https://t.co/NTb6HTUNsM",
     "publish_time": "2026-12-27T20:59:07"
+  },
+  {
+    "tweet_id": "2137172292975394816",
+    "file_name": "vTtM5sWQ6tOGKZYD.mp4",
+    "user": {
+      "screen_name": "lllluyuuuu",
+      "name": "Ken"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2137172239560876032/vid/avc1/720x1280/vTtM5sWQ6tOGKZYD.mp4?tag=29",
+    "read_time": "2026-12-27T22:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54039,
+      "timestamp": "2026-12-27T22:01:56"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.53,
+      "timestamp": "2026-12-27T22:01:53",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/VXbSKiUVuM",
+    "publish_time": "2026-12-27T21:02:36"
+  },
+  {
+    "tweet_id": "2137173855663948183",
+    "file_name": "HajESgrbQAIphnL.jpg",
+    "user": {
+      "screen_name": "Yeah__0304",
+      "name": "🥥Yeah."
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HajESgrbQAIphnL.jpg",
+    "read_time": "2026-12-27T22:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54040,
+      "timestamp": "2026-12-27T22:01:58"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.06,
+      "timestamp": "2026-12-27T22:01:57",
+      "download_attempts": 0
+    },
+    "full_text": "✨I carry my own light. https://t.co/210yuLPfUE",
+    "publish_time": "2026-12-27T21:08:48"
+  },
+  {
+    "tweet_id": "2137175064537927686",
+    "file_name": "HajFWrObsAEzr_R.jpg",
+    "user": {
+      "screen_name": "hu15310017",
+      "name": "何图图"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HajFWrObsAEzr_R.jpg",
+    "read_time": "2026-12-27T22:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54041,
+      "timestamp": "2026-12-27T22:01:59"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.34,
+      "timestamp": "2026-12-27T22:01:58",
+      "download_attempts": 0
+    },
+    "full_text": "和好朋友聊起他的感情\n\n两个敏感又内耗的人\n喜欢的人一些小情绪\n就好像大风路过水面\n动荡瞬间就开始蔓延了\n\n因此我也懒得劝他放下\n毕竟人生在世\n还是开心最重要嘛\n喜欢的人到了跟前\n那真是克制不住\n那春风一吹\n心也就肆意生长 躲都躲不脱\n难过多了 自然就心灰意冷了\n\n祝大家找到愿意天天暖被窝的人 https://t.co/cr7StlsZQr",
+    "publish_time": "2026-12-27T21:13:36"
+  },
+  {
+    "tweet_id": "2137175064537927686",
+    "file_name": "HajFWrMa8AEo5Uy.jpg",
+    "user": {
+      "screen_name": "hu15310017",
+      "name": "何图图"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HajFWrMa8AEo5Uy.jpg",
+    "read_time": "2026-12-27T22:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54042,
+      "timestamp": "2026-12-27T22:01:59"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.33,
+      "timestamp": "2026-12-27T22:01:58",
+      "download_attempts": 0
+    },
+    "full_text": "和好朋友聊起他的感情\n\n两个敏感又内耗的人\n喜欢的人一些小情绪\n就好像大风路过水面\n动荡瞬间就开始蔓延了\n\n因此我也懒得劝他放下\n毕竟人生在世\n还是开心最重要嘛\n喜欢的人到了跟前\n那真是克制不住\n那春风一吹\n心也就肆意生长 躲都躲不脱\n难过多了 自然就心灰意冷了\n\n祝大家找到愿意天天暖被窝的人 https://t.co/cr7StlsZQr",
+    "publish_time": "2026-12-27T21:13:36"
+  },
+  {
+    "tweet_id": "2137175936609165707",
+    "file_name": "juUoxCzRLLIiDIc-.mp4",
+    "user": {
+      "screen_name": "qnlDcesD7hC0Ty5",
+      "name": "Wallee"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2137175481577594880/vid/avc1/720x1280/juUoxCzRLLIiDIc-.mp4?tag=14",
+    "read_time": "2026-12-27T22:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54043,
+      "timestamp": "2026-12-27T22:02:01"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 10.29,
+      "timestamp": "2026-12-27T22:01:59",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/bsfoSEa5Il",
+    "publish_time": "2026-12-27T21:17:04"
+  },
+  {
+    "tweet_id": "2137176403829547030",
+    "file_name": "HajGk-XbUAEtVfx.jpg",
+    "user": {
+      "screen_name": "georgeye20",
+      "name": "Carbohydrate"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HajGk-XbUAEtVfx.jpg",
+    "read_time": "2026-12-27T22:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54044,
+      "timestamp": "2026-12-27T22:02:02"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-27T22:02:01",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/zML0fGZUMP",
+    "publish_time": "2026-12-27T21:18:56"
+  },
+  {
+    "tweet_id": "2137176403829547030",
+    "file_name": "HajGk-IboAAxGQ_.jpg",
+    "user": {
+      "screen_name": "georgeye20",
+      "name": "Carbohydrate"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HajGk-IboAAxGQ_.jpg",
+    "read_time": "2026-12-27T22:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54045,
+      "timestamp": "2026-12-27T22:02:02"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-27T22:02:01",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/zML0fGZUMP",
+    "publish_time": "2026-12-27T21:18:56"
+  },
+  {
+    "tweet_id": "2137179240143749342",
+    "file_name": "HajJKmVaoAA59dl.jpg",
+    "user": {
+      "screen_name": "Robin0227_",
+      "name": "咬彬"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HajJKmVaoAA59dl.jpg",
+    "read_time": "2026-12-27T22:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54046,
+      "timestamp": "2026-12-27T22:02:04"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-27T22:02:02",
+      "download_attempts": 0
+    },
+    "full_text": "游戏健身 完美周末 https://t.co/PEr11yZfAI",
+    "publish_time": "2026-12-27T21:30:12"
+  },
+  {
+    "tweet_id": "2137179240143749342",
+    "file_name": "HajJKmVaIAACupa.jpg",
+    "user": {
+      "screen_name": "Robin0227_",
+      "name": "咬彬"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HajJKmVaIAACupa.jpg",
+    "read_time": "2026-12-27T22:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54047,
+      "timestamp": "2026-12-27T22:02:04"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-27T22:02:02",
+      "download_attempts": 0
+    },
+    "full_text": "游戏健身 完美周末 https://t.co/PEr11yZfAI",
+    "publish_time": "2026-12-27T21:30:12"
+  },
+  {
+    "tweet_id": "2137179240143749342",
+    "file_name": "HajJKmZaIAA1Xb-.jpg",
+    "user": {
+      "screen_name": "Robin0227_",
+      "name": "咬彬"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HajJKmZaIAA1Xb-.jpg",
+    "read_time": "2026-12-27T22:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54048,
+      "timestamp": "2026-12-27T22:02:04"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-27T22:02:02",
+      "download_attempts": 0
+    },
+    "full_text": "游戏健身 完美周末 https://t.co/PEr11yZfAI",
+    "publish_time": "2026-12-27T21:30:12"
+  },
+  {
+    "tweet_id": "2137179240143749342",
+    "file_name": "HajJKmXboAEDRQo.jpg",
+    "user": {
+      "screen_name": "Robin0227_",
+      "name": "咬彬"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HajJKmXboAEDRQo.jpg",
+    "read_time": "2026-12-27T22:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54049,
+      "timestamp": "2026-12-27T22:02:04"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-27T22:02:02",
+      "download_attempts": 0
+    },
+    "full_text": "游戏健身 完美周末 https://t.co/PEr11yZfAI",
+    "publish_time": "2026-12-27T21:30:12"
+  },
+  {
+    "tweet_id": "2137179240143749342",
+    "file_name": "HajJKmVbgAAxQNI.jpg",
+    "user": {
+      "screen_name": "Robin0227_",
+      "name": "咬彬"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HajJKmVbgAAxQNI.jpg",
+    "read_time": "2026-12-27T22:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54050,
+      "timestamp": "2026-12-27T22:02:04"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-27T22:02:03",
+      "download_attempts": 0
+    },
+    "full_text": "游戏健身 完美周末 https://t.co/PEr11yZfAI",
+    "publish_time": "2026-12-27T21:30:12"
+  },
+  {
+    "tweet_id": "2137180824927965557",
+    "file_name": "HajKoUoagAA24RT.jpg",
+    "user": {
+      "screen_name": "lovesamoyed_tw",
+      "name": "Samoyed Lover🐶"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HajKoUoagAA24RT.jpg",
+    "read_time": "2026-12-27T22:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54051,
+      "timestamp": "2026-12-27T22:02:04"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-27T22:02:04",
+      "download_attempts": 0
+    },
+    "full_text": "🥵 https://t.co/CJ7wo6eviL",
+    "publish_time": "2026-12-27T21:36:30"
+  },
+  {
+    "tweet_id": "2137180889360855085",
+    "file_name": "b395gO7P-CIhHUzO.mp4",
+    "user": {
+      "screen_name": "piliboy746060",
+      "name": "西裝健身主管"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2137180141453471744/vid/avc1/720x1280/b395gO7P-CIhHUzO.mp4?tag=29",
+    "read_time": "2026-12-27T22:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54052,
+      "timestamp": "2026-12-27T22:02:07"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.14,
+      "timestamp": "2026-12-27T22:02:05",
+      "download_attempts": 0
+    },
+    "full_text": "預告\n1/7-1/9在新竹台北\n想預約主管\n請私訊🥵\n\nhttps://t.co/IwVpRnAJBu\n\nhttps://t.co/eNyIRMU3n8 https://t.co/VkTaSpBLQu",
+    "publish_time": "2026-12-27T21:36:45"
+  },
+  {
+    "tweet_id": "2137183758554223075",
+    "file_name": "HajNTK1bAAAe_6y.jpg",
+    "user": {
+      "screen_name": "dalaoshu86332",
+      "name": "纯情大老鼠"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HajNTK1bAAAe_6y.jpg",
+    "read_time": "2026-12-27T22:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54053,
+      "timestamp": "2026-12-27T22:02:07"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.04,
+      "timestamp": "2026-12-27T22:02:07",
+      "download_attempts": 0
+    },
+    "full_text": "拿了一下午了。 https://t.co/pHlQ9TtyP3",
+    "publish_time": "2026-12-27T21:48:09"
+  },
+  {
+    "tweet_id": "2137185625170481501",
+    "file_name": "HajO_xhbsAAhN-v.jpg",
+    "user": {
+      "screen_name": "liuweikeee",
+      "name": "维克"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HajO_xhbsAAhN-v.jpg",
+    "read_time": "2026-12-27T22:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54054,
+      "timestamp": "2026-12-27T22:02:09"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-27T22:02:07",
+      "download_attempts": 0
+    },
+    "full_text": "过🚪1️⃣8️⃣8️⃣会有惊喜视频送哦～🍆\n\n微信好友还能解锁一些隐藏🔥内容（需要单独购买🧧） https://t.co/qlaJcW3kDl",
+    "publish_time": "2026-12-27T21:55:34"
+  },
+  {
+    "tweet_id": "2137185625170481501",
+    "file_name": "HajO_xdaoAAk22M.jpg",
+    "user": {
+      "screen_name": "liuweikeee",
+      "name": "维克"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HajO_xdaoAAk22M.jpg",
+    "read_time": "2026-12-27T22:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54055,
+      "timestamp": "2026-12-27T22:02:09"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.05,
+      "timestamp": "2026-12-27T22:02:08",
+      "download_attempts": 0
+    },
+    "full_text": "过🚪1️⃣8️⃣8️⃣会有惊喜视频送哦～🍆\n\n微信好友还能解锁一些隐藏🔥内容（需要单独购买🧧） https://t.co/qlaJcW3kDl",
+    "publish_time": "2026-12-27T21:55:34"
+  },
+  {
+    "tweet_id": "2137185625170481501",
+    "file_name": "HajO_xZbAAAsg9q.jpg",
+    "user": {
+      "screen_name": "liuweikeee",
+      "name": "维克"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HajO_xZbAAAsg9q.jpg",
+    "read_time": "2026-12-27T22:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54056,
+      "timestamp": "2026-12-27T22:02:09"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-27T22:02:08",
+      "download_attempts": 0
+    },
+    "full_text": "过🚪1️⃣8️⃣8️⃣会有惊喜视频送哦～🍆\n\n微信好友还能解锁一些隐藏🔥内容（需要单独购买🧧） https://t.co/qlaJcW3kDl",
+    "publish_time": "2026-12-27T21:55:34"
+  },
+  {
+    "tweet_id": "2137186137097834547",
+    "file_name": "HajPbhFaoAAJ15J.jpg",
+    "user": {
+      "screen_name": "lixuanzhe36",
+      "name": "Li"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HajPbhFaoAAJ15J.jpg",
+    "read_time": "2026-12-27T22:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54057,
+      "timestamp": "2026-12-27T22:02:10"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-27T22:02:09",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/iX4z0oZSIy",
+    "publish_time": "2026-12-27T21:57:36"
+  },
+  {
+    "tweet_id": "2137186137097834547",
+    "file_name": "HajPbg6bYAAOOjL.jpg",
+    "user": {
+      "screen_name": "lixuanzhe36",
+      "name": "Li"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HajPbg6bYAAOOjL.jpg",
+    "read_time": "2026-12-27T22:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54058,
+      "timestamp": "2026-12-27T22:02:10"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-27T22:02:09",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/iX4z0oZSIy",
+    "publish_time": "2026-12-27T21:57:36"
+  },
+  {
+    "tweet_id": "2137186137097834547",
+    "file_name": "HajPbhGbEAAxVvZ.jpg",
+    "user": {
+      "screen_name": "lixuanzhe36",
+      "name": "Li"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HajPbhGbEAAxVvZ.jpg",
+    "read_time": "2026-12-27T22:01:53",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54059,
+      "timestamp": "2026-12-27T22:02:10"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-27T22:02:09",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/iX4z0oZSIy",
+    "publish_time": "2026-12-27T21:57:36"
   }
 ]
