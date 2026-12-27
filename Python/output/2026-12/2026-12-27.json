@@ -286,6 +286,32 @@
     "publish_time": "2026-12-27T01:00:47"
   },
   {
+    "tweet_id": "2136871336719081810",
+    "file_name": "HaexJF4acAAIsDE.jpg",
+    "user": {
+      "screen_name": "Rebecca_awong",
+      "name": "二斤"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaexJF4acAAIsDE.jpg",
+    "read_time": "2026-12-27T20:03:45",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54011,
+      "timestamp": "2026-12-27T20:03:50"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-27T20:03:48",
+      "download_attempts": 0
+    },
+    "full_text": "十天没做了… https://t.co/7NcaXl2MYr",
+    "publish_time": "2026-12-27T01:06:42"
+  },
+  {
     "tweet_id": "2136872181737099473",
     "file_name": "HaexuIfaEAE5sbZ.jpg",
     "user": {
@@ -1902,6 +1928,58 @@
     },
     "full_text": "https://t.co/guVIjHMyNV",
     "publish_time": "2026-12-27T09:20:36"
+  },
+  {
+    "tweet_id": "2137001805678883252",
+    "file_name": "iDrfvTvkVjMmT1sO.mp4",
+    "user": {
+      "screen_name": "wojiaoxiaolaohu",
+      "name": "小老虎🐯"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2137001671494598657/vid/avc1/720x1280/iDrfvTvkVjMmT1sO.mp4?tag=29",
+    "read_time": "2026-12-27T20:03:45",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54012,
+      "timestamp": "2026-12-27T20:03:54"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.8,
+      "timestamp": "2026-12-27T20:03:50",
+      "download_attempts": 0
+    },
+    "full_text": "日常分享，反差中 https://t.co/djOzOzwDJt",
+    "publish_time": "2026-12-27T09:45:08"
+  },
+  {
+    "tweet_id": "2137001805678883252",
+    "file_name": "lsoVskshwuBGhKNt.mp4",
+    "user": {
+      "screen_name": "wojiaoxiaolaohu",
+      "name": "小老虎🐯"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2137001671507275776/vid/avc1/720x1280/lsoVskshwuBGhKNt.mp4?tag=29",
+    "read_time": "2026-12-27T20:03:45",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54013,
+      "timestamp": "2026-12-27T20:03:54"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 7.64,
+      "timestamp": "2026-12-27T20:03:50",
+      "download_attempts": 0
+    },
+    "full_text": "日常分享，反差中 https://t.co/djOzOzwDJt",
+    "publish_time": "2026-12-27T09:45:08"
   },
   {
     "tweet_id": "2137005466635129221",
@@ -4580,5 +4658,31 @@
     },
     "full_text": "可以不 https://t.co/pdhcYAD9vK",
     "publish_time": "2026-12-27T18:23:13"
+  },
+  {
+    "tweet_id": "2137155399522689131",
+    "file_name": "Haizff4aUAA0dfQ.jpg",
+    "user": {
+      "screen_name": "huang121687",
+      "name": "城沐-男体摄影"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Haizff4aUAA0dfQ.jpg",
+    "read_time": "2026-12-27T20:03:45",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54014,
+      "timestamp": "2026-12-27T20:03:55"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2026-12-27T20:03:54",
+      "download_attempts": 0
+    },
+    "full_text": "少年 https://t.co/G37kHfd4n7",
+    "publish_time": "2026-12-27T19:55:28"
   }
 ]
