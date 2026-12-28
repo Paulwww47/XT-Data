@@ -275,7 +275,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (77.48MB > 50.00MB)",
       "timestamp": "2026-12-29T01:01:44",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -312,5 +312,109 @@
     },
     "full_text": "截图版，清晰一点点🤏 https://t.co/0VTPfWBWs5",
     "publish_time": "2026-12-29T00:42:14"
+  },
+  {
+    "tweet_id": "2137596850257744080",
+    "file_name": "HapE_2hasAAMJa3.jpg",
+    "user": {
+      "screen_name": "PAiXU99",
+      "name": "柏旭"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HapE_2hasAAMJa3.jpg",
+    "read_time": "2026-12-29T02:01:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54297,
+      "timestamp": "2026-12-29T02:01:53"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.18,
+      "timestamp": "2026-12-29T02:01:50",
+      "download_attempts": 0
+    },
+    "full_text": "这几天太忙了，一直没空更新，也没找到人，12月29号或者30号来拍色色的双人主题的吗，对方身材很好，下面也大，可以摸可以吃，要有点身材拍摄可以不露脸，但是要放的开，带照来问 。我知道很晚了，但是不想放弃，问一下，万一有呢。 https://t.co/WRXdgEhWa5",
+    "publish_time": "2026-12-29T01:09:38"
+  },
+  {
+    "tweet_id": "2137599844743315510",
+    "file_name": "HapHuNfaQAAK7R-.jpg",
+    "user": {
+      "screen_name": "bayi598507",
+      "name": "八一一（不接推广"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HapHuNfaQAAK7R-.jpg",
+    "read_time": "2026-12-29T02:01:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54298,
+      "timestamp": "2026-12-29T02:01:55"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.15,
+      "timestamp": "2026-12-29T02:01:53",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/pW8sENil7E",
+    "publish_time": "2026-12-29T01:21:32"
+  },
+  {
+    "tweet_id": "2137605148847530235",
+    "file_name": "HapMi7mbEAAOyjJ.jpg",
+    "user": {
+      "screen_name": "peanuts9527",
+      "name": "花生没有米"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HapMi7mbEAAOyjJ.jpg",
+    "read_time": "2026-12-29T02:01:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54299,
+      "timestamp": "2026-12-29T02:01:56"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-29T02:01:55",
+      "download_attempts": 0
+    },
+    "full_text": "are you？\nam me https://t.co/2VJ2yzTRT5",
+    "publish_time": "2026-12-29T01:42:36"
+  },
+  {
+    "tweet_id": "2137606394530701762",
+    "file_name": "HapNr3Ca8AEztx_.jpg",
+    "user": {
+      "screen_name": "Unbong_1",
+      "name": "OERO"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HapNr3Ca8AEztx_.jpg",
+    "read_time": "2026-12-29T02:01:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54300,
+      "timestamp": "2026-12-29T02:01:57"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.05,
+      "timestamp": "2026-12-29T02:01:56",
+      "download_attempts": 0
+    },
+    "full_text": "想发很久了🥵睡醒删（两年前好瘦啊 https://t.co/3H85ya0p8n",
+    "publish_time": "2026-12-29T01:47:33"
   }
 ]
