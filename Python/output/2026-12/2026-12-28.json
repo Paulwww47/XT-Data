@@ -3631,7 +3631,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (338.50MB > 50.00MB)",
       "timestamp": "2026-12-28T21:02:17",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -3720,5 +3720,499 @@
     },
     "full_text": "🍒 https://t.co/Z1ooaXB9F3",
     "publish_time": "2026-12-28T20:46:58"
+  },
+  {
+    "tweet_id": "2137536329647043029",
+    "file_name": "HaoN9UzaYAAKWpm.jpg",
+    "user": {
+      "screen_name": "MarcMa1991",
+      "name": "MMarc"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaoN9UzaYAAKWpm.jpg",
+    "read_time": "2026-12-28T22:01:48",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54234,
+      "timestamp": "2026-12-28T22:01:50"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-28T22:01:48",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/NXObK4CaRv",
+    "publish_time": "2026-12-28T21:09:09"
+  },
+  {
+    "tweet_id": "2137536329647043029",
+    "file_name": "HaoN9U3bUAAYNn1.jpg",
+    "user": {
+      "screen_name": "MarcMa1991",
+      "name": "MMarc"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaoN9U3bUAAYNn1.jpg",
+    "read_time": "2026-12-28T22:01:48",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54235,
+      "timestamp": "2026-12-28T22:01:50"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-28T22:01:48",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/NXObK4CaRv",
+    "publish_time": "2026-12-28T21:09:09"
+  },
+  {
+    "tweet_id": "2137538882241728725",
+    "file_name": "HaoQR1JaIAA9_z7.jpg",
+    "user": {
+      "screen_name": "rthurz",
+      "name": "Arthur (อาเธอร์) ♠︎"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaoQR1JaIAA9_z7.jpg",
+    "read_time": "2026-12-28T22:01:48",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54236,
+      "timestamp": "2026-12-28T22:01:53"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-28T22:01:51",
+      "download_attempts": 0
+    },
+    "full_text": "แสงสวยจัด https://t.co/p7OknTkMuO",
+    "publish_time": "2026-12-28T21:19:17"
+  },
+  {
+    "tweet_id": "2137538882241728725",
+    "file_name": "HaoQRziaEAAIVvL.jpg",
+    "user": {
+      "screen_name": "rthurz",
+      "name": "Arthur (อาเธอร์) ♠︎"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaoQRziaEAAIVvL.jpg",
+    "read_time": "2026-12-28T22:01:48",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54237,
+      "timestamp": "2026-12-28T22:01:53"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-28T22:01:51",
+      "download_attempts": 0
+    },
+    "full_text": "แสงสวยจัด https://t.co/p7OknTkMuO",
+    "publish_time": "2026-12-28T21:19:17"
+  },
+  {
+    "tweet_id": "2137540342350291173",
+    "file_name": "HaoRio-agAAUoOL.jpg",
+    "user": {
+      "screen_name": "Robin0227_",
+      "name": "咬彬"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaoRio-agAAUoOL.jpg",
+    "read_time": "2026-12-28T22:01:48",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54238,
+      "timestamp": "2026-12-28T22:01:55"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-28T22:01:53",
+      "download_attempts": 0
+    },
+    "full_text": "好消息：魅族 AI 小方块没鸽成下一个魅族 Zero，1 月 6 日真要发布了，预约都开了。\n坏消息（先别急着骂）：爆料芯片是展锐 T8200，想拿它玩原神的可以散了。\n但魅族这次思路其实挺讨喜：它压根不想抢你主力机的饭碗，而是想当个 99g 的「赛博打工搭子」。\n4 英寸四等边纯平方屏 + Unibody https://t.co/1QpWUft49M",
+    "publish_time": "2026-12-28T21:25:05"
+  },
+  {
+    "tweet_id": "2137540342350291173",
+    "file_name": "HaoRlvLbwAAB7cY.jpg",
+    "user": {
+      "screen_name": "Robin0227_",
+      "name": "咬彬"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaoRlvLbwAAB7cY.jpg",
+    "read_time": "2026-12-28T22:01:48",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54239,
+      "timestamp": "2026-12-28T22:01:55"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-28T22:01:54",
+      "download_attempts": 0
+    },
+    "full_text": "好消息：魅族 AI 小方块没鸽成下一个魅族 Zero，1 月 6 日真要发布了，预约都开了。\n坏消息（先别急着骂）：爆料芯片是展锐 T8200，想拿它玩原神的可以散了。\n但魅族这次思路其实挺讨喜：它压根不想抢你主力机的饭碗，而是想当个 99g 的「赛博打工搭子」。\n4 英寸四等边纯平方屏 + Unibody https://t.co/1QpWUft49M",
+    "publish_time": "2026-12-28T21:25:05"
+  },
+  {
+    "tweet_id": "2137541696644931881",
+    "file_name": "HaoSs7MawAARRcM.jpg",
+    "user": {
+      "screen_name": "Robin0227_",
+      "name": "咬彬"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaoSs7MawAARRcM.jpg",
+    "read_time": "2026-12-28T22:01:48",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54240,
+      "timestamp": "2026-12-28T22:01:56"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-28T22:01:55",
+      "download_attempts": 0
+    },
+    "full_text": "目前感觉芯片有点儿拉⬇️ 塑料机身也感觉有点儿廉价 https://t.co/wqvKnOMjdA",
+    "publish_time": "2026-12-28T21:30:28"
+  },
+  {
+    "tweet_id": "2137542260225146993",
+    "file_name": "HaoTWULbwAAbHjX.jpg",
+    "user": {
+      "screen_name": "good_baobao",
+      "name": "起司伯格"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaoTWULbwAAbHjX.jpg",
+    "read_time": "2026-12-28T22:01:48",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54241,
+      "timestamp": "2026-12-28T22:01:58"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.2,
+      "timestamp": "2026-12-28T22:01:56",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/Dg6eAiMsBT",
+    "publish_time": "2026-12-28T21:32:43"
+  },
+  {
+    "tweet_id": "2137542260225146993",
+    "file_name": "HaoTWU4agAAUOeN.jpg",
+    "user": {
+      "screen_name": "good_baobao",
+      "name": "起司伯格"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaoTWU4agAAUOeN.jpg",
+    "read_time": "2026-12-28T22:01:48",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54242,
+      "timestamp": "2026-12-28T22:01:58"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.22,
+      "timestamp": "2026-12-28T22:01:56",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/Dg6eAiMsBT",
+    "publish_time": "2026-12-28T21:32:43"
+  },
+  {
+    "tweet_id": "2137542260225146993",
+    "file_name": "HaoTWUObAAAzFPY.jpg",
+    "user": {
+      "screen_name": "good_baobao",
+      "name": "起司伯格"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaoTWUObAAAzFPY.jpg",
+    "read_time": "2026-12-28T22:01:48",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54243,
+      "timestamp": "2026-12-28T22:01:58"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.29,
+      "timestamp": "2026-12-28T22:01:56",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/Dg6eAiMsBT",
+    "publish_time": "2026-12-28T21:32:43"
+  },
+  {
+    "tweet_id": "2137542260225146993",
+    "file_name": "HaoTWUFaMAIFo1C.jpg",
+    "user": {
+      "screen_name": "good_baobao",
+      "name": "起司伯格"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaoTWUFaMAIFo1C.jpg",
+    "read_time": "2026-12-28T22:01:48",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54244,
+      "timestamp": "2026-12-28T22:01:58"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-28T22:01:56",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/Dg6eAiMsBT",
+    "publish_time": "2026-12-28T21:32:43"
+  },
+  {
+    "tweet_id": "2137542470082969687",
+    "file_name": "HaoTiR-aAAAbrRD.jpg",
+    "user": {
+      "screen_name": "da90644084",
+      "name": "da_da"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaoTiR-aAAAbrRD.jpg",
+    "read_time": "2026-12-28T22:01:48",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54245,
+      "timestamp": "2026-12-28T22:01:59"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.17,
+      "timestamp": "2026-12-28T22:01:58",
+      "download_attempts": 0
+    },
+    "full_text": "快餐时代的M跟S的性质都变了，闻闻袜子舔舔脚就sm了？ https://t.co/fvhdIjUJsv",
+    "publish_time": "2026-12-28T21:33:33"
+  },
+  {
+    "tweet_id": "2137544266528543122",
+    "file_name": "A6--QOMRLcTHEwvU.mp4",
+    "user": {
+      "screen_name": "SamanthaCorboy",
+      "name": "纸包鸡"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2137542217065758720/vid/avc1/720x1280/A6--QOMRLcTHEwvU.mp4?tag=14",
+    "read_time": "2026-12-28T22:01:48",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54246,
+      "timestamp": "2026-12-28T22:02:39"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 11.81,
+      "timestamp": "2026-12-28T22:02:37",
+      "download_attempts": 0
+    },
+    "full_text": "马上跨年了，有没有想约跨年炮的呀，一个人过有点寂寞，想找人陪我过哈哈哈，跨年搭子滴滴😄😘 https://t.co/UbQQ5pnXYq",
+    "publish_time": "2026-12-28T21:40:41"
+  },
+  {
+    "tweet_id": "2137544889378484370",
+    "file_name": "HaoVvbJbwAMXPPO.jpg",
+    "user": {
+      "screen_name": "eccmair",
+      "name": "焛"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaoVvbJbwAMXPPO.jpg",
+    "read_time": "2026-12-28T22:01:48",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54247,
+      "timestamp": "2026-12-28T22:02:41"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.24,
+      "timestamp": "2026-12-28T22:02:39",
+      "download_attempts": 0
+    },
+    "full_text": "细细的 https://t.co/XKy3gAlD2C",
+    "publish_time": "2026-12-28T21:43:09"
+  },
+  {
+    "tweet_id": "2137544889378484370",
+    "file_name": "HaoVvcebcAAsxyb.jpg",
+    "user": {
+      "screen_name": "eccmair",
+      "name": "焛"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaoVvcebcAAsxyb.jpg",
+    "read_time": "2026-12-28T22:01:48",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54248,
+      "timestamp": "2026-12-28T22:02:41"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.21,
+      "timestamp": "2026-12-28T22:02:39",
+      "download_attempts": 0
+    },
+    "full_text": "细细的 https://t.co/XKy3gAlD2C",
+    "publish_time": "2026-12-28T21:43:09"
+  },
+  {
+    "tweet_id": "2137544889378484370",
+    "file_name": "HaoVvchacAAH8rN.jpg",
+    "user": {
+      "screen_name": "eccmair",
+      "name": "焛"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaoVvchacAAH8rN.jpg",
+    "read_time": "2026-12-28T22:01:48",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54249,
+      "timestamp": "2026-12-28T22:02:41"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-28T22:02:40",
+      "download_attempts": 0
+    },
+    "full_text": "细细的 https://t.co/XKy3gAlD2C",
+    "publish_time": "2026-12-28T21:43:09"
+  },
+  {
+    "tweet_id": "2137546371272196204",
+    "file_name": "HaoXFwuaIAAEUec.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaoXFwuaIAAEUec.jpg",
+    "read_time": "2026-12-28T22:01:48",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54250,
+      "timestamp": "2026-12-28T22:02:41"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2026-12-28T22:02:41",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/GZqhqQnzry",
+    "publish_time": "2026-12-28T21:49:03"
+  },
+  {
+    "tweet_id": "2137547752766918708",
+    "file_name": "HaoYVlMa8AAXIh5.jpg",
+    "user": {
+      "screen_name": "flexalin",
+      "name": "fivik"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaoYVlMa8AAXIh5.jpg",
+    "read_time": "2026-12-28T22:01:48",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54251,
+      "timestamp": "2026-12-28T22:02:43"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-28T22:02:42",
+      "download_attempts": 0
+    },
+    "full_text": "冬天。随便混混就好 https://t.co/bARX2pBcn4",
+    "publish_time": "2026-12-28T21:54:32"
+  },
+  {
+    "tweet_id": "2137547752766918708",
+    "file_name": "HaoYWRWbQAAv1-V.jpg",
+    "user": {
+      "screen_name": "flexalin",
+      "name": "fivik"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaoYWRWbQAAv1-V.jpg",
+    "read_time": "2026-12-28T22:01:48",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54252,
+      "timestamp": "2026-12-28T22:02:43"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-28T22:02:42",
+      "download_attempts": 0
+    },
+    "full_text": "冬天。随便混混就好 https://t.co/bARX2pBcn4",
+    "publish_time": "2026-12-28T21:54:32"
   }
 ]
