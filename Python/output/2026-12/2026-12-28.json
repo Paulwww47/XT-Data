@@ -1445,7 +1445,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (1664.48MB > 50.00MB)",
       "timestamp": "2026-12-28T12:02:04",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -1638,5 +1638,395 @@
     },
     "full_text": "https://t.co/ALvsbWCjUS",
     "publish_time": "2026-12-28T12:00:41"
+  },
+  {
+    "tweet_id": "2137399331217149994",
+    "file_name": "HamRWfra0AAHIGJ.jpg",
+    "user": {
+      "screen_name": "xiaogesss",
+      "name": "南京小叔S"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HamRWfra0AAHIGJ.jpg",
+    "read_time": "2026-12-28T13:01:55",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54155,
+      "timestamp": "2026-12-28T13:01:58"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.17,
+      "timestamp": "2026-12-28T13:01:56",
+      "download_attempts": 0
+    },
+    "full_text": "开个0.5倍镜头给我壮成啥了 https://t.co/zkAlREe6eS",
+    "publish_time": "2026-12-28T12:04:46"
+  },
+  {
+    "tweet_id": "2137402048958390605",
+    "file_name": "HamT1GMbgAA2cMB.jpg",
+    "user": {
+      "screen_name": "yvifan",
+      "name": "小趴菜"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HamT1GMbgAA2cMB.jpg",
+    "read_time": "2026-12-28T13:01:55",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54156,
+      "timestamp": "2026-12-28T13:02:01"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-28T13:01:58",
+      "download_attempts": 0
+    },
+    "full_text": "浴巾 https://t.co/LnNiBwzC5j",
+    "publish_time": "2026-12-28T12:15:34"
+  },
+  {
+    "tweet_id": "2137402048958390605",
+    "file_name": "HamT1GJboAAkn8b.jpg",
+    "user": {
+      "screen_name": "yvifan",
+      "name": "小趴菜"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HamT1GJboAAkn8b.jpg",
+    "read_time": "2026-12-28T13:01:55",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54157,
+      "timestamp": "2026-12-28T13:02:01"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-28T13:01:59",
+      "download_attempts": 0
+    },
+    "full_text": "浴巾 https://t.co/LnNiBwzC5j",
+    "publish_time": "2026-12-28T12:15:34"
+  },
+  {
+    "tweet_id": "2137402184602104213",
+    "file_name": "HamT9KjawAAjofR.jpg",
+    "user": {
+      "screen_name": "Robin0227_",
+      "name": "咬彬"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HamT9KjawAAjofR.jpg",
+    "read_time": "2026-12-28T13:01:55",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54158,
+      "timestamp": "2026-12-28T13:02:03"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-28T13:02:01",
+      "download_attempts": 0
+    },
+    "full_text": "加了动画非常直观 很推荐 https://t.co/JRKV7wwnbf",
+    "publish_time": "2026-12-28T12:16:06"
+  },
+  {
+    "tweet_id": "2137403002378174766",
+    "file_name": "HamUbJwbwAA1xTs.jpg",
+    "user": {
+      "screen_name": "Forestwoodwood",
+      "name": "FOREST ALBUM 🏳️‍🌈"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HamUbJwbwAA1xTs.jpg",
+    "read_time": "2026-12-28T13:01:55",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54159,
+      "timestamp": "2026-12-28T13:02:06"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2026-12-28T13:02:03",
+      "download_attempts": 0
+    },
+    "full_text": ". \n摄影师MESOfotoBOOK的精采作品 EDGE of the WOODS\n@MESOfoto2023\n去他的X看看: EBook &amp; only Fan https://t.co/yeVjzDNeeq",
+    "publish_time": "2026-12-28T12:19:21"
+  },
+  {
+    "tweet_id": "2137403002378174766",
+    "file_name": "HamUd5_akAAWLOm.jpg",
+    "user": {
+      "screen_name": "Forestwoodwood",
+      "name": "FOREST ALBUM 🏳️‍🌈"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HamUd5_akAAWLOm.jpg",
+    "read_time": "2026-12-28T13:01:55",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54160,
+      "timestamp": "2026-12-28T13:02:06"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.18,
+      "timestamp": "2026-12-28T13:02:03",
+      "download_attempts": 0
+    },
+    "full_text": ". \n摄影师MESOfotoBOOK的精采作品 EDGE of the WOODS\n@MESOfoto2023\n去他的X看看: EBook &amp; only Fan https://t.co/yeVjzDNeeq",
+    "publish_time": "2026-12-28T12:19:21"
+  },
+  {
+    "tweet_id": "2137403002378174766",
+    "file_name": "HamUf8absAAlAuN.jpg",
+    "user": {
+      "screen_name": "Forestwoodwood",
+      "name": "FOREST ALBUM 🏳️‍🌈"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HamUf8absAAlAuN.jpg",
+    "read_time": "2026-12-28T13:01:55",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54161,
+      "timestamp": "2026-12-28T13:02:06"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-28T13:02:03",
+      "download_attempts": 0
+    },
+    "full_text": ". \n摄影师MESOfotoBOOK的精采作品 EDGE of the WOODS\n@MESOfoto2023\n去他的X看看: EBook &amp; only Fan https://t.co/yeVjzDNeeq",
+    "publish_time": "2026-12-28T12:19:21"
+  },
+  {
+    "tweet_id": "2137403002378174766",
+    "file_name": "HamUhzOb0AA4UEK.jpg",
+    "user": {
+      "screen_name": "Forestwoodwood",
+      "name": "FOREST ALBUM 🏳️‍🌈"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HamUhzOb0AA4UEK.jpg",
+    "read_time": "2026-12-28T13:01:55",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54162,
+      "timestamp": "2026-12-28T13:02:06"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.17,
+      "timestamp": "2026-12-28T13:02:04",
+      "download_attempts": 0
+    },
+    "full_text": ". \n摄影师MESOfotoBOOK的精采作品 EDGE of the WOODS\n@MESOfoto2023\n去他的X看看: EBook &amp; only Fan https://t.co/yeVjzDNeeq",
+    "publish_time": "2026-12-28T12:19:21"
+  },
+  {
+    "tweet_id": "2137406897129218271",
+    "file_name": "lOrzEcVxjQloTN37.mp4",
+    "user": {
+      "screen_name": "hymanjuan4",
+      "name": "HL"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2137406880033189890/vid/avc1/360x640/lOrzEcVxjQloTN37.mp4?tag=29",
+    "read_time": "2026-12-28T13:01:55",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54163,
+      "timestamp": "2026-12-28T13:02:08"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.91,
+      "timestamp": "2026-12-28T13:02:06",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/L7BFyAXP0f",
+    "publish_time": "2026-12-28T12:34:50"
+  },
+  {
+    "tweet_id": "2137411873545027671",
+    "file_name": "Hamcw8MbwAAPu9P.jpg",
+    "user": {
+      "screen_name": "jinmiao819",
+      "name": "凤梨罐tou"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Hamcw8MbwAAPu9P.jpg",
+    "read_time": "2026-12-28T13:01:55",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54164,
+      "timestamp": "2026-12-28T13:02:09"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-28T13:02:08",
+      "download_attempts": 0
+    },
+    "full_text": "🤤 https://t.co/fTgITCkVgX",
+    "publish_time": "2026-12-28T12:54:36"
+  },
+  {
+    "tweet_id": "2137413120603959435",
+    "file_name": "Hamd3-gaMAAnNek.jpg",
+    "user": {
+      "screen_name": "MarcMa1991",
+      "name": "MMarc"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Hamd3-gaMAAnNek.jpg",
+    "read_time": "2026-12-28T13:01:55",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54165,
+      "timestamp": "2026-12-28T13:02:12"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-28T13:02:09",
+      "download_attempts": 0
+    },
+    "full_text": "#tanning https://t.co/k2PyxZ5DRB",
+    "publish_time": "2026-12-28T12:59:33"
+  },
+  {
+    "tweet_id": "2137413120603959435",
+    "file_name": "Hamd3-kb0AA7lI0.jpg",
+    "user": {
+      "screen_name": "MarcMa1991",
+      "name": "MMarc"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Hamd3-kb0AA7lI0.jpg",
+    "read_time": "2026-12-28T13:01:55",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54166,
+      "timestamp": "2026-12-28T13:02:12"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-28T13:02:10",
+      "download_attempts": 0
+    },
+    "full_text": "#tanning https://t.co/k2PyxZ5DRB",
+    "publish_time": "2026-12-28T12:59:33"
+  },
+  {
+    "tweet_id": "2137413120603959435",
+    "file_name": "Hamd3-na8AAtoQl.jpg",
+    "user": {
+      "screen_name": "MarcMa1991",
+      "name": "MMarc"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Hamd3-na8AAtoQl.jpg",
+    "read_time": "2026-12-28T13:01:55",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54167,
+      "timestamp": "2026-12-28T13:02:12"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-28T13:02:10",
+      "download_attempts": 0
+    },
+    "full_text": "#tanning https://t.co/k2PyxZ5DRB",
+    "publish_time": "2026-12-28T12:59:33"
+  },
+  {
+    "tweet_id": "2137413120603959435",
+    "file_name": "Hamd3-lbMAEcLee.jpg",
+    "user": {
+      "screen_name": "MarcMa1991",
+      "name": "MMarc"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Hamd3-lbMAEcLee.jpg",
+    "read_time": "2026-12-28T13:01:55",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54168,
+      "timestamp": "2026-12-28T13:02:12"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-28T13:02:10",
+      "download_attempts": 0
+    },
+    "full_text": "#tanning https://t.co/k2PyxZ5DRB",
+    "publish_time": "2026-12-28T12:59:33"
+  },
+  {
+    "tweet_id": "2137413120603959435",
+    "file_name": "Hamd3-oa0AA7ioX.jpg",
+    "user": {
+      "screen_name": "MarcMa1991",
+      "name": "MMarc"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Hamd3-oa0AA7ioX.jpg",
+    "read_time": "2026-12-28T13:01:55",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54169,
+      "timestamp": "2026-12-28T13:02:12"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-28T13:02:11",
+      "download_attempts": 0
+    },
+    "full_text": "#tanning https://t.co/k2PyxZ5DRB",
+    "publish_time": "2026-12-28T12:59:33"
   }
 ]
