@@ -3826,6 +3826,32 @@
     "publish_time": "2026-12-28T21:09:09"
   },
   {
+    "tweet_id": "2137538609079292235",
+    "file_name": "HaoQCAKbgAEXjjv.jpg",
+    "user": {
+      "screen_name": "Lhes2f",
+      "name": "L"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaoQCAKbgAEXjjv.jpg",
+    "read_time": "2026-12-29T15:03:19",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54360,
+      "timestamp": "2026-12-29T15:03:22"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-29T15:03:20",
+      "download_attempts": 0
+    },
+    "full_text": "有人说话嘛 https://t.co/vU4lc6Y2tN",
+    "publish_time": "2026-12-28T21:18:12"
+  },
+  {
     "tweet_id": "2137538882241728725",
     "file_name": "HaoQR1JaIAA9_z7.jpg",
     "user": {
