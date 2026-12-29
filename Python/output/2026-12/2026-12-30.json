@@ -349,19 +349,17 @@
     "media_type": "videos",
     "url": "https://video.twimg.com/amplify_video/2137959354427121664/vid/avc1/1080x1920/J3vJBMJ73Vocx3Za.mp4?tag=29",
     "read_time": "2026-12-30T03:01:45",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "urllib3 HTTPError ('Connection aborted.', TimeoutError('The write operation timed out'))",
-      "timestamp": "2026-12-30T03:02:08",
-      "notification_sent": false
+      "success": true,
+      "message_id": 54507,
+      "timestamp": "2026-12-30T04:02:09"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 33.72,
-      "timestamp": "2026-12-30T03:01:48",
+      "timestamp": "2026-12-30T04:02:03",
       "download_attempts": 0
     },
     "full_text": "The feeling of fucking is so good.\n🍑：@heijinrexue \nfansone：https://t.co/KUfLj1XYFz\nMy 1:1 anal masturbator⬇️\nhttps://t.co/mqCT2yvSwp https://t.co/RNVNsGrwlK",
@@ -377,19 +375,17 @@
     "media_type": "images",
     "url": "https://pbs.twimg.com/media/HauQSL1awAEZUg2.jpg",
     "read_time": "2026-12-30T03:01:45",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "urllib3 HTTPError ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-      "timestamp": "2026-12-30T03:02:09",
-      "notification_sent": false
+      "success": true,
+      "message_id": 54508,
+      "timestamp": "2026-12-30T04:02:11"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.09,
-      "timestamp": "2026-12-30T03:02:08",
+      "timestamp": "2026-12-30T04:02:10",
       "download_attempts": 0
     },
     "full_text": "https://t.co/t3YWOhfx2q",
@@ -405,19 +401,17 @@
     "media_type": "images",
     "url": "https://pbs.twimg.com/media/HauQSLpaAAAbn5I.jpg",
     "read_time": "2026-12-30T03:01:45",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "urllib3 HTTPError ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
-      "timestamp": "2026-12-30T03:02:09",
-      "notification_sent": false
+      "success": true,
+      "message_id": 54509,
+      "timestamp": "2026-12-30T04:02:11"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.06,
-      "timestamp": "2026-12-30T03:02:08",
+      "timestamp": "2026-12-30T04:02:10",
       "download_attempts": 0
     },
     "full_text": "https://t.co/t3YWOhfx2q",
@@ -526,5 +520,57 @@
     },
     "full_text": "短髮好像也不賴🫪✨✨ https://t.co/ej6cb0WglN",
     "publish_time": "2026-12-30T02:03:11"
+  },
+  {
+    "tweet_id": "2137990888492265921",
+    "file_name": "HaurYS_aEAA9xhP.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HaurYS_aEAA9xhP.jpg",
+    "read_time": "2026-12-30T04:02:02",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54510,
+      "timestamp": "2026-12-30T04:02:12"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-30T04:02:11",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/p3RC0XIK1Z",
+    "publish_time": "2026-12-30T03:15:24"
+  },
+  {
+    "tweet_id": "2137994075538382959",
+    "file_name": "HauuRrkasAEIajz.jpg",
+    "user": {
+      "screen_name": "ibysun_",
+      "name": "土土土土土土"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HauuRrkasAEIajz.jpg",
+    "read_time": "2026-12-30T04:02:02",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54511,
+      "timestamp": "2026-12-30T04:02:13"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-30T04:02:12",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/1SEx6x6QAB",
+    "publish_time": "2026-12-30T03:28:04"
   }
 ]
