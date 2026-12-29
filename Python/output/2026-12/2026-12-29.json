@@ -583,19 +583,17 @@
     "media_type": "videos",
     "url": "https://video.twimg.com/amplify_video/2137711809541160960/vid/avc1/1080x1344/0JSfFBgH_IJwZSWB.mp4?tag=29",
     "read_time": "2026-12-29T09:02:06",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "urllib3 HTTPError ('Connection aborted.', TimeoutError('The write operation timed out'))",
-      "timestamp": "2026-12-29T09:02:41",
-      "notification_sent": false
+      "success": true,
+      "message_id": 54314,
+      "timestamp": "2026-12-29T10:01:51"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 7.85,
-      "timestamp": "2026-12-29T09:02:21",
+      "timestamp": "2026-12-29T10:01:46",
       "download_attempts": 0
     },
     "full_text": "📝再谈Tumblr： 平台目前以 Z 世代（18-24 岁为主）和千禧一代为核心，主要活跃着同人创作（Fandom）、艺术摄影、小众兴趣和亚文化社群。\nTumblr 自 2022 年底放宽了 2018 https://t.co/hSo3GaDxMI",
@@ -782,5 +780,187 @@
     },
     "full_text": "yehao2023   野好 https://t.co/9p4KHYuBE8",
     "publish_time": "2026-12-29T08:54:44"
+  },
+  {
+    "tweet_id": "2137721057029296359",
+    "file_name": "nJYRIpa_B-nktwAX.mp4",
+    "user": {
+      "screen_name": "Big_straight_H",
+      "name": "荒"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2135135448158605312/vid/avc1/1280x720/nJYRIpa_B-nktwAX.mp4?tag=29",
+    "read_time": "2026-12-29T10:01:45",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54315,
+      "timestamp": "2026-12-29T10:01:53"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 9.1,
+      "timestamp": "2026-12-29T10:01:51",
+      "download_attempts": 0
+    },
+    "full_text": "這個版本好可愛😻 https://t.co/vFT7Bpmvsl",
+    "publish_time": "2026-12-29T09:23:11"
+  },
+  {
+    "tweet_id": "2137722497378451695",
+    "file_name": "AdGqjdj3tpgILgVL.mp4",
+    "user": {
+      "screen_name": "BBoy1069",
+      "name": "我是臭直男"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2137722445293568000/vid/avc1/720x1280/AdGqjdj3tpgILgVL.mp4?tag=14",
+    "read_time": "2026-12-29T10:01:45",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54316,
+      "timestamp": "2026-12-29T10:01:55"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 4.03,
+      "timestamp": "2026-12-29T10:01:53",
+      "download_attempts": 0
+    },
+    "full_text": "【2026年12月29日】今日資源已經更新！以下視頻與更新資源無關！ https://t.co/aPqfGx3fpj",
+    "publish_time": "2026-12-29T09:28:54"
+  },
+  {
+    "tweet_id": "2137726163644723418",
+    "file_name": "Haq6nZWaUAA8q95.jpg",
+    "user": {
+      "screen_name": "Forestwoodwood",
+      "name": "FOREST ALBUM 🏳️‍🌈"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Haq6nZWaUAA8q95.jpg",
+    "read_time": "2026-12-29T10:01:45",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54317,
+      "timestamp": "2026-12-29T10:01:56"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-29T10:01:55",
+      "download_attempts": 0
+    },
+    "full_text": "👬🏻好友聚聚 💦\n\nAllen @Allen68840276 \n夜未央 @lee9132 https://t.co/8GACWt9pdY",
+    "publish_time": "2026-12-29T09:43:29"
+  },
+  {
+    "tweet_id": "2137726163644723418",
+    "file_name": "Haq6nZRa4AEtQgf.jpg",
+    "user": {
+      "screen_name": "Forestwoodwood",
+      "name": "FOREST ALBUM 🏳️‍🌈"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Haq6nZRa4AEtQgf.jpg",
+    "read_time": "2026-12-29T10:01:45",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54318,
+      "timestamp": "2026-12-29T10:01:56"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-29T10:01:55",
+      "download_attempts": 0
+    },
+    "full_text": "👬🏻好友聚聚 💦\n\nAllen @Allen68840276 \n夜未央 @lee9132 https://t.co/8GACWt9pdY",
+    "publish_time": "2026-12-29T09:43:29"
+  },
+  {
+    "tweet_id": "2137726427239952605",
+    "file_name": "Haq62UVbUAA5_Ta.jpg",
+    "user": {
+      "screen_name": "hbcssg",
+      "name": "美滋滋"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Haq62UVbUAA5_Ta.jpg",
+    "read_time": "2026-12-29T10:01:45",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54319,
+      "timestamp": "2026-12-29T10:01:57"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-29T10:01:56",
+      "download_attempts": 0
+    },
+    "full_text": "🩲：STELLGLIE星辰赋予 https://t.co/keOPBipViX",
+    "publish_time": "2026-12-29T09:44:31"
+  },
+  {
+    "tweet_id": "2137726427239952605",
+    "file_name": "Haq62UXa4AADH4a.jpg",
+    "user": {
+      "screen_name": "hbcssg",
+      "name": "美滋滋"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Haq62UXa4AADH4a.jpg",
+    "read_time": "2026-12-29T10:01:45",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54320,
+      "timestamp": "2026-12-29T10:01:57"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-29T10:01:57",
+      "download_attempts": 0
+    },
+    "full_text": "🩲：STELLGLIE星辰赋予 https://t.co/keOPBipViX",
+    "publish_time": "2026-12-29T09:44:31"
+  },
+  {
+    "tweet_id": "2137727501350949144",
+    "file_name": "Haq7016bUAAwdmg.jpg",
+    "user": {
+      "screen_name": "hbcssg",
+      "name": "美滋滋"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Haq7016bUAAwdmg.jpg",
+    "read_time": "2026-12-29T10:01:45",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54321,
+      "timestamp": "2026-12-29T10:01:58"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-29T10:01:58",
+      "download_attempts": 0
+    },
+    "full_text": "超绝yw https://t.co/KETjivf4Is",
+    "publish_time": "2026-12-29T09:48:48"
   }
 ]
