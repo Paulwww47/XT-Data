@@ -4829,7 +4829,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (54.42MB > 50.00MB)",
       "timestamp": "2026-12-29T22:03:47",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -5048,5 +5048,109 @@
     },
     "full_text": "#温域venteryu \n#温域 https://t.co/ePDp039Q0U",
     "publish_time": "2026-12-29T21:58:34"
+  },
+  {
+    "tweet_id": "2137913793716146625",
+    "file_name": "HatlQorb0AAa-fF.jpg",
+    "user": {
+      "screen_name": "zh60016245",
+      "name": "有包皮把半面遮"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HatlQorb0AAa-fF.jpg",
+    "read_time": "2026-12-29T23:01:56",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54479,
+      "timestamp": "2026-12-29T23:01:59"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-29T23:01:57",
+      "download_attempts": 0
+    },
+    "full_text": "新店打卡 https://t.co/SHVJeoI75c",
+    "publish_time": "2026-12-29T22:09:03"
+  },
+  {
+    "tweet_id": "2137915152398012614",
+    "file_name": "Hatmfwob0AETrgU.jpg",
+    "user": {
+      "screen_name": "s22676470",
+      "name": "Vid"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Hatmfwob0AETrgU.jpg",
+    "read_time": "2026-12-29T23:01:56",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54480,
+      "timestamp": "2026-12-29T23:02:00"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.06,
+      "timestamp": "2026-12-29T23:01:59",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/jNwDAeGd0v",
+    "publish_time": "2026-12-29T22:14:27"
+  },
+  {
+    "tweet_id": "2137924354453463179",
+    "file_name": "Hatu26paIAEf6GF.jpg",
+    "user": {
+      "screen_name": "SEYIPHOTOMAN",
+      "name": "SEYIPHOTOMAN"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Hatu26paIAEf6GF.jpg",
+    "read_time": "2026-12-29T23:01:55",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54481,
+      "timestamp": "2026-12-29T23:02:01"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-29T23:02:00",
+      "download_attempts": 0
+    },
+    "full_text": "林屿辰新作品 https://t.co/jH3ISoKOGY",
+    "publish_time": "2026-12-29T22:51:01"
+  },
+  {
+    "tweet_id": "2137925260133749102",
+    "file_name": "Pb7x6QK5j9xIhIRH.mp4",
+    "user": {
+      "screen_name": "hhh752093296",
+      "name": "大力宝宝"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2137925226453458944/vid/avc1/720x1280/Pb7x6QK5j9xIhIRH.mp4?tag=29",
+    "read_time": "2026-12-29T23:01:56",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54482,
+      "timestamp": "2026-12-29T23:02:04"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.69,
+      "timestamp": "2026-12-29T23:02:02",
+      "download_attempts": 0
+    },
+    "full_text": "🥵 https://t.co/rR1WlBkkJP",
+    "publish_time": "2026-12-29T22:54:37"
   }
 ]
