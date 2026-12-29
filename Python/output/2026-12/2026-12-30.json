@@ -15,7 +15,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (64.56MB > 50.00MB)",
       "timestamp": "2026-12-30T00:02:04",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -26,5 +26,317 @@
     },
     "full_text": "https://t.co/qp298tV4k1",
     "publish_time": "2026-12-30T00:00:12"
+  },
+  {
+    "tweet_id": "2137942044698120339",
+    "file_name": "Hat-85OaAAA4GFo.jpg",
+    "user": {
+      "screen_name": "Ykmkzq8",
+      "name": "ykm"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Hat-85OaAAA4GFo.jpg",
+    "read_time": "2026-12-30T01:01:48",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54491,
+      "timestamp": "2026-12-30T01:01:52"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2026-12-30T01:01:49",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/CXG68kPhtH",
+    "publish_time": "2026-12-30T00:01:19"
+  },
+  {
+    "tweet_id": "2137942839317438772",
+    "file_name": "9Z1Pr4tBBQg2xfzG.mp4",
+    "user": {
+      "screen_name": "hymanjuan4",
+      "name": "HL"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2137942803191885824/vid/avc1/720x1280/9Z1Pr4tBBQg2xfzG.mp4?tag=29",
+    "read_time": "2026-12-30T01:01:48",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54492,
+      "timestamp": "2026-12-30T01:01:55"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 2.44,
+      "timestamp": "2026-12-30T01:01:52",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/5uy5Xp516s",
+    "publish_time": "2026-12-30T00:04:28"
+  },
+  {
+    "tweet_id": "2137942908007563453",
+    "file_name": "rKspIQHZY9OxQaPJ.mp4",
+    "user": {
+      "screen_name": "hymanjuan4",
+      "name": "HL"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2137942892421496832/vid/avc1/360x640/rKspIQHZY9OxQaPJ.mp4?tag=29",
+    "read_time": "2026-12-30T01:01:48",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54493,
+      "timestamp": "2026-12-30T01:01:57"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.26,
+      "timestamp": "2026-12-30T01:01:56",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/acnd0ql7AK",
+    "publish_time": "2026-12-30T00:04:44"
+  },
+  {
+    "tweet_id": "2137947539215413716",
+    "file_name": "HauD80-bcAAD8xb.jpg",
+    "user": {
+      "screen_name": "wngyngh44820470",
+      "name": "SJerry"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HauD80-bcAAD8xb.jpg",
+    "read_time": "2026-12-30T01:01:48",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54494,
+      "timestamp": "2026-12-30T01:01:58"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-30T01:01:57",
+      "download_attempts": 0
+    },
+    "full_text": "睡不着 飞一把.. https://t.co/X1eV2Ivi7J",
+    "publish_time": "2026-12-30T00:23:09"
+  },
+  {
+    "tweet_id": "2137948126455677181",
+    "file_name": "HauEeM2bcAM9QN5.jpg",
+    "user": {
+      "screen_name": "da90644084",
+      "name": "da_da"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HauEeM2bcAM9QN5.jpg",
+    "read_time": "2026-12-30T01:01:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54495,
+      "timestamp": "2026-12-30T01:01:59"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.18,
+      "timestamp": "2026-12-30T01:01:58",
+      "download_attempts": 0
+    },
+    "full_text": "随便穿了一些原味 https://t.co/QoA1L1JxqM",
+    "publish_time": "2026-12-30T00:25:29"
+  },
+  {
+    "tweet_id": "2137948464008802467",
+    "file_name": "HauEx0EWwAEp7Bp.jpg",
+    "user": {
+      "screen_name": "l_srui",
+      "name": "SruiL"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HauEx0EWwAEp7Bp.jpg",
+    "read_time": "2026-12-30T01:01:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54496,
+      "timestamp": "2026-12-30T01:01:59"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-30T01:01:59",
+      "download_attempts": 0
+    },
+    "full_text": "无聊啊 #柳州 #直男 https://t.co/JxN000qLH0",
+    "publish_time": "2026-12-30T00:26:49"
+  },
+  {
+    "tweet_id": "2137948546624348619",
+    "file_name": "HauE2wXakAA22Oc.jpg",
+    "user": {
+      "screen_name": "hairyman9988",
+      "name": "hairyman9527"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HauE2wXakAA22Oc.jpg",
+    "read_time": "2026-12-30T01:01:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54497,
+      "timestamp": "2026-12-30T01:02:00"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.18,
+      "timestamp": "2026-12-30T01:01:59",
+      "download_attempts": 0
+    },
+    "full_text": "update 260 videos...\nhttps://t.co/b4Bb3AAXRt https://t.co/Ywy2q1zH7n",
+    "publish_time": "2026-12-30T00:27:09"
+  },
+  {
+    "tweet_id": "2137951592426963101",
+    "file_name": "HauHn7ZXwAAV6W_.jpg",
+    "user": {
+      "screen_name": "wsq1998",
+      "name": "/"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HauHn7ZXwAAV6W_.jpg",
+    "read_time": "2026-12-30T01:01:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54498,
+      "timestamp": "2026-12-30T01:02:02"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-30T01:02:00",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/0JxjkNKDca",
+    "publish_time": "2026-12-30T00:39:15"
+  },
+  {
+    "tweet_id": "2137955625116283307",
+    "file_name": "YwH5G6ZIOyt63Y6F.mp4",
+    "user": {
+      "screen_name": "LiugangLogan",
+      "name": "刘刚Logan"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2137955563103453184/vid/avc1/1080x1920/YwH5G6ZIOyt63Y6F.mp4?tag=29",
+    "read_time": "2026-12-30T01:01:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54499,
+      "timestamp": "2026-12-30T01:02:05"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 5.54,
+      "timestamp": "2026-12-30T01:02:02",
+      "download_attempts": 0
+    },
+    "full_text": "真有这么好闻吗？\n\n防丢@Wanghanzhe1S https://t.co/EbPM1bfOWa",
+    "publish_time": "2026-12-30T00:55:16"
+  },
+  {
+    "tweet_id": "2137956512811327908",
+    "file_name": "HauMGufbcAAzqjk.jpg",
+    "user": {
+      "screen_name": "chenchenbuxiao",
+      "name": "陈陈不小"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HauMGufbcAAzqjk.jpg",
+    "read_time": "2026-12-30T01:01:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54500,
+      "timestamp": "2026-12-30T01:02:07"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-30T01:02:05",
+      "download_attempts": 0
+    },
+    "full_text": "window seat, please.\n@marcuse_mar @chenchenbuxiao https://t.co/TjU4Ag9XGD",
+    "publish_time": "2026-12-30T00:58:48"
+  },
+  {
+    "tweet_id": "2137956512811327908",
+    "file_name": "HauMGudagAANJM8.jpg",
+    "user": {
+      "screen_name": "chenchenbuxiao",
+      "name": "陈陈不小"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HauMGudagAANJM8.jpg",
+    "read_time": "2026-12-30T01:01:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54501,
+      "timestamp": "2026-12-30T01:02:07"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2026-12-30T01:02:05",
+      "download_attempts": 0
+    },
+    "full_text": "window seat, please.\n@marcuse_mar @chenchenbuxiao https://t.co/TjU4Ag9XGD",
+    "publish_time": "2026-12-30T00:58:48"
+  },
+  {
+    "tweet_id": "2137956512811327908",
+    "file_name": "HauMGuia4AA8bPR.jpg",
+    "user": {
+      "screen_name": "chenchenbuxiao",
+      "name": "陈陈不小"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HauMGuia4AA8bPR.jpg",
+    "read_time": "2026-12-30T01:01:49",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54502,
+      "timestamp": "2026-12-30T01:02:07"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.17,
+      "timestamp": "2026-12-30T01:02:05",
+      "download_attempts": 0
+    },
+    "full_text": "window seat, please.\n@marcuse_mar @chenchenbuxiao https://t.co/TjU4Ag9XGD",
+    "publish_time": "2026-12-30T00:58:48"
   }
 ]

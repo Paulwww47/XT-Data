@@ -5195,7 +5195,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (243.32MB > 50.00MB)",
       "timestamp": "2026-12-30T00:01:48",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
