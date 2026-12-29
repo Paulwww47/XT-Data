@@ -1,0 +1,30 @@
+[
+  {
+    "tweet_id": "2137941765000941845",
+    "file_name": "PSqlt6Soc8W488HF.mp4",
+    "user": {
+      "screen_name": "aowuyoujin",
+      "name": "aowuyoujin"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2137941101424340993/vid/avc1/1280x720/PSqlt6Soc8W488HF.mp4?tag=29",
+    "read_time": "2026-12-30T00:01:44",
+    "is_uploaded": false,
+    "upload_info": {
+      "success": false,
+      "error_type": "file_too_large",
+      "message": "videos大小超标 (64.56MB > 50.00MB)",
+      "timestamp": "2026-12-30T00:02:04",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
+    "download_info": {
+      "success": true,
+      "size_mb": 64.56,
+      "timestamp": "2026-12-30T00:02:04",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/qp298tV4k1",
+    "publish_time": "2026-12-30T00:00:12"
+  }
+]
