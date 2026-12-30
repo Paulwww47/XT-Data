@@ -3735,7 +3735,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (213.73MB > 50.00MB)",
       "timestamp": "2026-12-30T19:03:40",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -3876,5 +3876,473 @@
     },
     "full_text": "洗脚 https://t.co/pe3Q0KNfdO",
     "publish_time": "2026-12-30T18:58:12"
+  },
+  {
+    "tweet_id": "2138229255834341803",
+    "file_name": "HayEKHgbgAAkjcU.jpg",
+    "user": {
+      "screen_name": "imfenshuajiang",
+      "name": "我是一个粉刷匠"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HayEKHgbgAAkjcU.jpg",
+    "read_time": "2026-12-30T20:01:46",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54640,
+      "timestamp": "2026-12-30T20:01:49"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-30T20:01:46",
+      "download_attempts": 0
+    },
+    "full_text": "就这样吧 https://t.co/ZoZeYa0EP4",
+    "publish_time": "2026-12-30T19:02:35"
+  },
+  {
+    "tweet_id": "2138229255834341803",
+    "file_name": "HayEKHha4AEKCdf.jpg",
+    "user": {
+      "screen_name": "imfenshuajiang",
+      "name": "我是一个粉刷匠"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HayEKHha4AEKCdf.jpg",
+    "read_time": "2026-12-30T20:01:46",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54641,
+      "timestamp": "2026-12-30T20:01:49"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-30T20:01:46",
+      "download_attempts": 0
+    },
+    "full_text": "就这样吧 https://t.co/ZoZeYa0EP4",
+    "publish_time": "2026-12-30T19:02:35"
+  },
+  {
+    "tweet_id": "2138229255834341803",
+    "file_name": "HayEKHfb0AA0DU8.jpg",
+    "user": {
+      "screen_name": "imfenshuajiang",
+      "name": "我是一个粉刷匠"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HayEKHfb0AA0DU8.jpg",
+    "read_time": "2026-12-30T20:01:46",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54642,
+      "timestamp": "2026-12-30T20:01:49"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-30T20:01:47",
+      "download_attempts": 0
+    },
+    "full_text": "就这样吧 https://t.co/ZoZeYa0EP4",
+    "publish_time": "2026-12-30T19:02:35"
+  },
+  {
+    "tweet_id": "2138230367954043023",
+    "file_name": "KGwVuwT_6S6D5D2E.mp4",
+    "user": {
+      "screen_name": "YAWARUKAS_X",
+      "name": "YAWARUKAS"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2138230317173673984/vid/avc1/1440x2560/KGwVuwT_6S6D5D2E.mp4?tag=29",
+    "read_time": "2026-12-30T20:01:46",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54643,
+      "timestamp": "2026-12-30T20:01:53"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 5.8,
+      "timestamp": "2026-12-30T20:01:49",
+      "download_attempts": 0
+    },
+    "full_text": "晃晃\n\nhttps://t.co/dVfiO9c4MN https://t.co/khAtQNkgKN",
+    "publish_time": "2026-12-30T19:07:00"
+  },
+  {
+    "tweet_id": "2138230590310920423",
+    "file_name": "HayFYdyaEAAZfLk.jpg",
+    "user": {
+      "screen_name": "youan1144",
+      "name": "YOUAN"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HayFYdyaEAAZfLk.jpg",
+    "read_time": "2026-12-30T20:01:46",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54644,
+      "timestamp": "2026-12-30T20:01:54"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-30T20:01:53",
+      "download_attempts": 0
+    },
+    "full_text": "曼谷遇见的帅哥身材都好好 https://t.co/t3DkJdDneJ",
+    "publish_time": "2026-12-30T19:07:53"
+  },
+  {
+    "tweet_id": "2138230590310920423",
+    "file_name": "HayFYd0bsAAXGOt.jpg",
+    "user": {
+      "screen_name": "youan1144",
+      "name": "YOUAN"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HayFYd0bsAAXGOt.jpg",
+    "read_time": "2026-12-30T20:01:46",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54645,
+      "timestamp": "2026-12-30T20:01:54"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-30T20:01:53",
+      "download_attempts": 0
+    },
+    "full_text": "曼谷遇见的帅哥身材都好好 https://t.co/t3DkJdDneJ",
+    "publish_time": "2026-12-30T19:07:53"
+  },
+  {
+    "tweet_id": "2138231198455628092",
+    "file_name": "b_09f7lr40JMviz8.mp4",
+    "user": {
+      "screen_name": "Divo1765100",
+      "name": "Divo"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2138231177739980800/vid/avc1/686x1074/b_09f7lr40JMviz8.mp4?tag=29",
+    "read_time": "2026-12-30T20:01:46",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54646,
+      "timestamp": "2026-12-30T20:01:56"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.08,
+      "timestamp": "2026-12-30T20:01:54",
+      "download_attempts": 0
+    },
+    "full_text": "rainy days. Wat to do? https://t.co/B5wE7Dz6li",
+    "publish_time": "2026-12-30T19:10:18"
+  },
+  {
+    "tweet_id": "2138232525424300050",
+    "file_name": "HayHJTRb0AAvK8j.jpg",
+    "user": {
+      "screen_name": "youan1144",
+      "name": "YOUAN"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HayHJTRb0AAvK8j.jpg",
+    "read_time": "2026-12-30T20:01:46",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54647,
+      "timestamp": "2026-12-30T20:01:57"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2026-12-30T20:01:56",
+      "download_attempts": 0
+    },
+    "full_text": "想射 https://t.co/b9dVwkrcpD",
+    "publish_time": "2026-12-30T19:15:35"
+  },
+  {
+    "tweet_id": "2138232525424300050",
+    "file_name": "HayHJTQaIAA8q6H.jpg",
+    "user": {
+      "screen_name": "youan1144",
+      "name": "YOUAN"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HayHJTQaIAA8q6H.jpg",
+    "read_time": "2026-12-30T20:01:46",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54648,
+      "timestamp": "2026-12-30T20:01:57"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-30T20:01:56",
+      "download_attempts": 0
+    },
+    "full_text": "想射 https://t.co/b9dVwkrcpD",
+    "publish_time": "2026-12-30T19:15:35"
+  },
+  {
+    "tweet_id": "2138233402881139115",
+    "file_name": "HayHsSUaYAA60dE.jpg",
+    "user": {
+      "screen_name": "huang121687",
+      "name": "城沐-男体摄影"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HayHsSUaYAA60dE.jpg",
+    "read_time": "2026-12-30T20:01:46",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54649,
+      "timestamp": "2026-12-30T20:01:58"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-30T20:01:57",
+      "download_attempts": 0
+    },
+    "full_text": "#杭州约拍 https://t.co/YW4dK5bNRB",
+    "publish_time": "2026-12-30T19:19:04"
+  },
+  {
+    "tweet_id": "2138233402881139115",
+    "file_name": "HayHsSVawAAkr89.jpg",
+    "user": {
+      "screen_name": "huang121687",
+      "name": "城沐-男体摄影"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HayHsSVawAAkr89.jpg",
+    "read_time": "2026-12-30T20:01:46",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54650,
+      "timestamp": "2026-12-30T20:01:58"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-30T20:01:57",
+      "download_attempts": 0
+    },
+    "full_text": "#杭州约拍 https://t.co/YW4dK5bNRB",
+    "publish_time": "2026-12-30T19:19:04"
+  },
+  {
+    "tweet_id": "2138234408457195667",
+    "file_name": "HayI2_caUAAj9AR.jpg",
+    "user": {
+      "screen_name": "Divo1765100",
+      "name": "Divo"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HayI2_caUAAj9AR.jpg",
+    "read_time": "2026-12-30T20:01:46",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54651,
+      "timestamp": "2026-12-30T20:02:00"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.2,
+      "timestamp": "2026-12-30T20:01:58",
+      "download_attempts": 0
+    },
+    "full_text": "🐈‍⬛ https://t.co/PDyUxNUsob",
+    "publish_time": "2026-12-30T19:23:04"
+  },
+  {
+    "tweet_id": "2138234408457195667",
+    "file_name": "HayI28bbQAAs3zc.jpg",
+    "user": {
+      "screen_name": "Divo1765100",
+      "name": "Divo"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HayI28bbQAAs3zc.jpg",
+    "read_time": "2026-12-30T20:01:46",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54652,
+      "timestamp": "2026-12-30T20:02:00"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2026-12-30T20:01:58",
+      "download_attempts": 0
+    },
+    "full_text": "🐈‍⬛ https://t.co/PDyUxNUsob",
+    "publish_time": "2026-12-30T19:23:04"
+  },
+  {
+    "tweet_id": "2138238658146967657",
+    "file_name": "HayMuSGbkAAf9-z.jpg",
+    "user": {
+      "screen_name": "derekiiicc",
+      "name": "Derekiii"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HayMuSGbkAAf9-z.jpg",
+    "read_time": "2026-12-30T20:01:46",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54653,
+      "timestamp": "2026-12-30T20:02:01"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.17,
+      "timestamp": "2026-12-30T20:02:00",
+      "download_attempts": 0
+    },
+    "full_text": "Hins我们下次再见啦！ https://t.co/XhEDWG7x70",
+    "publish_time": "2026-12-30T19:39:57"
+  },
+  {
+    "tweet_id": "2138239997023260804",
+    "file_name": "HayN8IgaUAESG_b.jpg",
+    "user": {
+      "screen_name": "Hunker50054218",
+      "name": "Hunker"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HayN8IgaUAESG_b.jpg",
+    "read_time": "2026-12-30T20:01:46",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54654,
+      "timestamp": "2026-12-30T20:02:03"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2026-12-30T20:02:01",
+      "download_attempts": 0
+    },
+    "full_text": "来条狗给我踹一下 https://t.co/z2byg4QPiQ",
+    "publish_time": "2026-12-30T19:45:16"
+  },
+  {
+    "tweet_id": "2138239997023260804",
+    "file_name": "HayN8Ifb0AApx22.jpg",
+    "user": {
+      "screen_name": "Hunker50054218",
+      "name": "Hunker"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HayN8Ifb0AApx22.jpg",
+    "read_time": "2026-12-30T20:01:46",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54655,
+      "timestamp": "2026-12-30T20:02:03"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-30T20:02:01",
+      "download_attempts": 0
+    },
+    "full_text": "来条狗给我踹一下 https://t.co/z2byg4QPiQ",
+    "publish_time": "2026-12-30T19:45:16"
+  },
+  {
+    "tweet_id": "2138239997023260804",
+    "file_name": "HayN8OAaAAA-HtO.jpg",
+    "user": {
+      "screen_name": "Hunker50054218",
+      "name": "Hunker"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HayN8OAaAAA-HtO.jpg",
+    "read_time": "2026-12-30T20:01:46",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54656,
+      "timestamp": "2026-12-30T20:02:03"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2026-12-30T20:02:01",
+      "download_attempts": 0
+    },
+    "full_text": "来条狗给我踹一下 https://t.co/z2byg4QPiQ",
+    "publish_time": "2026-12-30T19:45:16"
+  },
+  {
+    "tweet_id": "2138239997023260804",
+    "file_name": "HayN8IfaoAAdF5_.jpg",
+    "user": {
+      "screen_name": "Hunker50054218",
+      "name": "Hunker"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HayN8IfaoAAdF5_.jpg",
+    "read_time": "2026-12-30T20:01:46",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54657,
+      "timestamp": "2026-12-30T20:02:03"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2026-12-30T20:02:01",
+      "download_attempts": 0
+    },
+    "full_text": "来条狗给我踹一下 https://t.co/z2byg4QPiQ",
+    "publish_time": "2026-12-30T19:45:16"
   }
 ]
