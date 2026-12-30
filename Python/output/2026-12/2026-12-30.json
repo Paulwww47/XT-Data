@@ -598,5 +598,31 @@
     },
     "full_text": "✈️ https://t.co/SSOaap67RQ",
     "publish_time": "2026-12-30T05:31:46"
+  },
+  {
+    "tweet_id": "2138062527041089715",
+    "file_name": "ry22CvNOsI1iVpYS.mp4",
+    "user": {
+      "screen_name": "Zach_8612",
+      "name": "墨亓"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2138062480190644225/vid/avc1/720x1280/ry22CvNOsI1iVpYS.mp4?tag=29",
+    "read_time": "2026-12-30T08:01:50",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54513,
+      "timestamp": "2026-12-30T08:01:53"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.71,
+      "timestamp": "2026-12-30T08:01:50",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/mFz7Pb8H1v",
+    "publish_time": "2026-12-30T08:00:04"
   }
 ]
