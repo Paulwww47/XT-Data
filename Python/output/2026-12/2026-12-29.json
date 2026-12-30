@@ -5128,6 +5128,32 @@
     "publish_time": "2026-12-29T22:51:01"
   },
   {
+    "tweet_id": "2137925242454753523",
+    "file_name": "Hatvqkpa4AEWu5y.jpg",
+    "user": {
+      "screen_name": "BBooao111",
+      "name": "黑包"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Hatvqkpa4AEWu5y.jpg",
+    "read_time": "2026-12-30T19:03:23",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54626,
+      "timestamp": "2026-12-30T19:03:26"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.05,
+      "timestamp": "2026-12-30T19:03:24",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/wuF50bnNh7",
+    "publish_time": "2026-12-29T22:54:33"
+  },
+  {
     "tweet_id": "2137925260133749102",
     "file_name": "Pb7x6QK5j9xIhIRH.mp4",
     "user": {

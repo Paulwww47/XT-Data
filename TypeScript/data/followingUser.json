@@ -1361,6 +1361,20 @@
     }
   },
   {
+    "restId": "2127059714873974784",
+    "legacy": {
+      "name": "黑包",
+      "screenName": "BBooao111",
+      "createdAt": "Sun Nov 29 15:20:49 +0000 2026",
+      "description": "Hobbies are wide-ranging /🌟/1\nDouyin:@黑包",
+      "entities": {
+        "description": {}
+      },
+      "profileBannerUrl": "https://pbs.twimg.com/profile_banners/2127059714873974784/1798539598",
+      "profileImageUrlHttps": ""
+    }
+  },
+  {
     "restId": "1600432189396914176",
     "legacy": {
       "name": "我是臭直男",
@@ -1590,10 +1604,10 @@
   {
     "restId": "1546530640538914818",
     "legacy": {
-      "name": "布兰克(上海中)",
+      "name": "布兰克(近期更新)",
       "screenName": "Blank_HbWh",
       "createdAt": "Mon Jul 11 16:23:41 +0000 2022",
-      "description": "武汉 1S\n下一站广州",
+      "description": "按摩技师  941963\n非诚勿扰\n🉑留微信   有🚪可抵定金",
       "entities": {
         "description": {}
       },
@@ -3436,6 +3450,20 @@
     }
   },
   {
+    "restId": "2124444537007550465",
+    "legacy": {
+      "name": "Everyfirst",
+      "screenName": "Everyfirst0001",
+      "createdAt": "Sun Nov 22 10:09:05 +0000 2026",
+      "description": "Dom。喜瘦。喜薄肌。",
+      "entities": {
+        "description": {}
+      },
+      "profileBannerUrl": "https://pbs.twimg.com/profile_banners/2124444537007550465/1795342327",
+      "profileImageUrlHttps": ""
+    }
+  },
+  {
     "restId": "1533496279497551873",
     "legacy": {
       "name": "GuiltyAsSin?",
@@ -4226,6 +4254,20 @@
     }
   },
   {
+    "restId": "2074686230684631040",
+    "legacy": {
+      "name": "一八六高壮肌肉男",
+      "screenName": "Gustavojus7",
+      "createdAt": "Wed Jul 08 02:46:05 +0000 2026",
+      "description": "05年 186 81kg 直男 Base 广州/深圳\nq：2669976811",
+      "entities": {
+        "description": {}
+      },
+      "profileBannerUrl": "https://pbs.twimg.com/profile_banners/2074686230684631040/1797751046",
+      "profileImageUrlHttps": ""
+    }
+  },
+  {
     "restId": "1043486038965014528",
     "legacy": {
       "name": "顾小五。",
@@ -4777,7 +4819,7 @@
       "name": "江竖",
       "screenName": "HONCNS",
       "createdAt": "Sun Apr 12 05:45:57 +0000 2015",
-      "description": "📍成都\n东北小伙计 /@honcn /🎵📕同名",
+      "description": "📍成都\n另一个我 @honcn /🎵📕同名 / 出原",
       "entities": {
         "description": {}
       },
@@ -4944,6 +4986,20 @@
         }
       },
       "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1330288601322676228/1705608521",
+      "profileImageUrlHttps": ""
+    }
+  },
+  {
+    "restId": "1247817382229245952",
+    "legacy": {
+      "name": "古月",
+      "screenName": "HuJie_PEK",
+      "createdAt": "Wed Apr 08 09:24:09 +0000 2020",
+      "description": "Too lazy to leave anything",
+      "entities": {
+        "description": {}
+      },
+      "profileBannerUrl": "",
       "profileImageUrlHttps": ""
     }
   },
@@ -5189,7 +5245,7 @@
       "name": "阿勇要增肌",
       "screenName": "JackieGong3",
       "createdAt": "Sun Jan 26 11:45:31 +0000 2020",
-      "description": "嗯是我，🎵&🍠同名\n🚪88+v",
+      "description": "嗯是我，🎵&🍠同名\n🚪88口令+v",
       "entities": {
         "description": {}
       },
@@ -5913,9 +5969,30 @@
       "name": "kaka",
       "screenName": "kaka_lac",
       "createdAt": "Wed Oct 18 18:29:53 +0000 2017",
-      "description": "",
+      "description": "情趣用品店：kaka carnal成人玩具店，会员群：https://t.co/cOe28r99l0，内衣店：他氏内衣集合店，会员群：https://t.co/1Y5bvGsvxL，防走丢：@kakalac_",
       "entities": {
-        "description": {},
+        "description": {
+          "urls": [
+            {
+              "display_url": "t.me/Kakacarnal",
+              "expanded_url": "https://t.me/Kakacarnal",
+              "indices": [
+                27,
+                50
+              ],
+              "url": "https://t.co/cOe28r99l0"
+            },
+            {
+              "display_url": "t.me/toxic_taobao",
+              "expanded_url": "https://t.me/toxic_taobao",
+              "indices": [
+                67,
+                90
+              ],
+              "url": "https://t.co/1Y5bvGsvxL"
+            }
+          ]
+        },
         "url": {
           "urls": [
             {
@@ -5925,7 +6002,7 @@
                 0,
                 23
               ],
-              "url": "https://t.co/fisLrH3Ob1"
+              "url": "https://t.co/fisLrH4m0z"
             }
           ]
         }
@@ -7566,7 +7643,7 @@
   {
     "restId": "1933429169775652868",
     "legacy": {
-      "name": "列文马克（2.6-10🇲🇾",
+      "name": "列文马克（1.1-3郑州2.6-10吉隆坡",
       "screenName": "MARKZ1S",
       "createdAt": "Fri Jun 13 07:40:30 +0000 2025",
       "description": "全网同名 喜直男爷们🧠｜买R加Q 1160970832",
@@ -12739,7 +12816,7 @@
   {
     "restId": "1953086407616217088",
     "legacy": {
-      "name": "阳沫雨（南京",
+      "name": "阳沫雨（苏州",
       "screenName": "yangmoyum",
       "createdAt": "Wed Aug 06 13:31:11 +0000 2025",
       "description": "｜喜欢拍照📷｜\n｜可接spa💆到位：1074683（全国🉑✈️）｜\n｜可出原味 🧦🩲 |\n｜小蓝翻咔：阳沫雨（全网同名）|\n｜v:zmj0241（有门槛🧧注明来意）｜\n备用号@yangmoyub",
@@ -13231,7 +13308,7 @@
       "name": "C",
       "screenName": "yyycc_c",
       "createdAt": "Sat Dec 21 07:11:53 +0000 2024",
-      "description": "｜推止于推｜🚪",
+      "description": "｜推止于推｜",
       "entities": {
         "description": {}
       },
