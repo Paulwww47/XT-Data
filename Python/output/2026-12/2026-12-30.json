@@ -1198,6 +1198,58 @@
     "publish_time": "2026-12-30T09:26:28"
   },
   {
+    "tweet_id": "2138091560638321044",
+    "file_name": "HawG79TaoAAHDy1.jpg",
+    "user": {
+      "screen_name": "immgood4u",
+      "name": "goodpigeon"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HawG79TaoAAHDy1.jpg",
+    "read_time": "2026-12-31T02:03:19",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54744,
+      "timestamp": "2026-12-31T02:03:27"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-31T02:03:19",
+      "download_attempts": 0
+    },
+    "full_text": "新人报到 https://t.co/w8pETRrXn9",
+    "publish_time": "2026-12-30T09:55:26"
+  },
+  {
+    "tweet_id": "2138091560638321044",
+    "file_name": "HawG79QbgAA8pOR.jpg",
+    "user": {
+      "screen_name": "immgood4u",
+      "name": "goodpigeon"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HawG79QbgAA8pOR.jpg",
+    "read_time": "2026-12-31T02:03:19",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54745,
+      "timestamp": "2026-12-31T02:03:27"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2026-12-31T02:03:19",
+      "download_attempts": 0
+    },
+    "full_text": "新人报到 https://t.co/w8pETRrXn9",
+    "publish_time": "2026-12-30T09:55:26"
+  },
+  {
     "tweet_id": "2138092329135485010",
     "file_name": "HawHmPCaAAAnJbi.jpg",
     "user": {
