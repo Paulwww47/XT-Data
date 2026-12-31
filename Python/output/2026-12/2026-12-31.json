@@ -5301,7 +5301,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (157.77MB > 50.00MB)",
       "timestamp": "2026-12-31T23:03:39",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -5650,5 +5650,267 @@
     },
     "full_text": "今天晚上的3发，精液量依旧充足 https://t.co/44i5wTZDo8",
     "publish_time": "2026-12-31T22:57:49"
+  },
+  {
+    "tweet_id": "2138652095846965399",
+    "file_name": "KfDtjqnEw6uCWoGJ.mp4",
+    "user": {
+      "screen_name": "junzai1s",
+      "name": "Zzz"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2138651988263047168/vid/avc1/720x1280/KfDtjqnEw6uCWoGJ.mp4?tag=29",
+    "read_time": "2027-01-01T00:02:00",
+    "is_uploaded": false,
+    "upload_info": {
+      "success": false,
+      "error_type": "api_error",
+      "message": "urllib3 HTTPError ('Connection aborted.', TimeoutError('The write operation timed out'))",
+      "timestamp": "2027-01-01T00:02:21",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
+    "download_info": {
+      "success": true,
+      "size_mb": 10.86,
+      "timestamp": "2027-01-01T00:02:01",
+      "download_attempts": 0
+    },
+    "full_text": "新年快乐！宝宝们！\n\n视频订阅：https://t.co/tZug69emYO\nTG会员群：https://t.co/pKv8wlynph https://t.co/2TmVXq20V0",
+    "publish_time": "2026-12-31T23:02:48"
+  },
+  {
+    "tweet_id": "2138652793355620841",
+    "file_name": "Ha4FX_FbQAEWAX9.jpg",
+    "user": {
+      "screen_name": "Robin0227_",
+      "name": "咬彬"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha4FX_FbQAEWAX9.jpg",
+    "read_time": "2027-01-01T00:02:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54935,
+      "timestamp": "2027-01-01T00:02:24"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2027-01-01T00:02:22",
+      "download_attempts": 0
+    },
+    "full_text": "HomePod mini 2 新款红色：颜值 10 分，年味 100 分，就是价格从初代 749 一路干到 1,099，而且还吃不上全国国补。特努斯上任第一年的“开门红”，确实挺扎钱包 😂 准备买来当桌面年货的举个手？ https://t.co/5gfmuB8ixj",
+    "publish_time": "2026-12-31T23:05:34"
+  },
+  {
+    "tweet_id": "2138653020783337662",
+    "file_name": "Ha4FlOibkAEl8Bx.jpg",
+    "user": {
+      "screen_name": "Robin0227_",
+      "name": "咬彬"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha4FlOibkAEl8Bx.jpg",
+    "read_time": "2027-01-01T00:02:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54936,
+      "timestamp": "2027-01-01T00:02:25"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2027-01-01T00:02:24",
+      "download_attempts": 0
+    },
+    "full_text": "还是觉得蓝色好看 你们觉得呢 https://t.co/fVMNQ9zzDG",
+    "publish_time": "2026-12-31T23:06:29"
+  },
+  {
+    "tweet_id": "2138654455000396049",
+    "file_name": "OLu_38vJfhXnPmoY.mp4",
+    "user": {
+      "screen_name": "YAWARUKAS_X",
+      "name": "YAWARUKAS"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2138654396317904896/vid/avc1/1080x1920/OLu_38vJfhXnPmoY.mp4?tag=29",
+    "read_time": "2027-01-01T00:02:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54937,
+      "timestamp": "2027-01-01T00:02:29"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 4.68,
+      "timestamp": "2027-01-01T00:02:25",
+      "download_attempts": 0
+    },
+    "full_text": "I am the top but I'm at the bottom.\n🤪\nhttps://t.co/dVfiO9c4MN https://t.co/FTTEiyFdbd",
+    "publish_time": "2026-12-31T23:12:11"
+  },
+  {
+    "tweet_id": "2138656590043734032",
+    "file_name": "Ha4I1BCbgAA9Lfb.jpg",
+    "user": {
+      "screen_name": "XXxLin18cn",
+      "name": "小林不小"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha4I1BCbgAA9Lfb.jpg",
+    "read_time": "2027-01-01T00:02:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54938,
+      "timestamp": "2027-01-01T00:02:31"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2027-01-01T00:02:30",
+      "download_attempts": 0
+    },
+    "full_text": "明年见 https://t.co/hYwiLA4VXg",
+    "publish_time": "2026-12-31T23:20:40"
+  },
+  {
+    "tweet_id": "2138658207430295705",
+    "file_name": "mo2JgkzOtXnyIXNa.mp4",
+    "user": {
+      "screen_name": "rayon1369",
+      "name": "邹良军"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2137734638345105408/vid/avc1/720x1280/mo2JgkzOtXnyIXNa.mp4?tag=29",
+    "read_time": "2027-01-01T00:02:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54939,
+      "timestamp": "2027-01-01T00:02:33"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.15,
+      "timestamp": "2027-01-01T00:02:31",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/C7RRdhk10k",
+    "publish_time": "2026-12-31T23:27:05"
+  },
+  {
+    "tweet_id": "2138659713030160428",
+    "file_name": "Ha4LYxvaoAAcTkj.jpg",
+    "user": {
+      "screen_name": "hairyman9988",
+      "name": "hairyman9527"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha4LYxvaoAAcTkj.jpg",
+    "read_time": "2027-01-01T00:02:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54940,
+      "timestamp": "2027-01-01T00:02:34"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.17,
+      "timestamp": "2027-01-01T00:02:33",
+      "download_attempts": 0
+    },
+    "full_text": "include hairy, musle, hadnsome man\nupdating 269 videos\n多毛、肉壮、肌肉、健身、帅气、奶爸、直男\nhttps://t.co/b4Bb3AAXRt https://t.co/CtGS7Sq5aZ",
+    "publish_time": "2026-12-31T23:33:04"
+  },
+  {
+    "tweet_id": "2138661505621184570",
+    "file_name": "Ha4NTOAbAAEkaTJ.jpg",
+    "user": {
+      "screen_name": "yangmoyum",
+      "name": "阳沫雨（苏州"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha4NTOAbAAEkaTJ.jpg",
+    "read_time": "2027-01-01T00:02:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54941,
+      "timestamp": "2027-01-01T00:02:35"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.2,
+      "timestamp": "2027-01-01T00:02:34",
+      "download_attempts": 0
+    },
+    "full_text": "2026年最后一张瑟瑟🥵，谢谢宝宝们的喜欢，㊗️宝贝们明年有更多的的瑟瑟🥵🥵🥵 可以吃到自己想吃的菜🥵 https://t.co/R2xMdHvLa7",
+    "publish_time": "2026-12-31T23:40:12"
+  },
+  {
+    "tweet_id": "2138661798413054153",
+    "file_name": "Ha4NkKDbwAAcOBg.jpg",
+    "user": {
+      "screen_name": "peanuts9527",
+      "name": "花生没有米"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha4NkKDbwAAcOBg.jpg",
+    "read_time": "2027-01-01T00:02:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54942,
+      "timestamp": "2027-01-01T00:02:36"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2027-01-01T00:02:35",
+      "download_attempts": 0
+    },
+    "full_text": "爱我，pls https://t.co/FISCFrjg1E",
+    "publish_time": "2026-12-31T23:41:21"
+  },
+  {
+    "tweet_id": "2138663353400922567",
+    "file_name": "Ha4O87CbwAA8Dot.jpg",
+    "user": {
+      "screen_name": "stevensenka",
+      "name": "josh"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha4O87CbwAA8Dot.jpg",
+    "read_time": "2027-01-01T00:02:00",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54943,
+      "timestamp": "2027-01-01T00:02:37"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2027-01-01T00:02:37",
+      "download_attempts": 0
+    },
+    "full_text": "新年快乐 明年也要好好做爱 https://t.co/SJTJyOYovw",
+    "publish_time": "2026-12-31T23:47:32"
   }
 ]
