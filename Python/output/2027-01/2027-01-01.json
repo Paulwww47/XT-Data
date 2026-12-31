@@ -1116,5 +1116,57 @@
     },
     "full_text": "https://t.co/lCIfaLm5LQ",
     "publish_time": "2027-01-01T05:51:50"
+  },
+  {
+    "tweet_id": "2138764547507007687",
+    "file_name": "rUdQHJU9V3cHUoTC.mp4",
+    "user": {
+      "screen_name": "DreDreDrip",
+      "name": "Dre ✈️ BKK 12.27-01.05"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2138764516297256960/vid/avc1/720x1280/rUdQHJU9V3cHUoTC.mp4?tag=29",
+    "read_time": "2027-01-01T07:01:55",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54991,
+      "timestamp": "2027-01-01T07:01:57"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.42,
+      "timestamp": "2027-01-01T07:01:55",
+      "download_attempts": 0
+    },
+    "full_text": "好像瘦了？ https://t.co/YHD5CvN9Lm",
+    "publish_time": "2027-01-01T06:29:39"
+  },
+  {
+    "tweet_id": "2138767153453252955",
+    "file_name": "Ha5tYMRaoAAuM-0.jpg",
+    "user": {
+      "screen_name": "xu553279147",
+      "name": "Patrick 青岛"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha5tYMRaoAAuM-0.jpg",
+    "read_time": "2027-01-01T07:01:55",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54992,
+      "timestamp": "2027-01-01T07:01:58"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2027-01-01T07:01:58",
+      "download_attempts": 0
+    },
+    "full_text": "新年福利 祝大家羊年吉吉羊羊 https://t.co/ChA6sfShAO",
+    "publish_time": "2027-01-01T06:40:00"
   }
 ]
