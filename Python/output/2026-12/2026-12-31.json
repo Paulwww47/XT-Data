@@ -1211,7 +1211,7 @@
       "error_type": "file_too_large",
       "message": "videos大小超标 (54.00MB > 50.00MB)",
       "timestamp": "2026-12-31T10:01:38",
-      "notification_sent": false
+      "notification_sent": true
     },
     "is_downloaded": false,
     "download_info": {
@@ -1742,5 +1742,213 @@
     },
     "full_text": "Yw白袜一双，臭臭的#白袜 https://t.co/UGuC4U8nnR",
     "publish_time": "2026-12-31T09:53:39"
+  },
+  {
+    "tweet_id": "2138455932275429434",
+    "file_name": "Ha1SVXzboAAe6_6.jpg",
+    "user": {
+      "screen_name": "Sebastian_lezai",
+      "name": "Sebastian.Lezai"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha1SVXzboAAe6_6.jpg",
+    "read_time": "2026-12-31T11:01:42",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54788,
+      "timestamp": "2026-12-31T11:01:45"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.15,
+      "timestamp": "2026-12-31T11:01:42",
+      "download_attempts": 0
+    },
+    "full_text": "see you next year 😄 https://t.co/MQsYtK2iR5",
+    "publish_time": "2026-12-31T10:03:19"
+  },
+  {
+    "tweet_id": "2138455932275429434",
+    "file_name": "Ha1SVXwaQAAAWi9.jpg",
+    "user": {
+      "screen_name": "Sebastian_lezai",
+      "name": "Sebastian.Lezai"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha1SVXwaQAAAWi9.jpg",
+    "read_time": "2026-12-31T11:01:42",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54789,
+      "timestamp": "2026-12-31T11:01:45"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.15,
+      "timestamp": "2026-12-31T11:01:42",
+      "download_attempts": 0
+    },
+    "full_text": "see you next year 😄 https://t.co/MQsYtK2iR5",
+    "publish_time": "2026-12-31T10:03:19"
+  },
+  {
+    "tweet_id": "2138457159075791335",
+    "file_name": "Ha1TcuhbYAABkeC.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha1TcuhbYAABkeC.jpg",
+    "read_time": "2026-12-31T11:01:42",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54790,
+      "timestamp": "2026-12-31T11:01:46"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2026-12-31T11:01:45",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/gtPJkHy0he",
+    "publish_time": "2026-12-31T10:08:11"
+  },
+  {
+    "tweet_id": "2138461138799214774",
+    "file_name": "Ha1XD6baIAA6uBq.jpg",
+    "user": {
+      "screen_name": "bad_leo521",
+      "name": "oellee"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha1XD6baIAA6uBq.jpg",
+    "read_time": "2026-12-31T11:01:42",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54791,
+      "timestamp": "2026-12-31T11:01:48"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.21,
+      "timestamp": "2026-12-31T11:01:47",
+      "download_attempts": 0
+    },
+    "full_text": "2026要过去了吗 https://t.co/7xl6Uf9c2n",
+    "publish_time": "2026-12-31T10:24:00"
+  },
+  {
+    "tweet_id": "2138462658269729107",
+    "file_name": "nIYphmaYKIs_Gkoz.mp4",
+    "user": {
+      "screen_name": "BBoy1069",
+      "name": "我是臭直男"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2138462569841172480/vid/avc1/720x1280/nIYphmaYKIs_Gkoz.mp4?tag=14",
+    "read_time": "2026-12-31T11:01:42",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54792,
+      "timestamp": "2026-12-31T11:01:51"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.18,
+      "timestamp": "2026-12-31T11:01:48",
+      "download_attempts": 0
+    },
+    "full_text": "【2026年12月31日】今日資源已經更新！以下視頻與更新資源無關！ https://t.co/Ke3TLqycDR",
+    "publish_time": "2026-12-31T10:30:03"
+  },
+  {
+    "tweet_id": "2138466145053356129",
+    "file_name": "Ha1bnqMaQAARTqc.jpg",
+    "user": {
+      "screen_name": "hbcssg",
+      "name": "美滋滋"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha1bnqMaQAARTqc.jpg",
+    "read_time": "2026-12-31T11:01:42",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54793,
+      "timestamp": "2026-12-31T11:01:52"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2026-12-31T11:01:51",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/KeHGUnLtw0",
+    "publish_time": "2026-12-31T10:43:54"
+  },
+  {
+    "tweet_id": "2138467628616384850",
+    "file_name": "3V1ZsxRgW4J2WI-c.mp4",
+    "user": {
+      "screen_name": "dawang699",
+      "name": "老王spa (深圳 广州"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2138467594290208768/vid/avc1/720x1280/3V1ZsxRgW4J2WI-c.mp4?tag=29",
+    "read_time": "2026-12-31T11:01:42",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54794,
+      "timestamp": "2026-12-31T11:01:54"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 3.4,
+      "timestamp": "2026-12-31T11:01:52",
+      "download_attempts": 0
+    },
+    "full_text": "深圳 🤭 https://t.co/guKK9UBMLR",
+    "publish_time": "2026-12-31T10:49:48"
+  },
+  {
+    "tweet_id": "2138468072315097541",
+    "file_name": "Ha1dYGXaoAA1bu_.jpg",
+    "user": {
+      "screen_name": "allen7460",
+      "name": "arthur"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha1dYGXaoAA1bu_.jpg",
+    "read_time": "2026-12-31T11:01:42",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 54795,
+      "timestamp": "2026-12-31T11:01:55"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2026-12-31T11:01:55",
+      "download_attempts": 0
+    },
+    "full_text": "天冷泡湯 https://t.co/PmSIDlvL8k",
+    "publish_time": "2026-12-31T10:51:33"
   }
 ]
