@@ -5661,19 +5661,17 @@
     "media_type": "videos",
     "url": "https://video.twimg.com/amplify_video/2138651988263047168/vid/avc1/720x1280/KfDtjqnEw6uCWoGJ.mp4?tag=29",
     "read_time": "2027-01-01T00:02:00",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "urllib3 HTTPError ('Connection aborted.', TimeoutError('The write operation timed out'))",
-      "timestamp": "2027-01-01T00:02:21",
-      "notification_sent": false
+      "success": true,
+      "message_id": 54949,
+      "timestamp": "2027-01-01T01:01:58"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 10.86,
-      "timestamp": "2027-01-01T00:02:01",
+      "timestamp": "2027-01-01T01:01:54",
       "download_attempts": 0
     },
     "full_text": "新年快乐！宝宝们！\n\n视频订阅：https://t.co/tZug69emYO\nTG会员群：https://t.co/pKv8wlynph https://t.co/2TmVXq20V0",
