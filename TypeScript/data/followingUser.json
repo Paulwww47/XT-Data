@@ -5298,10 +5298,10 @@
   {
     "restId": "784087057018650624",
     "legacy": {
-      "name": "380（睡觉版）",
+      "name": "380（觉醒版）",
       "screenName": "ismgto",
       "createdAt": "Thu Oct 06 17:44:56 +0000 2016",
-      "description": "就一个号哦，纯分享日常",
+      "description": "分享一位地球人的日常",
       "entities": {
         "description": {}
       },
@@ -6760,6 +6760,20 @@
         "description": {}
       },
       "profileBannerUrl": "https://pbs.twimg.com/profile_banners/1687395076929155073/1798730780",
+      "profileImageUrlHttps": ""
+    }
+  },
+  {
+    "restId": "1887069323631714304",
+    "legacy": {
+      "name": "lancelin",
+      "screenName": "lancelin1120",
+      "createdAt": "Wed Feb 05 09:22:50 +0000 2025",
+      "description": "随便发发，随时删",
+      "entities": {
+        "description": {}
+      },
+      "profileBannerUrl": "",
       "profileImageUrlHttps": ""
     }
   },
@@ -8430,7 +8444,7 @@
       "name": "大狗狗",
       "screenName": "MuscleBB_",
       "createdAt": "Sat Sep 30 09:14:11 +0000 2023",
-      "description": "24 178 78 sm双向 性癖是接吻\n主页没有内容的话 私信记得带照",
+      "description": "24 178 78 sm双向 性癖是接吻\n欢迎私信聊天",
       "entities": {
         "description": {}
       },
