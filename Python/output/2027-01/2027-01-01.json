@@ -3936,8 +3936,14 @@
     "url": "https://pbs.twimg.com/media/Ha7uinMa0AEpTXt.jpg",
     "read_time": "2027-01-01T17:01:51",
     "is_uploaded": false,
-    "upload_info": {},
-    "is_downloaded": true,
+    "upload_info": {
+      "success": false,
+      "error_type": "api_error",
+      "message": "[Errno 2] No such file or directory: '../downloads/Ha7uinMa0AEpTXt.jpg'",
+      "timestamp": "2027-01-01T18:01:47",
+      "notification_sent": false
+    },
+    "is_downloaded": false,
     "download_info": {
       "success": true,
       "size_mb": 0.17,
@@ -4544,5 +4550,395 @@
     },
     "full_text": "祝你新年快乐🎉 https://t.co/o7jLuhgmKH",
     "publish_time": "2027-01-01T16:50:31"
+  },
+  {
+    "tweet_id": "2138925140331188323",
+    "file_name": "Ha79Ee_WAAAF0Ew.jpg",
+    "user": {
+      "screen_name": "XxxxrichS",
+      "name": "X"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha79Ee_WAAAF0Ew.jpg",
+    "read_time": "2027-01-01T18:01:47",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55122,
+      "timestamp": "2027-01-01T18:01:49"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.19,
+      "timestamp": "2027-01-01T18:01:47",
+      "download_attempts": 0
+    },
+    "full_text": "2027对我好一点 https://t.co/MltPKPiA8e",
+    "publish_time": "2027-01-01T17:07:47"
+  },
+  {
+    "tweet_id": "2138927800078029252",
+    "file_name": "S2AX7huOcCm3Pbsm.mp4",
+    "user": {
+      "screen_name": "Dali20261205",
+      "name": "大😈粒"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2138927686303248384/vid/avc1/1080x1920/S2AX7huOcCm3Pbsm.mp4?tag=29",
+    "read_time": "2027-01-01T18:01:47",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55123,
+      "timestamp": "2027-01-01T18:01:56"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 48.96,
+      "timestamp": "2027-01-01T18:01:50",
+      "download_attempts": 0
+    },
+    "full_text": "合作拍攝x霸道人夫x大粒\n爽機拍攝真的超棒的互動，\n@chen_hum\n尤其射了以後繼續責😈😈😈\nFull Video:\nhttps://t.co/BbAEBi0zDm\n※本帳號拍攝參與者已滿18歲，\n並且自願同意內容拍攝、製作、公開發布及分享。 https://t.co/yZoaAyrhnP",
+    "publish_time": "2027-01-01T17:18:21"
+  },
+  {
+    "tweet_id": "2138928812331262463",
+    "file_name": "Ha8AahqbIAAPjnv.jpg",
+    "user": {
+      "screen_name": "Robin0227_",
+      "name": "咬彬"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha8AahqbIAAPjnv.jpg",
+    "read_time": "2027-01-01T18:01:47",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55124,
+      "timestamp": "2027-01-01T18:01:58"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2027-01-01T18:01:56",
+      "download_attempts": 0
+    },
+    "full_text": "微信 iOS 版正在小范围测试聊天记录同步至个人 iCloud 了（腾讯客服回应目前尚未正式推出付费云存储）。\n真正式上线，iPhone 换机和恢复体验绝对史诗级减负。不过现在先别急着删 Mac 本地备份，也别折腾第三方强开工具，等官方全量推送最稳。大家被灰度到了吗？ https://t.co/wMDFvhWkCp",
+    "publish_time": "2027-01-01T17:22:22"
+  },
+  {
+    "tweet_id": "2138928950776848795",
+    "file_name": "Ha8Aif7acAAgUQ-.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha8Aif7acAAgUQ-.jpg",
+    "read_time": "2027-01-01T18:01:47",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55125,
+      "timestamp": "2027-01-01T18:01:59"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.21,
+      "timestamp": "2027-01-01T18:01:58",
+      "download_attempts": 0
+    },
+    "full_text": "Ikw_0526 https://t.co/xavLODW4Ex",
+    "publish_time": "2027-01-01T17:22:55"
+  },
+  {
+    "tweet_id": "2138930050036842574",
+    "file_name": "Ha8BgzAaYAAnCNZ.jpg",
+    "user": {
+      "screen_name": "huang121687",
+      "name": "城沐-男体摄影"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha8BgzAaYAAnCNZ.jpg",
+    "read_time": "2027-01-01T18:01:47",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55126,
+      "timestamp": "2027-01-01T18:02:00"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2027-01-01T18:01:59",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/STMhFG4fLT",
+    "publish_time": "2027-01-01T17:27:17"
+  },
+  {
+    "tweet_id": "2138930050036842574",
+    "file_name": "Ha8BgzBbgAAUt8Q.jpg",
+    "user": {
+      "screen_name": "huang121687",
+      "name": "城沐-男体摄影"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha8BgzBbgAAUt8Q.jpg",
+    "read_time": "2027-01-01T18:01:47",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55127,
+      "timestamp": "2027-01-01T18:02:00"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2027-01-01T18:01:59",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/STMhFG4fLT",
+    "publish_time": "2027-01-01T17:27:17"
+  },
+  {
+    "tweet_id": "2138932827442000158",
+    "file_name": "Ha8EEK_aEAANdBy.jpg",
+    "user": {
+      "screen_name": "kxFCrcJpSoaVaQt",
+      "name": "DJ"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha8EEK_aEAANdBy.jpg",
+    "read_time": "2027-01-01T18:01:47",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55128,
+      "timestamp": "2027-01-01T18:02:02"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.19,
+      "timestamp": "2027-01-01T18:02:00",
+      "download_attempts": 0
+    },
+    "full_text": "去年的元旦，怀念印尼，还好去得早，看新闻乌布皇宫在今年三月份的时候已经被大雨冲塌了 https://t.co/q0jgA0dPDX",
+    "publish_time": "2027-01-01T17:38:20"
+  },
+  {
+    "tweet_id": "2138932827442000158",
+    "file_name": "Ha8EEK7bYAABVVT.jpg",
+    "user": {
+      "screen_name": "kxFCrcJpSoaVaQt",
+      "name": "DJ"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha8EEK7bYAABVVT.jpg",
+    "read_time": "2027-01-01T18:01:47",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55129,
+      "timestamp": "2027-01-01T18:02:02"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2027-01-01T18:02:00",
+      "download_attempts": 0
+    },
+    "full_text": "去年的元旦，怀念印尼，还好去得早，看新闻乌布皇宫在今年三月份的时候已经被大雨冲塌了 https://t.co/q0jgA0dPDX",
+    "publish_time": "2027-01-01T17:38:20"
+  },
+  {
+    "tweet_id": "2138932827442000158",
+    "file_name": "Ha8EEK_aMAAsBoJ.jpg",
+    "user": {
+      "screen_name": "kxFCrcJpSoaVaQt",
+      "name": "DJ"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha8EEK_aMAAsBoJ.jpg",
+    "read_time": "2027-01-01T18:01:47",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55130,
+      "timestamp": "2027-01-01T18:02:02"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.21,
+      "timestamp": "2027-01-01T18:02:00",
+      "download_attempts": 0
+    },
+    "full_text": "去年的元旦，怀念印尼，还好去得早，看新闻乌布皇宫在今年三月份的时候已经被大雨冲塌了 https://t.co/q0jgA0dPDX",
+    "publish_time": "2027-01-01T17:38:20"
+  },
+  {
+    "tweet_id": "2138933528100569507",
+    "file_name": "Ha8EtBnbEAAZ4IJ.jpg",
+    "user": {
+      "screen_name": "Zerrrzch",
+      "name": "小猪"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha8EtBnbEAAZ4IJ.jpg",
+    "read_time": "2027-01-01T18:01:47",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55131,
+      "timestamp": "2027-01-01T18:02:02"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2027-01-01T18:02:02",
+      "download_attempts": 0
+    },
+    "full_text": "今年第一练 许愿什么都练的粗粗的 https://t.co/x49CSsMny8",
+    "publish_time": "2027-01-01T17:41:07"
+  },
+  {
+    "tweet_id": "2138933740789510367",
+    "file_name": "Ha8E5hFa4AApZbe.jpg",
+    "user": {
+      "screen_name": "Hunker50054218",
+      "name": "Hunker"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha8E5hFa4AApZbe.jpg",
+    "read_time": "2027-01-01T18:01:47",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55132,
+      "timestamp": "2027-01-01T18:02:04"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2027-01-01T18:02:03",
+      "download_attempts": 0
+    },
+    "full_text": "祝大家 2027 新年快乐 顺顺利利～～～～ https://t.co/AaDX2sFIND",
+    "publish_time": "2027-01-01T17:41:57"
+  },
+  {
+    "tweet_id": "2138933740789510367",
+    "file_name": "Ha8E5hFbYAA-lPz.jpg",
+    "user": {
+      "screen_name": "Hunker50054218",
+      "name": "Hunker"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha8E5hFbYAA-lPz.jpg",
+    "read_time": "2027-01-01T18:01:47",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55133,
+      "timestamp": "2027-01-01T18:02:04"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2027-01-01T18:02:03",
+      "download_attempts": 0
+    },
+    "full_text": "祝大家 2027 新年快乐 顺顺利利～～～～ https://t.co/AaDX2sFIND",
+    "publish_time": "2027-01-01T17:41:57"
+  },
+  {
+    "tweet_id": "2138933740789510367",
+    "file_name": "Ha8E5hEaoAAgjGr.jpg",
+    "user": {
+      "screen_name": "Hunker50054218",
+      "name": "Hunker"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha8E5hEaoAAgjGr.jpg",
+    "read_time": "2027-01-01T18:01:47",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55134,
+      "timestamp": "2027-01-01T18:02:04"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.09,
+      "timestamp": "2027-01-01T18:02:03",
+      "download_attempts": 0
+    },
+    "full_text": "祝大家 2027 新年快乐 顺顺利利～～～～ https://t.co/AaDX2sFIND",
+    "publish_time": "2027-01-01T17:41:57"
+  },
+  {
+    "tweet_id": "2138938099807969315",
+    "file_name": "1Hl8ZTIoZf37VkFo.mp4",
+    "user": {
+      "screen_name": "Divo1765100",
+      "name": "Divo"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2138938078849036288/vid/avc1/694x1234/1Hl8ZTIoZf37VkFo.mp4?tag=29",
+    "read_time": "2027-01-01T18:01:47",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55135,
+      "timestamp": "2027-01-01T18:02:05"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.52,
+      "timestamp": "2027-01-01T18:02:04",
+      "download_attempts": 0
+    },
+    "full_text": "1️⃣ https://t.co/LK6I4aBL94",
+    "publish_time": "2027-01-01T17:59:17"
+  },
+  {
+    "tweet_id": "2138938180611289231",
+    "file_name": "Ha8I70abwAA_wCz.jpg",
+    "user": {
+      "screen_name": "Finnrixzg",
+      "name": "Finn仔"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha8I70abwAA_wCz.jpg",
+    "read_time": "2027-01-01T18:01:47",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55136,
+      "timestamp": "2027-01-01T18:02:06"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.21,
+      "timestamp": "2027-01-01T18:02:05",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/cV173mesQ9",
+    "publish_time": "2027-01-01T17:59:36"
   }
 ]
