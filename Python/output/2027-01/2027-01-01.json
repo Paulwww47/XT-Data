@@ -3935,19 +3935,17 @@
     "media_type": "images",
     "url": "https://pbs.twimg.com/media/Ha7uinMa0AEpTXt.jpg",
     "read_time": "2027-01-01T17:01:51",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "[Errno 2] No such file or directory: '../downloads/Ha7uinMa0AEpTXt.jpg'",
-      "timestamp": "2027-01-01T18:01:47",
-      "notification_sent": false
+      "success": true,
+      "message_id": 55137,
+      "timestamp": "2027-01-01T19:02:07"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 0.17,
-      "timestamp": "2027-01-01T17:01:52",
+      "timestamp": "2027-01-01T19:02:04",
       "download_attempts": 0
     },
     "full_text": "去年一年身材都没什么变化（就是体脂反反复复变） https://t.co/vWPt8LjFsx",
@@ -4940,5 +4938,213 @@
     },
     "full_text": "https://t.co/cV173mesQ9",
     "publish_time": "2027-01-01T17:59:36"
+  },
+  {
+    "tweet_id": "2138938877385801749",
+    "file_name": "Ha8JkaDaoAEeLwq.jpg",
+    "user": {
+      "screen_name": "MoFrost_",
+      "name": "Mosura"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha8JkaDaoAEeLwq.jpg",
+    "read_time": "2027-01-01T19:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55138,
+      "timestamp": "2027-01-01T19:02:08"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.06,
+      "timestamp": "2027-01-01T19:02:07",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/7WYl6W4diD",
+    "publish_time": "2027-01-01T18:02:22"
+  },
+  {
+    "tweet_id": "2138944034144149706",
+    "file_name": "Ha8OQr4asAA7A34.jpg",
+    "user": {
+      "screen_name": "junnjunn221",
+      "name": "JUNN"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha8OQr4asAA7A34.jpg",
+    "read_time": "2027-01-01T19:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55139,
+      "timestamp": "2027-01-01T19:02:09"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2027-01-01T19:02:08",
+      "download_attempts": 0
+    },
+    "full_text": "Happy New Year https://t.co/1x6Sb6BhF2",
+    "publish_time": "2027-01-01T18:22:52"
+  },
+  {
+    "tweet_id": "2138944063550509463",
+    "file_name": "3rkx91OdJjLaWmSB.mp4",
+    "user": {
+      "screen_name": "MuscleBB_",
+      "name": "大狗狗"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2138944004977000449/vid/avc1/720x1280/3rkx91OdJjLaWmSB.mp4?tag=29",
+    "read_time": "2027-01-01T19:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55140,
+      "timestamp": "2027-01-01T19:02:13"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 2.63,
+      "timestamp": "2027-01-01T19:02:10",
+      "download_attempts": 0
+    },
+    "full_text": "来看马眼流精，都不敢碰，还是泄了好羞耻\n#早泄 #流精  #1m https://t.co/ZSONNS893Y",
+    "publish_time": "2027-01-01T18:22:59"
+  },
+  {
+    "tweet_id": "2138945554143191471",
+    "file_name": "WVya3v30i4WJnwRI.mp4",
+    "user": {
+      "screen_name": "liuweikeee",
+      "name": "维克"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2138945483599183872/vid/avc1/1440x2560/WVya3v30i4WJnwRI.mp4?tag=29",
+    "read_time": "2027-01-01T19:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55141,
+      "timestamp": "2027-01-01T19:02:17"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 15.01,
+      "timestamp": "2027-01-01T19:02:14",
+      "download_attempts": 0
+    },
+    "full_text": "身体被束缚，感官被剥夺，在这个信息过载的世界里，我渴望重新体验身体最诚实的快感。\n\n🪢@sanbanzhang03 https://t.co/IOLqe0X9VD",
+    "publish_time": "2027-01-01T18:28:54"
+  },
+  {
+    "tweet_id": "2138946458623811791",
+    "file_name": "Ha8QdiXaIAAyzk_.jpg",
+    "user": {
+      "screen_name": "tg1ctg",
+      "name": "一"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha8QdiXaIAAyzk_.jpg",
+    "read_time": "2027-01-01T19:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55142,
+      "timestamp": "2027-01-01T19:02:18"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2027-01-01T19:02:17",
+      "download_attempts": 0
+    },
+    "full_text": "The Cupid Garden https://t.co/DkSoJ7rcSE",
+    "publish_time": "2027-01-01T18:32:30"
+  },
+  {
+    "tweet_id": "2138950978338783597",
+    "file_name": "Ha8Uk6BasAAwP4U.jpg",
+    "user": {
+      "screen_name": "JAX23632335",
+      "name": "xx"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha8Uk6BasAAwP4U.jpg",
+    "read_time": "2027-01-01T19:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55143,
+      "timestamp": "2027-01-01T19:02:19"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2027-01-01T19:02:18",
+      "download_attempts": 0
+    },
+    "full_text": "新年新氣象\n從好色開始（？） https://t.co/t3obBa0IqA",
+    "publish_time": "2027-01-01T18:50:27"
+  },
+  {
+    "tweet_id": "2138950978338783597",
+    "file_name": "Ha8Uk6EaUAAgw3s.jpg",
+    "user": {
+      "screen_name": "JAX23632335",
+      "name": "xx"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha8Uk6EaUAAgw3s.jpg",
+    "read_time": "2027-01-01T19:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55144,
+      "timestamp": "2027-01-01T19:02:19"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.06,
+      "timestamp": "2027-01-01T19:02:18",
+      "download_attempts": 0
+    },
+    "full_text": "新年新氣象\n從好色開始（？） https://t.co/t3obBa0IqA",
+    "publish_time": "2027-01-01T18:50:27"
+  },
+  {
+    "tweet_id": "2138951929837580439",
+    "file_name": "a9tNDfahtkBfWP8p.mp4",
+    "user": {
+      "screen_name": "jaecitoooo",
+      "name": "jae"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2138183328331161600/vid/avc1/1198x468/a9tNDfahtkBfWP8p.mp4?tag=29",
+    "read_time": "2027-01-01T19:02:04",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55145,
+      "timestamp": "2027-01-01T19:02:21"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.67,
+      "timestamp": "2027-01-01T19:02:20",
+      "download_attempts": 0
+    },
+    "full_text": "Need https://t.co/jxsDWOGxS5",
+    "publish_time": "2027-01-01T18:54:14"
   }
 ]
