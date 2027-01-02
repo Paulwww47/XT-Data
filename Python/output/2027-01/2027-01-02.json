@@ -2661,19 +2661,17 @@
     "media_type": "videos",
     "url": "https://video.twimg.com/amplify_video/2139230075929452544/vid/avc1/1280x720/b9hYjoA0HHOSYEmU.mp4?tag=29",
     "read_time": "2027-01-02T14:02:38",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "urllib3 HTTPError ('Connection aborted.', TimeoutError('The write operation timed out'))",
-      "timestamp": "2027-01-02T14:03:11",
-      "notification_sent": false
+      "success": true,
+      "message_id": 55328,
+      "timestamp": "2027-01-02T15:02:21"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 5.56,
-      "timestamp": "2027-01-02T14:02:51",
+      "timestamp": "2027-01-02T15:02:18",
       "download_attempts": 0
     },
     "full_text": "来和我隔着内裤蹭鸡巴 https://t.co/UzJq9YxoQP",
@@ -2782,5 +2780,317 @@
     },
     "full_text": "新年好吗 https://t.co/HlB1XF5Grc",
     "publish_time": "2027-01-02T13:56:00"
+  },
+  {
+    "tweet_id": "2139241030017032281",
+    "file_name": "HbAcX4oa0AAXAO8.jpg",
+    "user": {
+      "screen_name": "eric_kk97",
+      "name": "ManFeed🍆"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HbAcX4oa0AAXAO8.jpg",
+    "read_time": "2027-01-02T15:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55329,
+      "timestamp": "2027-01-02T15:02:22"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2027-01-02T15:02:21",
+      "download_attempts": 0
+    },
+    "full_text": "https://t.co/89EW34fP82",
+    "publish_time": "2027-01-02T14:03:01"
+  },
+  {
+    "tweet_id": "2139241739613544643",
+    "file_name": "HbAc_2RWYAAtRui.jpg",
+    "user": {
+      "screen_name": "HONCNS",
+      "name": "江竖"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HbAc_2RWYAAtRui.jpg",
+    "read_time": "2027-01-02T15:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55330,
+      "timestamp": "2027-01-02T15:02:23"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2027-01-02T15:02:22",
+      "download_attempts": 0
+    },
+    "full_text": "👅 https://t.co/5tHRMu0Ej5",
+    "publish_time": "2027-01-02T14:05:50"
+  },
+  {
+    "tweet_id": "2139242447326888419",
+    "file_name": "HbAdqm-aQAAPQs_.jpg",
+    "user": {
+      "screen_name": "Big_straight_H",
+      "name": "荒"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HbAdqm-aQAAPQs_.jpg",
+    "read_time": "2027-01-02T15:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55331,
+      "timestamp": "2027-01-02T15:02:23"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.13,
+      "timestamp": "2027-01-02T15:02:23",
+      "download_attempts": 0
+    },
+    "full_text": "太久沒當一日店長\n喝太多酒\n宿醉頭有夠痛🤪 https://t.co/XrqqrL1awh",
+    "publish_time": "2027-01-02T14:08:39"
+  },
+  {
+    "tweet_id": "2139244703363322135",
+    "file_name": "HbAftx2bAAAARTh.jpg",
+    "user": {
+      "screen_name": "Robin0227_",
+      "name": "咬彬"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HbAftx2bAAAARTh.jpg",
+    "read_time": "2027-01-02T15:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55332,
+      "timestamp": "2027-01-02T15:02:24"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.1,
+      "timestamp": "2027-01-02T15:02:23",
+      "download_attempts": 0
+    },
+    "full_text": "Muse 实时语音通话功能好像被收回了，你们有这种情况的吗右上角打不了电话了😭 https://t.co/5r1RhWxayi",
+    "publish_time": "2027-01-02T14:17:37"
+  },
+  {
+    "tweet_id": "2139246490954694782",
+    "file_name": "HbAhWDWa0AAo9Gj.jpg",
+    "user": {
+      "screen_name": "Sesedeao",
+      "name": "春夏冬中"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HbAhWDWa0AAo9Gj.jpg",
+    "read_time": "2027-01-02T15:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55333,
+      "timestamp": "2027-01-02T15:02:25"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2027-01-02T15:02:24",
+      "download_attempts": 0
+    },
+    "full_text": "多少有点M了 https://t.co/JLR5sHy1Pk",
+    "publish_time": "2027-01-02T14:24:43"
+  },
+  {
+    "tweet_id": "2139248837252501550",
+    "file_name": "HbAjeaJbYAEo-Zv.jpg",
+    "user": {
+      "screen_name": "markma58304799",
+      "name": "MARK.xiaohui"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HbAjeaJbYAEo-Zv.jpg",
+    "read_time": "2027-01-02T15:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55334,
+      "timestamp": "2027-01-02T15:02:26"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.12,
+      "timestamp": "2027-01-02T15:02:25",
+      "download_attempts": 0
+    },
+    "full_text": "【双改单案例反馈】改善肿眼泡和轻微肉条感\n更加自然有神好看了👏\n（双改单 眼修复 咨询 私） https://t.co/8n3oNjFgPX",
+    "publish_time": "2027-01-02T14:34:02"
+  },
+  {
+    "tweet_id": "2139251049454318030",
+    "file_name": "HbAlZVfb0AAlOxC.jpg",
+    "user": {
+      "screen_name": "easychen",
+      "name": "EasyChen"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/HbAlZVfb0AAlOxC.jpg",
+    "read_time": "2027-01-02T15:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55335,
+      "timestamp": "2027-01-02T15:02:26"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2027-01-02T15:02:26",
+      "download_attempts": 0
+    },
+    "full_text": "今天 Gemini 叒 重置了，用重置多出来出来的额度，我把之前写到一半的重置提醒工具写完了 😂 \n \n🎈 网址 https://t.co/Yyx2xDJv05 \n🎈 微信扫码订阅，可同步发邮件，每 30 分钟检测一次 X 动态，人工确认以后推送\n🎈 支持 Codex、Claude Code 和 Gemini \n\n目前正在内测，欢迎大家使用。 https://t.co/JTUoOXfvup",
+    "publish_time": "2027-01-02T14:42:50"
+  },
+  {
+    "tweet_id": "2139253799965577633",
+    "file_name": "IoEX107Tk--3I7jK.mp4",
+    "user": {
+      "screen_name": "sx84604818",
+      "name": "Rexsonic Man+ suits & socks"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2139253766130159616/vid/avc1/720x1280/IoEX107Tk--3I7jK.mp4?tag=29",
+    "read_time": "2027-01-02T15:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55336,
+      "timestamp": "2027-01-02T15:02:28"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.76,
+      "timestamp": "2027-01-02T15:02:26",
+      "download_attempts": 0
+    },
+    "full_text": "👔西裝愛好者👔 https://t.co/GTLhbdelfk",
+    "publish_time": "2027-01-02T14:53:45"
+  },
+  {
+    "tweet_id": "2139253935148036421",
+    "file_name": "9hcIyccZXZ4xeOxB.mp4",
+    "user": {
+      "screen_name": "sx84604818",
+      "name": "Rexsonic Man+ suits & socks"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2139253916479188992/vid/avc1/720x1280/9hcIyccZXZ4xeOxB.mp4?tag=29",
+    "read_time": "2027-01-02T15:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55337,
+      "timestamp": "2027-01-02T15:02:29"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.76,
+      "timestamp": "2027-01-02T15:02:28",
+      "download_attempts": 0
+    },
+    "full_text": "👔西裝愛好者👔 https://t.co/4tI0wX1Hft",
+    "publish_time": "2027-01-02T14:54:18"
+  },
+  {
+    "tweet_id": "2139254267332764124",
+    "file_name": "nQzPt8hyN-NZwRlA.mp4",
+    "user": {
+      "screen_name": "sx84604818",
+      "name": "Rexsonic Man+ suits & socks"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2139254244377300992/vid/avc1/720x858/nQzPt8hyN-NZwRlA.mp4?tag=29",
+    "read_time": "2027-01-02T15:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55338,
+      "timestamp": "2027-01-02T15:02:30"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 1.01,
+      "timestamp": "2027-01-02T15:02:29",
+      "download_attempts": 0
+    },
+    "full_text": "👔西裝愛好者👔 https://t.co/19v2ohwhZw",
+    "publish_time": "2027-01-02T14:55:37"
+  },
+  {
+    "tweet_id": "2139254617183810007",
+    "file_name": "8FSOqOCMZR4dEeZ8.mp4",
+    "user": {
+      "screen_name": "sx84604818",
+      "name": "Rexsonic Man+ suits & socks"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2139254592051564544/vid/avc1/360x640/8FSOqOCMZR4dEeZ8.mp4?tag=29",
+    "read_time": "2027-01-02T15:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55339,
+      "timestamp": "2027-01-02T15:02:31"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.93,
+      "timestamp": "2027-01-02T15:02:30",
+      "download_attempts": 0
+    },
+    "full_text": "👔西裝愛好者👔 https://t.co/95nIplddHP",
+    "publish_time": "2027-01-02T14:57:00"
+  },
+  {
+    "tweet_id": "2139254799405404309",
+    "file_name": "cSttsbvIFTquvvmj.mp4",
+    "user": {
+      "screen_name": "sx84604818",
+      "name": "Rexsonic Man+ suits & socks"
+    },
+    "media_type": "videos",
+    "url": "https://video.twimg.com/amplify_video/2139254766207467520/vid/avc1/720x1280/cSttsbvIFTquvvmj.mp4?tag=29",
+    "read_time": "2027-01-02T15:02:17",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55340,
+      "timestamp": "2027-01-02T15:02:35"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 14.89,
+      "timestamp": "2027-01-02T15:02:32",
+      "download_attempts": 0
+    },
+    "full_text": "👔西裝愛好者👔 https://t.co/hFbT4z9Q2z",
+    "publish_time": "2027-01-02T14:57:44"
   }
 ]
