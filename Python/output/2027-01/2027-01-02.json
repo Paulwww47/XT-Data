@@ -1309,19 +1309,17 @@
     "media_type": "videos",
     "url": "https://video.twimg.com/amplify_video/2139182809164181504/vid/avc1/1280x720/MfPBOY2trC3eYM0C.mp4?tag=29",
     "read_time": "2027-01-02T11:02:21",
-    "is_uploaded": false,
+    "is_uploaded": true,
     "upload_info": {
-      "success": false,
-      "error_type": "api_error",
-      "message": "urllib3 HTTPError ('Connection aborted.', TimeoutError('The write operation timed out'))",
-      "timestamp": "2027-01-02T11:02:43",
-      "notification_sent": false
+      "success": true,
+      "message_id": 55305,
+      "timestamp": "2027-01-02T12:02:17"
     },
-    "is_downloaded": false,
+    "is_downloaded": true,
     "download_info": {
       "success": true,
       "size_mb": 6.78,
-      "timestamp": "2027-01-02T11:02:22",
+      "timestamp": "2027-01-02T12:02:13",
       "download_attempts": 0
     },
     "full_text": "很会流 https://t.co/6utJSRgZdQ",
@@ -2184,5 +2182,239 @@
     },
     "full_text": "祝大家27年幸福快乐，健康美满。 https://t.co/aGVwUtjJSi",
     "publish_time": "2027-01-02T10:58:31"
+  },
+  {
+    "tweet_id": "2139197602768077273",
+    "file_name": "Ha_02IybwAAo5Ot.jpg",
+    "user": {
+      "screen_name": "zkealy",
+      "name": "David"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha_02IybwAAo5Ot.jpg",
+    "read_time": "2027-01-02T12:02:12",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55306,
+      "timestamp": "2027-01-02T12:02:18"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.22,
+      "timestamp": "2027-01-02T12:02:17",
+      "download_attempts": 0
+    },
+    "full_text": "😁 https://t.co/OB5plMaeJh",
+    "publish_time": "2027-01-02T11:10:27"
+  },
+  {
+    "tweet_id": "2139198885042266516",
+    "file_name": "Ha_2C0WbMAAG5z_.jpg",
+    "user": {
+      "screen_name": "chenbin3625",
+      "name": "冰太重（Shanghai）"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha_2C0WbMAAG5z_.jpg",
+    "read_time": "2027-01-02T12:02:12",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55307,
+      "timestamp": "2027-01-02T12:02:19"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2027-01-02T12:02:18",
+      "download_attempts": 0
+    },
+    "full_text": "2027 第一炮打响@CeP5w https://t.co/peZ1s8EtUg",
+    "publish_time": "2027-01-02T11:15:33"
+  },
+  {
+    "tweet_id": "2139198885042266516",
+    "file_name": "Ha_2CyhaoAA06G5.jpg",
+    "user": {
+      "screen_name": "chenbin3625",
+      "name": "冰太重（Shanghai）"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha_2CyhaoAA06G5.jpg",
+    "read_time": "2027-01-02T12:02:12",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55308,
+      "timestamp": "2027-01-02T12:02:19"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.14,
+      "timestamp": "2027-01-02T12:02:18",
+      "download_attempts": 0
+    },
+    "full_text": "2027 第一炮打响@CeP5w https://t.co/peZ1s8EtUg",
+    "publish_time": "2027-01-02T11:15:33"
+  },
+  {
+    "tweet_id": "2139199731851215253",
+    "file_name": "Ha_20IgbUAAoS4f.jpg",
+    "user": {
+      "screen_name": "liuweikeee",
+      "name": "维克"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha_20IgbUAAoS4f.jpg",
+    "read_time": "2027-01-02T12:02:12",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55309,
+      "timestamp": "2027-01-02T12:02:20"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.16,
+      "timestamp": "2027-01-02T12:02:19",
+      "download_attempts": 0
+    },
+    "full_text": "恶堕反差限时返场🖕🏻🥵🖕🏻 https://t.co/Gkv1noRSXt",
+    "publish_time": "2027-01-02T11:18:55"
+  },
+  {
+    "tweet_id": "2139199731851215253",
+    "file_name": "Ha_20IbbkAAZPd3.jpg",
+    "user": {
+      "screen_name": "liuweikeee",
+      "name": "维克"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha_20IbbkAAZPd3.jpg",
+    "read_time": "2027-01-02T12:02:12",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55310,
+      "timestamp": "2027-01-02T12:02:20"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.17,
+      "timestamp": "2027-01-02T12:02:19",
+      "download_attempts": 0
+    },
+    "full_text": "恶堕反差限时返场🖕🏻🥵🖕🏻 https://t.co/Gkv1noRSXt",
+    "publish_time": "2027-01-02T11:18:55"
+  },
+  {
+    "tweet_id": "2139208454007091314",
+    "file_name": "Ha_-vsKbMAEEF1L.jpg",
+    "user": {
+      "screen_name": "youan1144",
+      "name": "YOUAN"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha_-vsKbMAEEF1L.jpg",
+    "read_time": "2027-01-02T12:02:12",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55311,
+      "timestamp": "2027-01-02T12:02:21"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.11,
+      "timestamp": "2027-01-02T12:02:20",
+      "download_attempts": 0
+    },
+    "full_text": "无人问津 https://t.co/txhJfanuwe",
+    "publish_time": "2027-01-02T11:53:34"
+  },
+  {
+    "tweet_id": "2139210079391846525",
+    "file_name": "Ha9Pw-oa0AA3GoS.jpg",
+    "user": {
+      "screen_name": "peanuts9527",
+      "name": "花生没有米"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha9Pw-oa0AA3GoS.jpg",
+    "read_time": "2027-01-02T12:02:12",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55312,
+      "timestamp": "2027-01-02T12:02:22"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2027-01-02T12:02:21",
+      "download_attempts": 0
+    },
+    "full_text": "released\n来看个老房子，吊灯比我家客厅还大。 本来只是试下光线，拍着拍着鞋也脱了……算了，反正这大厅也没别人。\nAi的作用：一键穿衣 https://t.co/V3rrO88XHI",
+    "publish_time": "2027-01-02T12:00:02"
+  },
+  {
+    "tweet_id": "2139210079391846525",
+    "file_name": "Ha9Pw-obAAAhQIh.jpg",
+    "user": {
+      "screen_name": "peanuts9527",
+      "name": "花生没有米"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha9Pw-obAAAhQIh.jpg",
+    "read_time": "2027-01-02T12:02:12",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55313,
+      "timestamp": "2027-01-02T12:02:22"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.07,
+      "timestamp": "2027-01-02T12:02:21",
+      "download_attempts": 0
+    },
+    "full_text": "released\n来看个老房子，吊灯比我家客厅还大。 本来只是试下光线，拍着拍着鞋也脱了……算了，反正这大厅也没别人。\nAi的作用：一键穿衣 https://t.co/V3rrO88XHI",
+    "publish_time": "2027-01-02T12:00:02"
+  },
+  {
+    "tweet_id": "2139210079391846525",
+    "file_name": "Ha9Pw-lboAAtUQL.jpg",
+    "user": {
+      "screen_name": "peanuts9527",
+      "name": "花生没有米"
+    },
+    "media_type": "images",
+    "url": "https://pbs.twimg.com/media/Ha9Pw-lboAAtUQL.jpg",
+    "read_time": "2027-01-02T12:02:12",
+    "is_uploaded": true,
+    "upload_info": {
+      "success": true,
+      "message_id": 55314,
+      "timestamp": "2027-01-02T12:02:22"
+    },
+    "is_downloaded": true,
+    "download_info": {
+      "success": true,
+      "size_mb": 0.08,
+      "timestamp": "2027-01-02T12:02:21",
+      "download_attempts": 0
+    },
+    "full_text": "released\n来看个老房子，吊灯比我家客厅还大。 本来只是试下光线，拍着拍着鞋也脱了……算了，反正这大厅也没别人。\nAi的作用：一键穿衣 https://t.co/V3rrO88XHI",
+    "publish_time": "2027-01-02T12:00:02"
   }
 ]
